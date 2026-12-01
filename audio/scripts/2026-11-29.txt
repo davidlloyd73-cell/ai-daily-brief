@@ -1,0 +1,21 @@
+David's AI brief for Sunday, the twenty-ninth of November.
+
+The One Idea today: the custom software that sticks is a butler, not a gardener. Nathaniel Whittemore looks at what people are actually building for themselves with AI, a year after fears that everyone would abandon commercial software.
+
+The distinction comes from a writer at the software firm Notion. A butler serves one person. It knows your preferences and leaves when you leave. A gardener tends a shared space, such as a team's customer database, which outlives any one person. They look alike, but they are different jobs.
+
+Across the fourteen cases he reviewed, tools built for one person lasted. A writer replaced a two hundred dollar subscription with a browser add-on built in five minutes. Another has made small tools for transcribing meetings and tidying her desktop, with sixty more ideas queued. Six of the fourteen were home-made customer databases, which he thinks makes sense, because the commercial ones take a great deal of tailoring.
+
+The trouble starts when a butler is drafted into gardening. One agency owner built his own system and moved his team onto it. Then deals snapped back to old stages because there were two sources of truth, last month's figures vanished because nothing kept a history, and one colleague's software agent created about five hundred bogus tasks. Another firm cancelled a six hundred thousand dollar contract, only to see its bill from the AI supplier rise sixfold, and found its legal duties over personal data came back in-house. In a third case, a home-made app quietly disabled its own log-in, and an attacker used its account for three weeks before anyone noticed. And one personal tool was abandoned simply because each update took forty-five seconds where typing took four.
+
+His conclusions are practical. Building is safest when you are the only user. Shared tools need an owner, review before changes, documentation, a history, and security checks. He does not think commercial software is going anywhere, but he expects a great deal of experiment by individuals and small teams.
+
+Ed Zitron has published nothing on this subject, so there is no opposing source today. I would add that these are a commentator's hand-picked examples and not a survey.
+
+Turning to general practice. First, the distinction fits a surgery well. A GP who builds a small tool for their own appraisal folder risks little. The moment reception or colleagues depend on it, it is a system. It needs an owner, change control, and a plan for when its author is on leave.
+
+Second, home-made software and patient data do not mix casually. Anything touching identifiable data needs a data protection assessment, clinical safety sign-off, and the practice's governance lead, however quick it was to build. Keep personal experiments to non-patient data.
+
+Third, where it could help. The low-risk uses are administrative: rota helpers, summarising your own meeting notes, planning from anonymised counts. And the lesson about speed applies. A tool that is slower than doing the job by hand will be abandoned.
+
+That's the brief. Source, The AI Daily Brief.

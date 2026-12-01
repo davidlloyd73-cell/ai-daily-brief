@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "title": "A tool for one clinician is fine; a tool the practice relies on is a system",
+   "body": "The butler and gardener distinction maps neatly onto a surgery. A GP who builds a small tool to tidy their own CPD log or draft their own teaching notes risks little. The moment reception or other clinicians depend on it, it needs an owner, change control, documentation and a plan for when its author is on leave. That is the point where good ideas in practices usually go wrong."
+  },
+  {
+   "title": "Home-made software and patient data do not mix casually",
+   "body": "The examples of failure here are instructive: an app that silently switched off its own log-in, and a company that found its data protection duties came back in-house once it dropped the vendor. Anything touching patient-identifiable data needs a DPIA, clinical safety sign-off under DCB0160 and the practice's information governance lead involved, however quick it was to build. Keep personal experiments to non-patient data."
+  },
+  {
+   "title": "Where it could genuinely help",
+   "body": "The low-risk opportunities are administrative and personal: rota helpers, appraisal folders, summarising one's own meeting notes, QOF planning from anonymised counts. The lesson about speed applies too. A tool that takes forty-five seconds to do what typing does in four will be abandoned. Ed Zitron has published nothing on this subject, so there is no opposing source today."
+  }
+ ]
+}

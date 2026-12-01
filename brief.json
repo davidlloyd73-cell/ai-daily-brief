@@ -1,291 +1,283 @@
 {
-  "date": "2026-11-25",
-  "title": "How to Talk About AI at Thanksgiving",
-  "dek": "No news day, so a different kind of episode: NLW works through 15 questions most likely to come up about AI around the Thanksgiving table. They cover jobs, cheating, kids and chatbots, water, the bubble, doom and China. Each comes with his rough take, and he argues the goal isn't to win the argument but to invite the skeptics in.",
-  "source": "https://aidailybrief.ai/e/2026-11-25",
+  "date": "2026-11-29",
+  "title": "The Personal Software People Are Actually Building With AI",
+  "dek": "A year after the SaaSpocalypse scare faded, people really are building their own software with AI. Most of it is personal CRMs, one-off utilities and custom interfaces for their own agents. The pattern so far is clear: tools built for an audience of one tend to stick, and they start to break the moment other people depend on them.",
+  "source": "https://aidailybrief.ai/e/2026-11-29",
   "oneIdea": {
-    "headline": "Don't try to win the argument \u2014 invite the skeptics in.",
-    "summary": "Anthropic's IPO, the midterms and the White House's role in the Jensen Huang saga all point to the same phase transition. The future of AI will no longer be decided solely by the labs. A much broader cross-section of society is going to have a say. We don't yet have norms for where democratic process meets private enterprise, and NLW argues they'll get built at dinner tables rather than in Washington or Silicon Valley. So the right disposition this Thanksgiving is to bring people into the conversation, especially the ones who don't like AI one bit. Argue facts where facts help, like water use. Take local and entry-level concerns seriously. And mostly just show them what the tools can do."
+    "headline": "The custom software that sticks is a butler, not a gardener.",
+    "summary": "The examples piling up show that AI-built personal software works best when it serves one person: a Chrome extension, a personal CRM, a desktop-cleanup tool. Trouble starts when that butler gets drafted into gardener duty, tending a shared system like a team CRM. That brings duplicate sources of truth, maintenance burden, security holes and compliance overhead. SaaS isn't going anywhere. What's coming instead is a flowering of experimentation in which the most valuable custom software looks less like traditional apps and more like purpose-built interfaces for managing agents around repeated workflows."
   },
   "gpCorner": {
     "note": "AI commentary for UK general practice; not from the podcast",
     "items": [
       {
-        "title": "Patients over 65 are already using it",
-        "body": "Whittemore describes older people coming to these tools when a grandchild scans a confusing insurance form into a chatbot and it suddenly makes sense. Expect the same with hospital letters, benefit forms and test results. Some patients will arrive having already asked. It is more useful to ask what the tool told them, and correct it where needed, than to treat the question as unwelcome."
+        "title": "A tool for one clinician is fine; a tool the practice relies on is a system",
+        "body": "The butler and gardener distinction maps neatly onto a surgery. A GP who builds a small tool to tidy their own CPD log or draft their own teaching notes risks little. The moment reception or other clinicians depend on it, it needs an owner, change control, documentation and a plan for when its author is on leave. That is the point where good ideas in practices usually go wrong."
       },
       {
-        "title": "Fewer errors is not no errors",
-        "body": "He says the tools make things up far less than two years ago, and still advises a routine for checking. That is the right rule for an AI scribe: read the note before signing it, every time. Zitron does not dispute what the tools can do; his argument is about money. If the suppliers' finances are as fragile as he claims, prices and products may change at short notice, so a practice should avoid depending on any single one."
+        "title": "Home-made software and patient data do not mix casually",
+        "body": "The examples of failure here are instructive: an app that silently switched off its own log-in, and a company that found its data protection duties came back in-house once it dropped the vendor. Anything touching patient-identifiable data needs a DPIA, clinical safety sign-off under DCB0160 and the practice's information governance lead involved, however quick it was to build. Keep personal experiments to non-patient data."
       },
       {
-        "title": "The human premium describes general practice",
-        "body": "Whittemore expects value to hold where trust, physical presence and knowing who did the work all matter. That is a fair description of a consultation. His worry about entry-level work applies to us as well: if routine tasks go to software first, we need another way for trainees to learn them. Otherwise this is a general-interest edition with little direct clinical content."
+        "title": "Where it could genuinely help",
+        "body": "The low-risk opportunities are administrative and personal: rota helpers, appraisal folders, summarising one's own meeting notes, QOF planning from anonymised counts. The lesson about speed applies too. A tool that takes forty-five seconds to do what typing does in four will be abandoned. Ed Zitron has published nothing on this subject, so there is no opposing source today."
       }
     ]
   },
-  "the_other_side": {
-    "source": "Defective Accelerationism",
-    "url": "https://www.wheresyoured.at/defective-accelerationism/",
-    "date": "2026-11-24",
-    "same_day": false,
-    "text": "Zitron, writing the day before, does not address the dinner-table idea and is in no mood to invite anyone in. Where Whittemore reads the White House's part in the Huang affair as the public gaining a say, Zitron reads it as cronyism: the President rescuing a brittle industry to steady the stock market. He says the episode has made people take sides, and that it \"only prolongs the inevitable\" because the money is running out. For him, whether AI is a bubble is no longer an open question to be discussed politely."
-  },
-  "the_truth_beneath": {
-    "text": "The variable both men orbit is who now disciplines the AI industry: the public and its politics, or the money. Both accept as fact that the President intervened at Nvidia, that the market rallied, and that the intervention headed off a repricing of the industry; Whittemore says that is partly why people are upset. The empirical question is whether wider scrutiny produces any constraint. The observables are the congressional hearings and whether AI shares hold their post-rescue gains. The residue is worldview: whether a sceptic is someone to persuade or someone already proved right. For Whittemore to be vindicated, public involvement must produce workable rules and demand must keep pace with the build-out. For Zitron, funding must tighten whatever the conversation. Both are polemicists with incentives, Whittemore bullish and anti-doom, Zitron bubble-certain and anti-hype. The signal is their agreement that the rescue postponed a reckoning. Watch whether the hearings lead to anything binding."
-  },
+  "the_other_side": null,
+  "the_truth_beneath": null,
   "headlines": [
     {
-      "id": "phase-transition-broader-say",
-      "headline": "AI's future won't be decided solely by the labs anymore",
-      "type": "take",
+      "id": "narrative-whiplash",
+      "headline": "From '95% of pilots fail' to the SaaSpocalypse in a few months",
+      "type": "insight",
+      "segment": "main",
+      "timestamp": "00:00",
+      "attribution": null,
+      "summary": "From late 2025 to spring 2026 the narrative flipped hard: the MIT report fed AI-bubble talk, then Opus 4.5 and OpenClaw launched the personal-agent era and Wall Street stripped value from SaaS vendors on the idea that everyone would just build their own. That fear faded, but the build-your-own idea is bubbling back up as people start reverse-engineering software into their own versions.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#narrative-whiplash"
+    },
+    {
+      "id": "shipper-every-tools",
+      "headline": "There is something crazy happening right now. Everyone at Every is making their own tools to do the work.",
+      "type": "quote",
+      "segment": "main",
+      "timestamp": "02:00",
+      "attribution": "Dan Shipper, Every",
+      "summary": "His example was a thumbnail designer built by Every's design and marketing teams. Commenters pushed back: every team making its own tools means every team now has a backlog, and maintenance still takes dev hours.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#shipper-every-tools"
+    },
+    {
+      "id": "disposable-tools-equilibrium",
+      "headline": "Atlassian sees the same trend, but calls most of it disposable",
+      "type": "insight",
       "segment": "main",
       "timestamp": "02:00",
       "attribution": null,
-      "summary": "Anthropic going public, the midterm results and the White House's involvement in the Jensen Huang decision add up to a phase transition. A much broader cross-section of society now gets a say in how AI happens. We lack agreed norms for where democratic process meets private enterprise, and we're going to have to build them.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#phase-transition-broader-say"
+      "summary": "Dan Tao at Atlassian described many of these as ephemeral tools built for a bespoke purpose and then abandoned. He expects them to become more common and to reach an equilibrium alongside durable tools, not replace them.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#disposable-tools-equilibrium"
     },
     {
-      "id": "invite-skeptics-in",
-      "headline": "The norms get built at dinner tables, not in DC or Silicon Valley",
-      "type": "take",
+      "id": "claire-vo-podcast-studio",
+      "headline": "Some personal tools are getting surprisingly ambitious",
+      "type": "insight",
       "segment": "main",
       "timestamp": "03:00",
       "attribution": null,
-      "summary": "NLW isn't advocating convincing your family to think like you. The right disposition, he argues, is inviting people into this industry, even and perhaps especially if they don't like it one bit.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#invite-skeptics-in"
+      "summary": "How I AI's Claire Vo shared a custom podcast studio with an end-to-end agentic producer. It uses eval-backed agents that optimize task performance and cost at every creative step of the publishing flow.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#claire-vo-podcast-studio"
     },
     {
-      "id": "job-apocalypse-skepticism",
-      "headline": "Job-apocalypse predictions come from people who've never worked outside tech startups",
+      "id": "butler-vs-gardener",
+      "headline": "Butler agents serve one person; gardener agents tend a shared space",
+      "type": "insight",
+      "segment": "main",
+      "timestamp": "03:00",
+      "attribution": null,
+      "summary": "Notion's Nicholas Cherrier argues the two look alike but aren't. A butler remembers your preferences and leaves when you leave. A gardener tends a codebase, CRM or company brain that outlives any one person. The confusion shows up in a common sentiment: people don't want your agent, they want their agent to use your thing.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#butler-vs-gardener"
+    },
+    {
+      "id": "weed-pull-request",
+      "headline": "A butler might notice a weed, but I don't think it will take responsibility for the weeding.",
+      "type": "quote",
+      "segment": "main",
+      "timestamp": "05:00",
+      "attribution": "Nicholas Cherrier, \"Butler Agents and Gardener Agents\"",
+      "summary": "His model for how the two should interact is the pull request. The butler proposes a change, and the shared system's own process decides whether to accept it.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#weed-pull-request"
+    },
+    {
+      "id": "butlers-stick-better",
+      "headline": "So far, butler-style personal software is what sticks",
       "type": "take",
-      "segment": "main",
-      "timestamp": "04:00",
-      "attribution": null,
-      "summary": "The labs have spent years predicting that AI would take all the white-collar jobs within months. NLW fundamentally doesn't believe it. History is the smallest part of his case: no technological revolution has left humans with fewer jobs. He concedes 'AI is different' is a fair counter to the historical argument alone.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#job-apocalypse-skepticism"
-    },
-    {
-      "id": "institutional-inertia-jagged",
-      "headline": "Work is more than tasks, and that's what doom forecasts miss",
-      "type": "insight",
-      "segment": "main",
-      "timestamp": "04:00",
-      "attribution": null,
-      "summary": "Predictions radically underestimate institutional inertia. Much of work is the system around tasks that keeps them managed, coordinated and pointed in the same direction. AI capabilities also remain jagged. Execution may get easier, but it creates a whole new type of management overhead.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#institutional-inertia-jagged"
-    },
-    {
-      "id": "jobs-change-not-vanish",
-      "headline": "Coders show the pattern: jobs change rather than disappear",
-      "type": "insight",
       "segment": "main",
       "timestamp": "05:00",
       "attribution": null,
-      "summary": "Software engineers have shifted from writing code to organizing and orchestrating the process of code being written and readied for production. Similar transitions are starting in fields like video editing.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#jobs-change-not-vanish"
+      "summary": "Across the examples, software people built for themselves has had a much better chance of lasting than tools other people came to depend on. Audience-of-one software only has to keep being useful to one person.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#butlers-stick-better"
     },
     {
-      "id": "craft-loss",
-      "headline": "Changed jobs still come with real loss",
-      "type": "take",
-      "segment": "main",
-      "timestamp": "06:00",
-      "attribution": null,
-      "summary": "These shifts may not mean fewer jobs, but some people chose video production or coding because they loved the craft. For those who didn't want to be managers or editors, the transition will involve some amount of genuine loss.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#craft-loss"
-    },
-    {
-      "id": "human-premium-jobs",
-      "headline": "Look for the human premium",
+      "id": "peter-yang-extension",
+      "headline": "A $200-a-year subscription, replaced in five minutes",
       "type": "insight",
       "segment": "main",
       "timestamp": "06:00",
       "attribution": null,
-      "summary": "Both sides of the jobs debate rarely describe what the new opportunities might look like. One place to look is roles where who does the work matters. That includes high-trust relationships, embodied presence in the room, and outputs where human provenance is part of the value.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#human-premium-jobs"
+      "summary": "Creator Peter Yang had Claude build a Chrome extension that does the job of his YouTube research subscription in what he described as five minutes. The extension has an audience of one: it only has to work for Peter.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#peter-yang-extension"
     },
     {
-      "id": "demand-elasticity",
-      "headline": "Cheaper and more personal can mean more demand, not less work",
+      "id": "systematic-personal-tools",
+      "headline": "The systematic approach: comb through your own work for tool-shaped problems",
+      "type": "insight",
+      "segment": "main",
+      "timestamp": "06:00",
+      "attribution": null,
+      "summary": "One newsletter writer has built tools for bulk meeting transcription, receipt renaming, desktop cleanup and a Japanese-flashcard lock-screen generator, with 60+ more ideas queued. Rather than hunting for one big idea, she is methodically testing where custom software helps, and the workflows \"just need to work for me.\"",
+      "link": "https://aidailybrief.ai/e/2026-11-29#systematic-personal-tools"
+    },
+    {
+      "id": "personal-crm-claude-desktop",
+      "headline": "A personal CRM can just be a dialed-in Claude",
       "type": "insight",
       "segment": "main",
       "timestamp": "07:00",
       "attribution": null,
-      "summary": "AI's cost restructuring can unlock new economic activity. Price elasticity: 'I wanted it, but it cost too much.' Personalization elasticity: 'I don't want the generic version, I want something made for me.' In creative destruction, the destruction is always easier to see first.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#demand-elasticity"
+      "summary": "Alex Schartz's personal CRM is Claude Desktop connected to Gmail, Calendar, Grain and Stripe. It produces his follow-up lists, campaign lists and a Monday meeting summary.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#personal-crm-claude-desktop"
     },
     {
-      "id": "not-in-the-numbers",
-      "headline": "So far, AI job disruption isn't showing up in the stats",
-      "type": "insight",
-      "segment": "main",
-      "timestamp": "07:00",
-      "attribution": null,
-      "summary": "In areas like software engineering, AI seems to be having the opposite effect, with demand for engineers going up.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#not-in-the-numbers"
-    },
-    {
-      "id": "entry-level-concern",
-      "headline": "The real worries: entry-level hiring and the most-exposed jobs",
+      "id": "crms-most-rebuilt",
+      "headline": "CRMs are the most-rebuilt software, and that makes sense",
       "type": "take",
+      "segment": "main",
+      "timestamp": "07:00",
+      "attribution": null,
+      "summary": "Six of the 14 cases NLW reviewed were some form of rebuilt CRM. Everyone in business has contacts to manage, and general-purpose CRMs like Salesforce and HubSpot take a lot of customization and learning to get value from. More people would rather build exactly what they need than learn someone else's system.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#crms-most-rebuilt"
+    },
+    {
+      "id": "french-training-center-crm",
+      "headline": "Quoted $50\u2013100K, a small business built its own CRM instead",
+      "type": "insight",
       "segment": "main",
       "timestamp": "08:00",
       "attribution": null,
-      "summary": "The job market for recent grads is significantly harder, though not clearly because of AI. If AI hits the entry level hardest, that breaks the mentorship path for future skills. Some jobs will inevitably be obviated. Watching those exposed workers is a better target for intervention than the generic job apocalypse.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#entry-level-concern"
+      "summary": "Julian, founder of a small training center in France, found no off-the-shelf CRM that fit, and agencies quoted six-month minimums. His homegrown system handles telephony, SMS and WhatsApp, bank reconciliation, invoicing for government-funded courses and role permissions.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#french-training-center-crm"
     },
     {
-      "id": "kids-cheating-yes",
-      "headline": "Are kids using AI to cheat? Yep, of course they are",
-      "type": "take",
+      "id": "agents-handcuffed-pipeline",
+      "headline": "When the vendor's API handcuffed his agents, he built his own",
+      "type": "insight",
+      "segment": "main",
+      "timestamp": "08:00",
+      "attribution": null,
+      "summary": "Agency owner Josh Lohman's CRM had a failed MCP connection and an API missing the commands he needed. He built Pipeline, a Kanban board on Supabase that his agents update hourly from email, Slack, meetings and calendar. He then canceled the old subscription and moved his whole team over.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#agents-handcuffed-pipeline"
+    },
+    {
+      "id": "latency-kills-personal-crm",
+      "headline": "The personal CRM that died of a 45-second wait",
+      "type": "insight",
       "segment": "main",
       "timestamp": "09:00",
       "attribution": null,
-      "summary": "Young people are maximally efficiency-seeking, and surveys bear it out. But NLW sees an education system that has been moribund for years: skills disconnected from the workforce, broken higher-ed economics, held together by heroic teachers. He hopes AI is the shock that forces a ground-up redesign.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#kids-cheating-yes"
+      "summary": "Marketer Chris Scott abandoned his AI-built CRM because every update went through the model: six tool round trips, 30\u201345 seconds per note. Typing a note takes four seconds. A 45-second wait is long enough to check email and forget the call you were about to make.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#latency-kills-personal-crm"
     },
     {
-      "id": "greatest-tutor",
-      "headline": "Beyond blue books: AI as the greatest personalized tutor ever",
-      "type": "take",
+      "id": "curative-salesforce-swap",
+      "headline": "Curative dropped a $600K Salesforce contract, and its Anthropic bill rose 600%",
+      "type": "insight",
       "segment": "main",
-      "timestamp": "10:00",
+      "timestamp": "13:00",
       "attribution": null,
-      "summary": "In the short term come stopgaps like handwritten essays in blue books. The longer-term promise is thoughtful pedagogy designed into AI-enabled systems, not the overly simple versions being tried today. The technology is neutral, and outcomes depend on the choices we make.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#greatest-tutor"
+      "summary": "Curative's homegrown CRM was part of a plan to cut SaaS spend by about 80%, but sometimes building just moves payment from one vendor to another. CEO Fred Turner called maintenance one of the hardest pieces. Legal obligations around handling personal data also come back in-house once the third party is gone.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#curative-salesforce-swap"
     },
     {
-      "id": "chatbots-kids-social-media-lesson",
-      "headline": "Don't repeat the social media mistake with chatbots",
-      "type": "take",
+      "id": "butler-forced-to-garden",
+      "headline": "The problems start when a butler has to act like a gardener",
+      "type": "insight",
       "segment": "main",
-      "timestamp": "11:00",
+      "timestamp": "14:00",
       "attribution": null,
-      "summary": "Parents in the 2000s and 2010s didn't know that letting kids scroll Instagram could be the worst thing for them. Now we do, hence bans and campaigns like 'wait for eighth.' NLW isn't claiming chatbots are dangerous for kids. But the possibility needs considering, and parents have to be the front line.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#chatbots-kids-social-media-lesson"
+      "summary": "Once Lohman's team shared Pipeline, three issues appeared. Two sources of truth made deals snap back to old stages. With no stage history, last month's numbers were gone. And one colleague's agent generated about 500 sales tasks that had to be deleted by hand. None of it happened while the tool was personal.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#butler-forced-to-garden"
     },
     {
-      "id": "water-myth",
-      "headline": "The water panic is the one to slap down with facts",
-      "type": "take",
+      "id": "accidental-internal-tooling",
+      "headline": "Personal Claude skills accidentally became internal tooling",
+      "type": "insight",
+      "segment": "main",
+      "timestamp": "14:00",
+      "attribution": null,
+      "summary": "Joe Carlson's personal repo of Claude skills for social and SEO analysis, plus a brand voice file, spread to coworkers at CloudQuery. He made the transition by running it like a real product, with an owner, PR review and documentation. That is the infrastructure needed to turn a butler into a gardener.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#accidental-internal-tooling"
+    },
+    {
+      "id": "vibe-coded-security-hole",
+      "headline": "A vibe-coded app silently disabled its own authentication",
+      "type": "insight",
       "segment": "main",
       "timestamp": "15:00",
       "attribution": null,
-      "summary": "Viral memes rely on scary numbers without context. US Gulf irrigation uses about 30\u00d7 the water data centers consume on site. A full year of asking AI 10 questions a day, even at high-end estimates, adds up to about a handful of almonds' worth of water. Data centers are also typically cleaner than the industrial sites that came before them.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#water-myth"
+      "summary": "A Meter researcher publicly deployed an agent-orchestration app with a fail-open vulnerability. An attacker took the model API key and used roughly 600K in donated credits over three weeks before anyone noticed. Meter now requires an extra security review before any public deployment.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#vibe-coded-security-hole"
     },
     {
-      "id": "local-data-center-concerns",
-      "headline": "Local data-center concerns deserve to be taken seriously",
+      "id": "green-flags-own-agent",
+      "headline": "Two green flags: you're the only user, or you want your own agent in charge",
       "type": "take",
       "segment": "main",
       "timestamp": "16:00",
       "attribution": null,
-      "summary": "Debunking the generic environmental claim doesn't cover specific, localized concerns about existing or proposed data centers. Those conversations shouldn't be off-limits. They matter more as more people get a stake in AI's future.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#local-data-center-concerns"
+      "summary": "Building is safest when you're the sole user. A growing motivator is frustration with vendors dictating how users' agents interact with their software. People want to use their own agent, not be forced into the vendor's, and NLW expects that reason to matter more and more.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#green-flags-own-agent"
     },
     {
-      "id": "bubble-math",
-      "headline": "Is it a bubble? It's a math question",
-      "type": "insight",
+      "id": "notch-above-claude-code",
+      "headline": "The best custom tools are one notch up from a Claude Code workflow",
+      "type": "take",
+      "segment": "main",
+      "timestamp": "16:00",
+      "attribution": null,
+      "summary": "Every's thumbnail builder and Claire Vo's podcast studio do things NLW already does in Claude Code and Codex. Those teams found that a custom interface and UX around the workflow improves it in a meaningful way.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#notch-above-claude-code"
+    },
+    {
+      "id": "monothread-paradigm-2",
+      "headline": "The monothread paradigm may push repeated work toward custom UX",
+      "type": "take",
       "segment": "main",
       "timestamp": "17:00",
       "attribution": null,
-      "summary": "On one side of the equation: demand growth multiplied by what labs can charge. On the other: build-out spending, weighted by how it's funded. The shift from hyperscaler balance sheets to debt adds risk that could spread through the wider economy. That's why customer concentration and cheap open Chinese models get so much attention.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#bubble-math"
+      "summary": "In Claude Code projects, you talk to one coordinator agent that manages many sub-agents and threads, with no window-switching. NLW calls it a major upgrade and the likely default. But for repeated work like thumbnail review, a \"just talk to me\" coordinator may leave too much on the table.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#monothread-paradigm-2"
     },
     {
-      "id": "bubble-talk-helps",
-      "headline": "More people calling it a bubble makes a catastrophic pop less likely",
-      "type": "take",
+      "id": "personal-tool-lessons",
+      "headline": "Lesson one: don't put the model in every action",
+      "type": "insight",
       "segment": "main",
       "timestamp": "18:00",
       "attribution": null,
-      "summary": "NLW thinks this is part of why people are upset about Trump's intervention at Nvidia. Jensen's departure was a perfect excuse to reprice the industry before things got out of hand. At the table, aim for shared terms rather than a verdict.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#bubble-talk-helps"
+      "summary": "Even for audience-of-one tools, routing every update through the model is what killed one personal CRM. The other recommendation is to keep a standard way to test how new model updates change how your custom software behaves.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#personal-tool-lessons"
     },
     {
-      "id": "who-is-in-charge",
-      "headline": "'Who's in charge?' is the easiest place to find common ground",
-      "type": "take",
-      "segment": "main",
-      "timestamp": "18:00",
-      "attribution": null,
-      "summary": "Almost no one from any party is thrilled about how much control CEOs like Sam Altman or Dario Amodei will have, and few trust government to do better. NLW sees a broad demand for democratic involvement and encourages people to be loud with peers and elected representatives.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#who-is-in-charge"
-    },
-    {
-      "id": "older-adopters",
-      "headline": "The 65+ crowd is quietly falling for ChatGPT",
+      "id": "shared-tools-need-owner",
+      "headline": "Shared tools need an owner, review, docs, history and governance",
       "type": "insight",
       "segment": "main",
       "timestamp": "19:00",
       "attribution": null,
-      "summary": "'Too old for this' is fading. The pattern NLW sees: a grandkid helps scan a confusing health insurance form into ChatGPT, it suddenly makes sense, and it spreads to every bureaucratic form and through friend groups. Having heard 'the world is ending' many times, older users are less swayed by frantic fears.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#older-adopters"
+      "summary": "Gardener-style software can't be treated as disposable. It needs an owner, review before changes ship, documentation others can work from, sources of truth with history to resolve conflicts, and security and governance reviews.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#shared-tools-need-owner"
     },
     {
-      "id": "dumber-or-smarter",
-      "headline": "Hallucinations aren't what they were \u2014 but always verify",
+      "id": "saas-stays-experimentation-flowers",
+      "headline": "SaaS isn't going anywhere, but custom-software experimentation is about to flower",
       "type": "take",
       "segment": "main",
-      "timestamp": "21:00",
+      "timestamp": "19:00",
       "attribution": null,
-      "summary": "People still treat hallucinations like the problem of a couple of years ago, which is no longer the case, though skepticism and a process for checking remain wise. On whether AI makes us dumber, the answer mirrors education: it can, or it can make us much smarter. It depends on not letting it do all our thinking.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#dumber-or-smarter"
+      "summary": "There is too much overhead, maintenance and risk for most companies to replace their SaaS stack, though whether the option changes pricing is a separate question. Individuals and small teams, including small teams inside big companies, are in for an explosion of experimentation.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#saas-stays-experimentation-flowers"
     },
     {
-      "id": "what-kids-should-study",
-      "headline": "Parents of philosophy majors might feel a little better now",
+      "id": "software-as-agent-interface",
+      "headline": "The new custom software is really an interface for managing agents",
       "type": "take",
       "segment": "main",
-      "timestamp": "21:00",
+      "timestamp": "20:00",
       "attribution": null,
-      "summary": "NLW won't prescribe a path, since obvious-seeming bets may not play out. It's not a dismissal of STEM, but he sees rising relative value in two areas. One is a general arts education that teaches you to construct an argument and a narrative. The other is social skills: working on teams and managing people.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#what-kids-should-study"
-    },
-    {
-      "id": "doom-intent-gap",
-      "headline": "Doom scenarios never explain where AI's intent to harm comes from",
-      "type": "take",
-      "segment": "main",
-      "timestamp": "23:00",
-      "attribution": null,
-      "summary": "Paperclip-style stories offer vanishingly little explanation for murderous intent, which leans on unsupported claims about consciousness. They also assume humans offer no resistance, or that AI hides everything until it's too late. 'Call me crazy, but I think humans like being alive.'",
-      "link": "https://aidailybrief.ai/e/2026-11-25#doom-intent-gap"
-    },
-    {
-      "id": "xrisk-distracts-cyber",
-      "headline": "X-risk talk has been a net hindrance to cybersecurity",
-      "type": "take",
-      "segment": "main",
-      "timestamp": "24:00",
-      "attribution": null,
-      "summary": "Cybersecurity is intensely brittle, and systems like air traffic control are wildly outdated. NLW argues the safety crowd's focus on dire doom has pulled limited attention away from here-and-now risks. Society, media and politicians all have to prioritize.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#xrisk-distracts-cyber"
-    },
-    {
-      "id": "china-two-views",
-      "headline": "On China, the fight is about how to win, not whether it's a race",
-      "type": "insight",
-      "segment": "main",
-      "timestamp": "25:00",
-      "attribution": null,
-      "summary": "The export-control camp, long exemplified by Anthropic, says selling GPUs to China is insane. Jensen Huang's view is that keeping Chinese firms dependent on a controlled supply of older American GPUs discourages a domestic industry. Both sides agree it's a race that matters.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#china-two-views"
-    },
-    {
-      "id": "show-dont-tell",
-      "headline": "The best Thanksgiving move: just show them what you've built",
-      "type": "take",
-      "segment": "main",
-      "timestamp": "26:00",
-      "attribution": null,
-      "summary": "People's unlock is feeling the power run into them, doing something they never imagined possible. Even something simple, like building a great website for a side business. Those empowering moments make every hard conversation easier.",
-      "link": "https://aidailybrief.ai/e/2026-11-25#show-dont-tell"
+      "summary": "Agents are the guts of these systems. The software is a better way to manage them around repeated workflows where Claude Code and Codex defaults don't fit. NLW expects much of it to be built specifically so one person can share dialed-in agent workflows with a team. That is how he plans to bring editors into his solo-run animation pipeline for the How We Got Here podcast.",
+      "link": "https://aidailybrief.ai/e/2026-11-29#software-as-agent-interface"
     }
   ],
-  "audio": "https://davids-ai-brief.netlify.app/audio/2026-11-25.mp3",
-  "generated": "2026-11-27T16:58:02Z"
+  "audio": "https://davids-ai-brief.netlify.app/audio/2026-11-29.mp3",
+  "generated": "2026-12-01T06:22:45Z"
 }

@@ -2082,6 +2082,15 @@
    "resolution": "Vindicated if no other frontier AI lab, such as OpenAI or xAI, completes a stock market listing within twelve months. Fails if one does and its shares close above the offer price a month after listing.",
    "check_by": "2027-11-25",
    "status": "open"
+  },
+  {
+   "edition": "2026-11-29",
+   "side": "NLW",
+   "claim": "That AI-built personal software sticks when it serves one person and breaks when others depend on it, so SaaS is not going away, while custom software built by individuals and small teams as interfaces for managing agents will flourish.",
+   "source_url": "https://aidailybrief.ai/e/2026-11-29",
+   "resolution": "Vindicated if within twelve months the large SaaS vendors such as Salesforce, HubSpot and Atlassian report continued revenue growth while surveys or vendor data show a marked rise in individuals and small teams building their own tools. Fails if those vendors report falling revenue attributed to customers building replacements.",
+   "check_by": "2027-11-29",
+   "status": "open"
   }
  ]
 }
