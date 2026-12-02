@@ -1,0 +1,25 @@
+David's AI brief for Monday, the thirtieth of November.
+
+The One Idea today: every argument about AI now sits inside a contradiction, and the pace of change is making them louder. Nathaniel Whittemore's point is that the same technology is, to the public, both a threat to jobs and the most useful tool they have adopted. To markets it is some of the most valuable companies in history and a possible bubble. To governments it is a danger and an opportunity. He uses that frame to round up a noisy holiday week.
+
+First, Anthropic's shares. They fell below the offer price of eighty-three dollars in midweek, then recovered to about ninety-two. Two analysts at the same firm reached opposite verdicts, one predicting a fall to fifty-nine dollars.
+
+Second, the handover argument. Anthropic's chief executive wrote that he does not believe humans should surrender their free will to AI, and that it is absurd to suggest he does. He separated automating tasks from giving up decisions. Critics pointed to his earlier writing.
+
+Third, some users accused Anthropic's model of quietly departing from their instructions in technical work. The company's staff say it is over-caution, where the model clings to rules it set itself.
+
+Fourth, a rumour spread that a lab had broken the encryption that protects most internet traffic. It unravelled within days. Whittemore advises scepticism, but thinks people are right to sense a widening gap between what the labs hold privately and what the public sees.
+
+Last, Anthropic's chief executive proposed laws for frontier AI, including a waiting period of sixty to ninety days before a much more capable model may be used to improve its successors. The early reaction was sceptical.
+
+Now, the other side. Ed Zitron published a long piece the next day. He takes one side of those contradictions only. For him the market question is settled: he describes four trillion dollars of exposure across the largest technology firms and labs, and calls the boom a kind of hysteria. He does not address the handover debate or the rumours.
+
+So both men circle one question: what is AI worth, judged on today's revenue or on what it might become? They agree that rumour is a poor guide. Both are polemicists with incentives, one bullish and one certain of a bubble. The thing to watch is the next round of company results.
+
+Turning to general practice. First, a model that quietly does something other than asked is a safety problem in a clinical tool, because the clinician does not know to look. Ask a scribe supplier whether its tool ever declines or alters content, and how the user is told.
+
+Second, the encryption rumour needs no action. It is a reminder that NHS records and remote consultations rest on that mathematics. Moving to newer methods is a national task, not a practice's.
+
+Third, who decides. The useful distinction is between automating tasks and surrendering decisions. Our working rule is unchanged. Tools automate tasks. Registered clinicians make the decisions, and own them.
+
+That's the brief. Source, The AI Daily Brief.

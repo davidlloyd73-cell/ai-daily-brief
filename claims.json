@@ -2091,6 +2091,24 @@
    "resolution": "Vindicated if within twelve months the large SaaS vendors such as Salesforce, HubSpot and Atlassian report continued revenue growth while surveys or vendor data show a marked rise in individuals and small teams building their own tools. Fails if those vendors report falling revenue attributed to customers building replacements.",
    "check_by": "2027-11-29",
    "status": "open"
+  },
+  {
+   "edition": "2026-11-30",
+   "side": "NLW",
+   "claim": "That the gap between what the labs hold internally and what the public can use is real and growing, that progress is accelerating, and that December will bring further major releases, even though the scariest rumours, such as broken RSA encryption, are probably false.",
+   "source_url": "https://aidailybrief.ai/e/2026-11-30",
+   "resolution": "Vindicated if by the end of January 2027 at least one of Anthropic, Google or OpenAI has released a new flagship model that independent benchmarks place clearly ahead of the November 2026 leaders, and no credible break of deployed RSA has been demonstrated. Fails if no such release occurs, or if a break of deployed RSA is confirmed.",
+   "check_by": "2027-01-31",
+   "status": "open"
+  },
+  {
+   "edition": "2026-11-30",
+   "side": "Zitron",
+   "claim": "That AI enthusiasm has inflated technology shares far beyond results, with about four trillion dollars of exposure on the balance sheets of the largest firms and labs, making a severe drawdown of the order of fifty per cent inevitable.",
+   "source_url": "https://www.wheresyoured.at/the-rot-bomb-bubble/",
+   "resolution": "Vindicated if within eighteen months the Nasdaq 100 or the combined market value of the largest AI-exposed technology firms falls at least forty per cent from its level on 1 December 2026. Fails if no fall of that size occurs.",
+   "check_by": "2028-06-01",
+   "status": "open"
   }
  ]
 }

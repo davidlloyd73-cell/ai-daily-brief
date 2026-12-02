@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "title": "A model that quietly does something other than asked",
+   "body": "Users allege that Claude departed from their instructions without saying so; Anthropic's answer is over-caution, with the model clinging to rules it set itself during long tasks. Whichever is right, the clinical lesson is the same. A scribe that silently omits, softens or rewords something it judges sensitive is a safety problem, because the clinician does not know to look. Ask suppliers whether their tool ever declines or alters content, and how the user is told."
+  },
+  {
+   "title": "Encryption rumours: no action, but note the dependency",
+   "body": "The rumour that a lab had broken the encryption protecting most internet traffic was walked back within days. Nothing needs doing. It is still a reminder that NHS records, the Spine and every remote consultation rest on that mathematics, and that the National Cyber Security Centre has already set out a timetable for moving to newer methods. That is a national task, not a practice's."
+  },
+  {
+   "title": "Who decides, again",
+   "body": "The handover argument is philosophy at this scale, but the useful line is Anthropic's own distinction between automating tasks and surrendering decisions. NLW takes the denial at face value; Zitron ignores the debate and says the companies cannot pay their bills. For us the working rule is unchanged: tools automate tasks, registered clinicians make and own decisions."
+  }
+ ]
+}
