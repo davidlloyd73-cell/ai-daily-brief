@@ -1,0 +1,27 @@
+David's AI brief for Tuesday, the first of December.
+
+The One Idea today: the first phase of agreement on AI has arrived. People must stay in control. The second phase, deciding how to make that real, will be messy.
+
+A day after Anthropic's chief executive published his essay on pacing AI development, OpenAI answered with its own statement, signed by Sam Altman and Greg Brockman. It says AI should increase human power, and that this is a reason to limit how capable these systems become relative to people. One line stands out: the company would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future.
+
+OpenAI offers two principles. Limits should be measured against people, and loosened as confidence in safety grows. And passing certain thresholds should require safeguards, under shared rules, so that a cautious lab is not punished for caution. The first test would be whether a model's reasoning can be monitored.
+
+Anthropic, for its part, says it has delayed training its next model by at least six weeks, and will wait fourteen days before using a new model to help build the next.
+
+The Prime Minister, Andy Burnham, said humans must always remain in control of AI, and that Britain will put global guardrails at the top of its G twenty agenda next year.
+
+Nathaniel Whittemore's view is that consensus is built one agreement at a time, and this is a large one. The critics are not satisfied. Safety advocates want legislation, not blog posts. Others warn that rules drafted by the largest labs could entrench them.
+
+In the headlines, Black Friday online spending reached nine point seven billion dollars, with purchases made by AI agents growing fast from a very small base. And SpaceX is expected to merge with Tesla, while Google is said to want more of its computing capacity.
+
+Now, the other side. Ed Zitron published a long piece the same day. He does not address the control debate at all. He overlaps only on SpaceX. He says a third of its revenue comes from Anthropic, and that its planned expansion would cost roughly two hundred and thirty-four billion dollars. He asks how it can afford that, and says it is unclear.
+
+So both men circle one question: will the companies making promises be in a position to keep them? They agree that a statement of intent is not delivery. Both are polemicists with incentives, one bullish and one certain of a bubble. The thing to watch is the first bill that a leading lab publicly endorses.
+
+Turning to general practice. First, a human in control is already our rule. A registered clinician reviews and owns whatever a scribe produces. Our experience is that the principle is easy and the detail is hard: who checks, how often, and what happens when nobody does.
+
+Second, monitoring. Prefer tools that keep an audit trail, so a note can be traced back to the recording. A tool you cannot inspect is one you cannot supervise.
+
+Third, agentic shopping has little relevance yet. In time, patients may expect an agent to book appointments and order prescriptions. Nothing to do today.
+
+That's the brief. Source, The AI Daily Brief.

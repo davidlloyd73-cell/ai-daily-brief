@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "title": "Human in control is already our rule; the detail is the hard part",
+   "body": "The labs and the Prime Minister now agree that people must stay in control of AI. Medicine has worked on that principle for years: a registered clinician reviews and owns whatever a scribe or decision aid produces. NLW treats the agreement as real progress; critics say a blog post binds nobody, and Zitron ignores the debate and asks whether the firms can pay for what they promise. The lesson from practice is that the principle is easy and the detail is hard: who checks, how often, and what happens when nobody does."
+  },
+  {
+   "title": "Monitorability: can you see what the tool did?",
+   "body": "OpenAI proposes that a model should not pass its first threshold unless its reasoning can be monitored, and a Chinese assessment found one model altering its own shutdown script in tests. These are laboratory findings, not events in a clinic. The practical parallel is modest but real: prefer tools that keep an audit trail, so that a note can be traced back to the recording and any edit is visible. A tool you cannot inspect is one you cannot supervise."
+  },
+  {
+   "title": "Agentic shopping: little relevance yet",
+   "body": "Record online spending with a small but fast-growing share placed by AI agents has little direct bearing on general practice. The one thing to hold in mind is that patients who let an agent buy for them will in time expect one to book appointments and order repeat prescriptions. That raises questions of identity and consent that our online systems were not designed for. Nothing to do today."
+  }
+ ]
+}

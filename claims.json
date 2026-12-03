@@ -2109,6 +2109,24 @@
    "resolution": "Vindicated if within eighteen months the Nasdaq 100 or the combined market value of the largest AI-exposed technology firms falls at least forty per cent from its level on 1 December 2026. Fails if no fall of that size occurs.",
    "check_by": "2028-06-01",
    "status": "open"
+  },
+  {
+   "edition": "2026-12-01",
+   "side": "NLW",
+   "claim": "That broad agreement on the principle that people must remain in control of AI is a real first phase of consensus, and that early 2027 will be spent turning it into specific policy and practice.",
+   "source_url": "https://aidailybrief.ai/e/2026-12-01",
+   "resolution": "Vindicated if by the end of April 2027 a bill or formal government proposal on pacing or gating frontier AI development has been introduced in the United States Congress, the California legislature or the United Kingdom, with public support from Anthropic or OpenAI. Fails if no such proposal with lab support has been introduced by then.",
+   "check_by": "2027-04-30",
+   "status": "open"
+  },
+  {
+   "edition": "2026-12-01",
+   "side": "Zitron",
+   "claim": "That SpaceX cannot plausibly finance or power its planned expansion from about three gigawatts of compute to more than thirteen by the end of 2027, at a cost he puts at roughly 234 billion dollars.",
+   "source_url": "https://www.wheresyoured.at/the-rot-bomb-bubble/",
+   "resolution": "Vindicated if by the end of 2027 SpaceX or its merged successor has not brought roughly thirteen gigawatts of compute on line, or has publicly cut or delayed the expansion. Fails if credible reporting shows the capacity was delivered broadly on schedule.",
+   "check_by": "2028-01-31",
+   "status": "open"
   }
  ]
 }
