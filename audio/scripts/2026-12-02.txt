@@ -1,0 +1,19 @@
+David's AI brief for Wednesday, the second of December.
+
+The One Idea today: Amazon has released an open AI model called Ergo, and it does not need to be the best in the world. It needs to be the best model for a company to take away and train on its own data.
+
+Jeff Bezos announced it himself. Ergo is the strongest open model yet from an American company, and anyone may download it, alter it, and run it on their own machines. On independent tests it still sits well behind the leading proprietary models, at roughly the level they reached six months ago. Nathaniel Whittemore argues that the gap misses the point. Large organisations are increasingly wary of what AI costs, and of sending their private data to the laboratories. So they are starting to train their own specialised models. For that, they want a capable base they can own, ideally from the cloud provider they already use. It is the old Amazon approach: give away the model, charge for the computing. He expects this to be a major contest next year.
+
+In the headlines, OpenAI expects to spend forty-five billion dollars more than it earns this year, against a forecast of twenty-five billion in January, and is struggling to close a funding round. Google plans to rebuild its search engine as a personal agent, after a sharp fall in search volume. Meta's pocket AI device has gone on sale. And the head of Nvidia spent twelve hours answering questions in Congress about chips diverted to China.
+
+Now, the other side. Ed Zitron's long piece of the day before does not mention Ergo, but it challenges the premise. He argues that the cloud firms, Amazon included, depend on two customers for their AI growth, and that no other companies have anything close to the computing demands of Anthropic and OpenAI. If that is right, there is no large enterprise market waiting for Ergo.
+
+So both men circle one question: who actually pays for AI computing? They agree that OpenAI's finances look fragile. Both are polemicists with incentives, one bullish and one certain of a bubble. The thing to watch is whether Amazon starts reporting revenue from customers training their own models.
+
+Turning to general practice. First, a model you can own. The attraction for the NHS is plain: patient data need not leave for a laboratory overseas, and the cost is known. The catch is that a model trained on clinical records still needs someone to test it, maintain it and answer for it. That is a job for a national body or a large supplier, not a practice.
+
+Second, supplier fragility. Many AI scribe products are a thin layer over one of two laboratories. It is reasonable to ask a supplier which model sits underneath, what happens if it is withdrawn or repriced, and whether your notes can be taken elsewhere.
+
+Third, search becoming an agent has only modest relevance. Patients already arrive with an AI summary of their symptoms. In time it will come from an agent that knows their history. For now, simply ask where the advice came from.
+
+That's the brief. Source, The AI Daily Brief.

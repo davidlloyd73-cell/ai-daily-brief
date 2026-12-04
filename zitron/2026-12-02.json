@@ -1,0 +1,9 @@
+{
+ "match": true,
+ "source_title": "The Rot-Bomb Bubble",
+ "source_url": "https://www.wheresyoured.at/the-rot-bomb-bubble/",
+ "source_date": "2026-12-01",
+ "same_day": false,
+ "other_side": "Zitron's piece, published the day before, does not mention Ergo, but it attacks the premise the episode rests on: that enterprises are a large, independent market for AI compute. He argues that the cloud firms, Amazon included, depend on two customers for their AI growth, and writes: \"There are no other companies with anything close to Anthropic and OpenAI's compute demands.\" He adds that most AI start-ups are unprofitable wrappers around those two labs' models, and that OpenAI's difficulty raising money puts the cloud firms' expected revenue at risk.",
+ "truth_beneath": "The variable both men orbit is who actually pays for AI compute. Both accept as fact that OpenAI is burning far more cash than it forecast and is struggling to raise money, and that the cloud firms' AI revenue leans heavily on the two leading labs. The empirical question is whether ordinary enterprises become large buyers of compute in their own right; the observable is whether Amazon and its rivals begin to report AI revenue from customers training and running their own models, separate from the labs. The residue is worldview: whether a firm's wish to own its model is durable demand or a passing enthusiasm. For Whittemore to be vindicated, fine-tuning on open models must become a visible line of cloud revenue during 2027. For Zitron, the labs must remain the only customers of any size, so that their troubles become the cloud firms' troubles. Both are polemicists with incentives: Whittemore bullish and anti-doom, Zitron bubble-certain and anti-hype. The signal is that both see OpenAI's finances as fragile. Watch Amazon's cloud disclosures."
+}

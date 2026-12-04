@@ -2127,6 +2127,24 @@
    "resolution": "Vindicated if by the end of 2027 SpaceX or its merged successor has not brought roughly thirteen gigawatts of compute on line, or has publicly cut or delayed the expansion. Fails if credible reporting shows the capacity was delivered broadly on schedule.",
    "check_by": "2028-01-31",
    "status": "open"
+  },
+  {
+   "edition": "2026-12-02",
+   "side": "NLW",
+   "claim": "That enterprises fine-tuning their own models on strong open base models such as Amazon's Ergo will become a major enterprise AI battleground in 2027, without the base model needing to be state of the art.",
+   "source_url": "https://aidailybrief.ai/e/2026-12-02",
+   "resolution": "Vindicated if by the end of September 2027 Amazon or credible reporting identifies enterprise fine-tuning of open models as a material driver of cloud AI revenue, or at least two other large American firms have released competing open base models aimed at enterprise fine-tuning. Fails if neither has happened.",
+   "check_by": "2027-09-30",
+   "status": "open"
+  },
+  {
+   "edition": "2026-12-02",
+   "side": "Zitron",
+   "claim": "That no customers come close to Anthropic and OpenAI in demand for AI compute, so the cloud firms' AI revenue growth depends on those two labs being able to pay.",
+   "source_url": "https://www.wheresyoured.at/the-rot-bomb-bubble/",
+   "resolution": "Vindicated if, through results for the third quarter of 2027, company disclosures or credible analyst estimates still show Anthropic and OpenAI providing the majority of the large cloud firms' AI revenue. Fails if those firms disclose that other enterprise customers make up most of it.",
+   "check_by": "2027-11-30",
+   "status": "open"
   }
  ]
 }
