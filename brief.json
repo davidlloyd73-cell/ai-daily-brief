@@ -1,291 +1,283 @@
 {
-  "date": "2026-12-02",
-  "title": "Bezos Is Back With America\u2019s Best Open AI Model",
-  "dek": "Amazon drops Ergo, the strongest American open-weight model yet, and it's Jeff Bezos himself who announces it. It's a bet that enterprises worried about cost and data sovereignty want a base model they can own. Also in this episode: Meta's Muse Charm goes on sale, OpenAI's cash crunch deepens, Google plans to rebuild Search as a personal agent, and Jensen Huang spends twelve hours on the Hill.",
-  "source": "https://aidailybrief.ai/e/2026-12-02",
+  "date": "2026-12-03",
+  "title": "Why OpenAI and Anthropic Must Release Their Secret Models",
+  "dek": "The NSA's cryptic post-quantum alert, issued after frontier labs disclosed cryptography discoveries, exposes how far internal AI may be running ahead of public AI. Dwarkesh Patel's proposal to make labs publicly deploy a model before using it to build its successor is drawing rare agreement from safetyists and accelerationists alike.",
+  "source": "https://aidailybrief.ai/e/2026-12-03",
   "oneIdea": {
-    "headline": "Ergo doesn't have to be state-of-the-art. It has to be the best base model to train from.",
-    "summary": "Amazon's Ergo is the first US open model past a trillion parameters and the strongest American open model by a wide margin. It still trails the proprietary frontier by 20-plus points. That gap misses the point. Enterprises are increasingly wary of AI costs and of shipping proprietary data to the labs, so they're fine-tuning their own models. For that, what matters is a strong, ownable base model, ideally from the cloud you already run on. It's the old AWS playbook: free model, paid compute. With Trainium chips underneath and Bezos promoting it from the top rope, Amazon is making a serious play for what could be a massive enterprise battleground in 2027."
+    "headline": "If a model is too dangerous for the public, it's too dangerous to build its successor.",
+    "summary": "Labs are increasingly holding back their most powerful models while using them internally, and the gap may only widen as competition commoditizes intelligence and labs consider selling outputs instead of models. Dwarkesh Patel's fix: no model can help build the next one until it has been publicly deployed, initially for 90 days. Accelerationists like it because it blocks monopoly. Many safety-minded people like it because real-world deployment is the only alignment eval we have. Critics argue over the details, not the principle. NLW thinks that shared ground is a rare and powerful foundation for the next phase of AI policy."
   },
   "gpCorner": {
     "note": "AI commentary for UK general practice; not from the podcast",
     "items": [
       {
-        "title": "A model you can own: the case and the catch",
-        "body": "The appeal of an open model that can be trained and run on your own servers is the one the NHS feels most sharply: patient data need not leave to a laboratory overseas, and the running cost is known. NLW thinks this will be a large market next year; Zitron doubts that anyone beyond the two big labs buys computing at scale. For general practice the catch is practical. Ergo performs like a proprietary model from six months ago, and a model trained locally on clinical records still needs someone to test it, maintain it and answer for it. That is a job for a national body or a large supplier, not a practice."
+        "title": "Encryption: from rumour to an official warning",
+        "body": "On Monday the story of broken encryption was a rumour that had been walked back. It is now an advisory from the American National Security Agency, backed by eight large technology firms, urging a move to newer methods of encryption. What has actually been found is not public and the experts quoted disagree. For a practice there is still nothing to do beyond the ordinary: keep machines and browsers updated, and do not delay supplier updates. The migration of NHS systems is a national job, and the National Cyber Security Centre already has a timetable for it. Zitron has published nothing on this, so there is no opposing view to weigh."
       },
       {
-        "title": "Supplier fragility is now a clinical safety question",
-        "body": "OpenAI expects to spend forty-five billion dollars more than it earns this year and is struggling to raise money. Both commentators accept this. Zitron adds that most AI start-ups are thin layers over one of two laboratories and lose money themselves. Many scribe products fit that description. It is reasonable to ask a supplier which model sits underneath, what happens if it is withdrawn or repriced, and whether your notes and settings can be taken elsewhere."
+        "title": "Real-world use as the only real test",
+        "body": "The argument that a model's faults only show under broad, prolonged public use is one medicine recognises. Trials find the common problems; the rare and the odd appear after launch, which is why we have Yellow Cards. The same applies to AI scribes. Errors found in ordinary surgeries are the evidence that matters, so they are worth reporting to the supplier and recording as significant events, not quietly corrected."
       },
       {
-        "title": "Search becoming an agent: modest relevance",
-        "body": "Google plans to turn search into a personal agent, and Meta is selling a pocket device that does the same. The link to practice is indirect. Patients already arrive with an AI summary of their symptoms; in time the summary will come from an agent that knows their history and has booked the appointment. Nothing to act on now, beyond asking where the advice came from."
+        "title": "Private models on your own premises: one for trusts, not practices",
+        "body": "Amazon will now install and run leading models inside a customer's own data centre, so that neither Amazon nor the laboratory sees the data. That answers a real NHS concern about where patient information goes, but it suits a trust or a national body with a data centre and staff to run it. It has little direct relevance to a GP surgery."
       }
     ]
   },
-  "the_other_side": {
-    "source": "The Rot-Bomb Bubble",
-    "url": "https://www.wheresyoured.at/the-rot-bomb-bubble/",
-    "date": "2026-12-01",
-    "same_day": false,
-    "text": "Zitron's piece, published the day before, does not mention Ergo, but it attacks the premise the episode rests on: that enterprises are a large, independent market for AI compute. He argues that the cloud firms, Amazon included, depend on two customers for their AI growth, and writes: \"There are no other companies with anything close to Anthropic and OpenAI's compute demands.\" He adds that most AI start-ups are unprofitable wrappers around those two labs' models, and that OpenAI's difficulty raising money puts the cloud firms' expected revenue at risk."
-  },
-  "the_truth_beneath": {
-    "text": "The variable both men orbit is who actually pays for AI compute. Both accept as fact that OpenAI is burning far more cash than it forecast and is struggling to raise money, and that the cloud firms' AI revenue leans heavily on the two leading labs. The empirical question is whether ordinary enterprises become large buyers of compute in their own right; the observable is whether Amazon and its rivals begin to report AI revenue from customers training and running their own models, separate from the labs. The residue is worldview: whether a firm's wish to own its model is durable demand or a passing enthusiasm. For Whittemore to be vindicated, fine-tuning on open models must become a visible line of cloud revenue during 2027. For Zitron, the labs must remain the only customers of any size, so that their troubles become the cloud firms' troubles. Both are polemicists with incentives: Whittemore bullish and anti-doom, Zitron bubble-certain and anti-hype. The signal is that both see OpenAI's finances as fragile. Watch Amazon's cloud disclosures."
-  },
+  "the_other_side": null,
+  "the_truth_beneath": null,
   "headlines": [
     {
-      "id": "muse-charm-on-sale",
-      "headline": "Meta's Muse Charm hits the market in time for Christmas",
+      "id": "openai-models-in-grok-build",
+      "headline": "Hell freezes over: OpenAI models land in Grok Build",
       "type": "insight",
       "segment": "headlines",
       "timestamp": "01:00",
       "attribution": null,
-      "summary": "The Tamagotchi-like device Zuckerberg called a prototype in September is now on pre-order at $299. It has a small screen, two cameras, a microphone, and 12 months of free Verizon coverage so it works without a phone, and for now the only way to order one is to ask your Muse to buy it. It's the first real test of a standalone AI device from a major tech company.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#muse-charm-on-sale"
+      "summary": "Months after Altman and Musk traded public insults and OpenAI cut off the former Cursor over distillation concerns, the full GPT-6 family, including Astra and Sol 6.2, is now available in Grok Build. One catch: bundled usage now covers only SpaceX models, so users bring their own tokens for everything else. Business considerations won out over personal feuds.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#openai-models-in-grok-build"
     },
     {
-      "id": "muse-charm-reviews",
-      "headline": "Early reviewers say the Charm covers a lot of why we reach for our phones",
+      "id": "dot-plus-tier-europe",
+      "headline": "OpenAI's Dot drops to $20 and arrives in Europe",
       "type": "insight",
       "segment": "headlines",
-      "timestamp": "02:00",
+      "timestamp": "03:00",
       "attribution": null,
-      "summary": "Mark Gurman's test unit ordered food, shopped Black Friday deals, booked a haircut, handled email, and gave him flight updates. Skeptics point to the price and note that business users will have a hard time expensing a device tied to personal Meta accounts. Meanwhile, people are asking where OpenAI's Jony Ive device is, roughly a year and a half after that project started.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#muse-charm-reviews"
+      "summary": "OpenAI's personal agent is now available to all Plus subscribers, not just $100-a-month Pro users, and it has launched across Europe, where Meta's rival agent Muse still isn't available. Perception of the product has improved a lot, and some users say they haven't opened classic ChatGPT since getting Dot.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#dot-plus-tier-europe"
     },
     {
-      "id": "openai-45b-burn",
-      "headline": "OpenAI expects to burn $45 billion this year",
+      "id": "openai-cowboy-labs",
+      "headline": "OpenAI reportedly in talks to buy an agent marketplace",
       "type": "insight",
       "segment": "headlines",
       "timestamp": "04:00",
       "attribution": null,
-      "summary": "According to The Information, OpenAI told investors it expects to burn $45B this year, well above the $25B it forecast in January, and to lose another $40B next year. The offset is revenue: OpenAI expects to end the year at $35B and forecasts revenue to triple next year.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#openai-45b-burn"
+      "summary": "Cowboy Labs runs a kind of agentic TaskRabbit: users hire agents that work in private sandboxes, so builders never reveal their code or prompts. The pitch looks a little dated now that general agents can handle most tasks given the right data, which leaves open the question of whether OpenAI wants the marketplace, the team, or something new.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#openai-cowboy-labs"
     },
     {
-      "id": "billion-users-albatross",
-      "headline": "A billion free users: a cost center or an opportunity?",
+      "id": "aws-ai-factories",
+      "headline": "AWS will run private OpenAI and Anthropic models in your own data center",
+      "type": "insight",
+      "segment": "headlines",
+      "timestamp": "05:00",
+      "attribution": null,
+      "summary": "AWS AI Factories installs NVIDIA or Trainium hardware in a customer's data center and services it there, letting enterprises run proprietary frontier models where neither Amazon nor the labs see their data or prompts. It's aimed squarely at the rising data-sovereignty concerns of enterprise buyers.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#aws-ai-factories"
+    },
+    {
+      "id": "amazon-self-fulfilling-prophecy",
+      "headline": "Amazon is betting on enterprise control, and trying to make that bet come true",
       "type": "take",
       "segment": "headlines",
       "timestamp": "06:00",
       "attribution": null,
-      "summary": "A viral post argued that ChatGPT's free users are now OpenAI's most expensive liability, since Claude has taken the paying customers and Google can outlast everyone on compute. NLW notes the debate goes back to fall 2025 and turns on your beliefs about AI advertising and commerce. Either way, a billion users is a challenge a lot of entrepreneurs would kill for.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#billion-users-albatross"
+      "summary": "Pair private frontier-model hosting with Amazon's leading open-source model, Ergo, and Amazon wins either way: enterprises that want private proprietary models and enterprises that move to open source both land on AWS. The more infrastructure makes control available, the more this looks like an attempt at a self-fulfilling prophecy.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#amazon-self-fulfilling-prophecy"
     },
     {
-      "id": "openai-round-struggles",
-      "headline": "OpenAI's funding pool is running dry",
+      "id": "jeff-dean-discovery-loop-3",
+      "headline": "Jeff Dean raises $1.2B to close the loop",
       "type": "insight",
       "segment": "headlines",
       "timestamp": "06:00",
       "attribution": null,
-      "summary": "The FT reports OpenAI is still struggling to close a $20B raise at $1.25T. That round was already cut from a $30B target, and the valuation was trimmed from $1.4T. One financial advisor said not a single client wanted in and described \"lots of arm twisting with existing investors.\" Another investor called OpenAI the biggest loser from Anthropic's IPO.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#openai-round-struggles"
+      "summary": "Google's former chief scientist and employee number 30 has launched Discovery Loop, which aims to automate the experimentation behind scientific and engineering breakthroughs. It already runs more than 5,000 automated improvement loops, with agents working on its models and infrastructure, and is sharing early results with select companies.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#jeff-dean-discovery-loop-3"
     },
     {
-      "id": "softbank-debt-high-teens",
-      "headline": "OpenAI's usual backers are tapped out",
+      "id": "google-tops-openrouter-spend",
+      "headline": "Google overtakes Anthropic in OpenRouter spend",
       "type": "insight",
       "segment": "headlines",
       "timestamp": "07:00",
       "attribution": null,
-      "summary": "Nvidia is in no position to make another multi-billion-dollar bet. SoftBank warned that its $10B loan for its last OpenAI investment could be forced into early repayment because of a \"significant decrease in the fair value\" of its OpenAI shares. Lenders are discussing high-teens interest rates with SB Energy for a data center built around OpenAI's chips.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#softbank-debt-high-teens"
+      "summary": "After the Gemini 4 Carbon and Neon releases, Google models beat Anthropic's in user spend on OpenRouter for the first time in 2026. Because Google's models are much cheaper, leading on spend rather than just tokens implies a large wave of usage. The data covers only a single day, but it's still being read as a strong signal.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#google-tops-openrouter-spend"
     },
     {
-      "id": "google-personal-knowledge-agent",
-      "headline": "Google plans to turn Search into a personal agent",
+      "id": "vercel-claude-first-teams",
+      "headline": "Claude-first teams are the ones adding Gemini",
+      "type": "insight",
+      "segment": "headlines",
+      "timestamp": "07:00",
+      "attribution": null,
+      "summary": "On Vercel's AI Gateway, early Carbon spend came mostly from teams new to the platform. Since Neon, though, 53% of Google spend has come from Claude-first teams adding Gemini to their mix, with a decent chunk from OpenAI-first teams too. Vercel CEO Guillermo Rauch called it a turn of events.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#vercel-claude-first-teams"
+    },
+    {
+      "id": "ramp-switching-friction",
+      "headline": "Outside the dev bubble, Google is still a rounding error",
       "type": "insight",
       "segment": "headlines",
       "timestamp": "08:00",
       "attribution": null,
-      "summary": "A multi-year roadmap from Search chief Liz Reid, reported by Business Insider, aims to evolve Search \"from primarily finding to also doing.\" The goal is a proactive personal knowledge agent that combines search engine, chatbot, and agent, with deep access to a user's apps, data, and preferences. Google increasingly sees that personal context as its real moat.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#google-personal-knowledge-agent"
+      "summary": "Ramp's broader spend data still shows Anthropic at 61% and OpenAI at 35%. Economist Eric Karazian pushed back on critics, saying they overrate the adoption they've personally seen and underrate the inherent friction of moving workflows to a new model provider.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#ramp-switching-friction"
     },
     {
-      "id": "search-volume-plunge",
-      "headline": "With search volume collapsing, Google has to disrupt itself",
-      "type": "take",
+      "id": "neon-eating-claude",
+      "headline": "Neon is eating Claude, not GPT",
+      "type": "insight",
       "segment": "headlines",
       "timestamp": "09:00",
       "attribution": null,
-      "summary": "Search volume fell at a 40% annualized pace in October, after a quarter in which Google missed on search revenue. Features like Preferred Sources do little when users' preferred source is becoming an AI agent. Remaking its central product risks backlash, but NLW argues Google can't win back its search monopoly by sitting on its hands.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#search-volume-plunge"
+      "summary": "Among AI coding power users on T3 Code, Gemini gained 15% usage share after Neon, almost all of it from Anthropic, with roughly one-sixth of Claude workflows switching. OpenAI's 20% share held steady, slipping just one point. The evidence is early, but Google looks very much back in the game.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#neon-eating-claude"
     },
     {
-      "id": "jensen-open-models-pitch",
-      "headline": "Jensen's written testimony makes the case for open models",
+      "id": "sanders-national-emergency",
+      "headline": "Bernie Sanders declares AI a national emergency",
       "type": "insight",
       "segment": "headlines",
-      "timestamp": "10:00",
+      "timestamp": "09:00",
       "attribution": null,
-      "summary": "Huang's prepared remarks argued that America must win the global AI competition by exporting its stack as a global standard. He warned that export controls hand Huawei a \"protected home market\" and called open models a pillar of US strategy: \"The freedom to build with AI should be broadly shared by all Americans, not limited to a handful of companies.\"",
-      "link": "https://aidailybrief.ai/e/2026-12-02#jensen-open-models-pitch"
+      "summary": "On the Senate floor, Sanders warned that Congress is allowing a product that experts say could wipe out humanity to be developed \"without even the most basic safeguards.\" His current bill would ban superintelligent AI and impose jail terms on anyone who develops it.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#sanders-national-emergency"
     },
     {
-      "id": "jensen-twelve-hours",
-      "headline": "Twelve hours, eight lawyers, and a lot of \"I don't remember\"",
+      "id": "too-dangerous-to-release-too-dangerous-to-use",
+      "headline": "Some version of this should become policy",
+      "type": "take",
+      "segment": "main",
+      "timestamp": "13:00",
+      "attribution": null,
+      "summary": "The proposal: Anthropic, OpenAI and eventually Google DeepMind shouldn't be allowed to secretly keep and use their most powerful models. If a model is too powerful to release, it should be too powerful for the labs to use as well. NLW argues this could unite safetyists and accelerationists as a shared foundation for the next phase of AI.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#too-dangerous-to-release-too-dangerous-to-use"
+    },
+    {
+      "id": "nsa-post-quantum-advisory",
+      "headline": "The NSA says migrate to post-quantum now, citing frontier-lab discoveries",
       "type": "insight",
-      "segment": "headlines",
-      "timestamp": "12:00",
+      "segment": "main",
+      "timestamp": "14:00",
       "attribution": null,
-      "summary": "Jensen Huang's closed-door session with House leaders yielded mostly non-answers on Megaspeed and chip diversion. Ranking Democrat Gregory Meeks did flag one shift: Huang acknowledged under oath that some Nvidia chips have been diverted to China, which contradicts his earlier denials.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#jensen-twelve-hours"
+      "summary": "The NSA's advisory says frontier companies responsibly disclosed discoveries affecting cryptographic systems in current use. It appears unrelated to Anthropic's earlier lattice-attack disclosure, which needs a quantum computer that doesn't exist yet. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle then jointly backed the guidance, setting off a frenzy of speculation.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#nsa-post-quantum-advisory"
     },
     {
-      "id": "mast-willful-blindness",
-      "headline": "This is clearly a case of willful blindness.",
+      "id": "prince-do-not-ignore",
+      "headline": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal.",
       "type": "quote",
-      "segment": "headlines",
-      "timestamp": "13:00",
-      "attribution": "Rep. Brian Mast, chair of the House Foreign Affairs Committee",
-      "summary": "Mast said Huang was evasive in the face of \"very direct, reasonable questions\" and frequently pointed to Nvidia general counsel Tim Teeter as the decision maker on export compliance and customer due diligence. Teeter testifies next, and Huang returns Thursday for a public Senate Banking hearing.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#mast-willful-blindness"
+      "segment": "main",
+      "timestamp": "16:00",
+      "attribution": "Matthew Prince, Cloudflare CEO",
+      "summary": "Prince added that he couldn't share all the details yet but that moving encrypted systems to post-quantum, \"maybe more appropriately called post-AI,\" standards is urgent. Experts are split on what's actually exposed: Google's Filippo Valsorda guesses certain elliptic curves are vulnerable, while Nadeem Kobeissi calls that analysis misleading.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#prince-do-not-ignore"
     },
     {
-      "id": "vance-ballroom-revelations",
-      "headline": "Hearing reveals Jensen's ties to the White House",
-      "type": "insight",
-      "segment": "headlines",
-      "timestamp": "13:00",
+      "id": "leak-chain-incentives",
+      "headline": "Secret doom plus clout-chasing is no way to manage anything",
+      "type": "take",
+      "segment": "main",
+      "timestamp": "18:00",
       "attribution": null,
-      "summary": "Huang admitted he speaks with President Trump once or twice a quarter and regularly deleted the president's messages, a practice he pledged to change. Ro Khanna said Vice President Vance called Nvidia's board to urge Huang's return as CEO. Khanna also said Huang confirmed that an administration official asked for a $25M contribution to Trump's ballroom shortly before Commerce approved H200 exports.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#vance-ballroom-revelations"
+      "summary": "Critics called the rollout irresponsible and panic-inducing, and Vitalik Buterin said it turned cryptography into \"a toxic social game\" of climbing the leak chain. NLW fiercely agrees. Insiders holding apocalyptic-sounding secrets, plus posters desperate for any crumb of them, create a terrible incentive loop.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#leak-chain-incentives"
     },
     {
-      "id": "lutnick-megaspeed-pressure",
-      "headline": "Lutnick ducks the Senate as the Megaspeed story widens",
-      "type": "insight",
-      "segment": "headlines",
-      "timestamp": "15:00",
-      "attribution": null,
-      "summary": "Commerce Secretary Lutnick withdrew from next week's Senate Banking hearing. Chair Tim Scott says he is prepared to compel attendance. The WSJ editorial board's \"Trump-Lutnick Enterprises Inc.\" op-ed attacked the administration's government-stake policy, and the NYT reports Nvidia shipped $800M in chips to Megaspeed after adding it to its exclusion list.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#lutnick-megaspeed-pressure"
-    },
-    {
-      "id": "ergo-bezos-announces",
-      "headline": "Bezos announces Amazon's Ergo, America's strongest open model",
+      "id": "internal-external-asymmetry",
+      "headline": "The real problem isn't the panic. It's the power gap.",
       "type": "insight",
       "segment": "main",
       "timestamp": "19:00",
       "attribution": null,
-      "summary": "Bezos announced it himself on X: a 1.1-trillion-parameter mixture-of-experts model with 55B active parameters per token. Users can fine-tune it, modify it, build it into commercial products, and run it on their own hardware or on Bedrock. It ranks number one or two among open models on the benchmarks.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#ergo-bezos-announces"
+      "summary": "Dwarkesh Patel notes that within months, AI went from solving some open math problems to internal-only models that apparently found ways to break widely used cryptography. Beyond the discourse problem, he argues, the gap between what labs hold and what the public can access is becoming an asymmetry of power we shouldn't tolerate.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#internal-external-asymmetry"
     },
     {
-      "id": "amazon-out-of-nowhere",
-      "headline": "Amazon was supposed to be out of the model game",
-      "type": "insight",
+      "id": "dwarkesh-deploy-before-rsi",
+      "headline": "Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.",
+      "type": "quote",
       "segment": "main",
       "timestamp": "20:00",
-      "attribution": null,
-      "summary": "The two generations of Nova models made approximately zero impact. Over the summer Amazon shuttered its AGI lab and laid off most of its AI researchers, and most people assumed it would settle for infrastructure plus its stakes in OpenAI and Anthropic. Instead, VP Peter DeSantis says Amazon spent the year reinventing its model-building pipeline, and Ergo is the first result.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#amazon-out-of-nowhere"
+      "attribution": "Dwarkesh Patel",
+      "summary": "Building on Dario Amodei's idea of a 60-to-90-day wait before a model can help train a more capable one, Patel's amendment says the model must be publicly deployed during that wait. Labs needn't release every model, but anything too risky for the public can't be used to build its successor.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#dwarkesh-deploy-before-rsi"
     },
     {
-      "id": "trillion-parameter-barrier",
-      "headline": "The first American open model past a trillion parameters",
+      "id": "public-safety-is-a-subset",
+      "headline": "The data center may be the most dangerous place to deploy an untrusted model",
       "type": "insight",
       "segment": "main",
       "timestamp": "21:00",
       "attribution": null,
-      "summary": "Previous US open models came close but stayed under the line: Thinking Machines' Inkling at 952B and Meta's Muse Spark Open at 816B. Most open models sit around 500-600B parameters. Pre-training at a trillion requires a far larger cluster than most labs can access, which is why ultra-large models have mostly come from OpenAI and Anthropic.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#trillion-parameter-barrier"
+      "summary": "Patel argues that making a model safe for public use is a subset of what you must solve before trusting it to build its successor. If monitors can't catch a model helping make a bioweapon, they can't catch a rogue agent swarm poisoning training data or leaving backdoors. NLW notes you don't need to share Patel's risk estimates to accept that logic.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#public-safety-is-a-subset"
     },
     {
-      "id": "ergo-benchmarks",
-      "headline": "Ergo is competitive with Chinese open models, still well behind the frontier",
-      "type": "insight",
-      "segment": "main",
-      "timestamp": "22:00",
-      "attribution": null,
-      "summary": "Ergo scored 38 on the Artificial Analysis Intelligence Index. That's 7 points ahead of Inkling 2 Small, 24 ahead of Nvidia's Nemotron 3.5, and 9 behind Kimi 3.1 Pro. The top proprietary models are all above 60, which puts Ergo roughly at the level of a six-month-old proprietary model.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#ergo-benchmarks"
-    },
-    {
-      "id": "ergo-cost-per-task",
-      "headline": "Cheap for an open model, but not cheap enough to lure people off proprietary",
-      "type": "insight",
-      "segment": "main",
-      "timestamp": "23:00",
-      "attribution": null,
-      "summary": "Ergo's benchmark run cost $1.67 per task, compared with $3.68 for Kimi K3.1 Pro and $5.01 for GLM 5.3. But GPT 6.2 Sol delivers stronger scores at $1.01 per task, so neither cost nor performance is likely to drive switching away from the proprietary models.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#ergo-cost-per-task"
-    },
-    {
-      "id": "ergo-early-reviews",
-      "headline": "First impressions: the benchmarks look about right",
-      "type": "insight",
-      "segment": "main",
-      "timestamp": "23:00",
-      "attribution": null,
-      "summary": "Early testers are split. One said it felt like a model from 15 months ago. Another got a competent PCB design at a tenth of the cost of a rival model. Hugging Face's head of product found it \"excellent and very refreshing,\" but noted it \"wants vision so bad\" and kept hunting for image models to compensate.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#ergo-early-reviews"
-    },
-    {
-      "id": "ergo-missing-the-point",
-      "headline": "Measuring Ergo against the state of the art misses the point",
+      "id": "labs-sell-outputs-not-models",
+      "headline": "Commoditization could push labs to keep their best models in-house",
       "type": "take",
+      "segment": "main",
+      "timestamp": "23:00",
+      "attribution": null,
+      "summary": "Patel expects the internal-external gap to widen as deployment gets costlier. NLW adds a market reason: if competition flattens the price of intelligence, labs may stop selling models to companies like Pfizer and make and patent the drugs themselves. Anthropic already has a wet lab, and in that world the best models become a competitive advantage to hoard.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#labs-sell-outputs-not-models"
+    },
+    {
+      "id": "real-world-only-eval",
+      "headline": "The real world is the only alignment eval we have",
+      "type": "insight",
       "segment": "main",
       "timestamp": "24:00",
       "attribution": null,
-      "summary": "The real news is another competent American open-weight model, from a US lab that can credibly compete. This could be the first in a string of releases rather than a one-off.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#ergo-missing-the-point"
+      "summary": "Iterative deployment can't work if intermediate systems are never deployed, Patel argues. Only broad, long-term use shows whether a model is dishonest, score-seeking or jaggedly incompetent. And the public can't wake up to models it never sees, so no amount of lab explanation substitutes for people using them.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#real-world-only-eval"
     },
     {
-      "id": "free-model-paid-compute",
-      "headline": "Free model, paid compute: the old AWS playbook",
+      "id": "utilities-not-everything-companies",
+      "headline": "Public utilities, not everything companies",
       "type": "insight",
       "segment": "main",
       "timestamp": "25:00",
       "attribution": null,
-      "summary": "Many see US open-source leadership as a natural fit for Amazon. As one observer put it, \"your margin is my opportunity.\" Open-model researcher Nathan Lambert argues that the most reasonable path for American open weights is hyperscalers releasing strong models to support their clouds. If models become interchangeable, Amazon wins by selling infrastructure to whoever wins.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#free-model-paid-compute"
+      "summary": "Patel's core worry is that the intelligence explosion will concentrate power in whoever runs the leading labs. That has traditionally been the accelerationists' concern. He's writing now because Congress is drafting rules to slow recursive self-improvement, and he fears their default will be to block deployment, which he calls extremely counterproductive.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#utilities-not-everything-companies"
     },
     {
-      "id": "hugging-face-state-of-open",
-      "headline": "Hugging Face: the open frontier is two to five months behind",
+      "id": "strange-bedfellows",
+      "headline": "Garry Tan and Max Tegmark agree on something",
       "type": "insight",
       "segment": "main",
       "timestamp": "26:00",
       "attribution": null,
-      "summary": "Hugging Face's fall 2026 report counts over three million open-weight models and over a million datasets. Open models are near-frontier on coding and agentic tasks at a fraction of the token price, but lag on newer capabilities like advanced scientific research. Robotics datasets grew 15\u00d7 over the past year and now rank second only to text generation.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#hugging-face-state-of-open"
+      "summary": "Accelerationists like YC's Garry Tan, who calls withholding frontier models \"self-preferencing,\" and Replit's Amjad Masad, who praised the proposal for harnessing competitive dynamics rather than fighting them, are lining up next to safety figure Max Tegmark, who simply wrote \"I agree.\" Others stress that self-policing by profit-driven labs is a losing bet.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#strange-bedfellows"
     },
     {
-      "id": "trainium-coming-out-party",
-      "headline": "Ergo doubles as a coming-out party for Trainium",
+      "id": "critiques-are-about-details",
+      "headline": "The critiques target the details, not the principle",
       "type": "insight",
       "segment": "main",
-      "timestamp": "27:00",
+      "timestamp": "28:00",
       "attribution": null,
-      "summary": "Ergo runs at 2,200 output tokens per second in turbo mode on Trainium3 and 400 in regular mode. For comparison, GPT-6.2 Sol does 750 on Cerebras and Gemini 4 Neon does 84 at its highest effort setting. Ergo is also the first demonstration that Trainium can train ultra-large models.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#trainium-coming-out-party"
+      "summary": "Some safety voices say just ban RSI outright, and others worry about China distilling the frontier. Sebastian Raschka argues that compute, not RSI, may be the real bottleneck. Jess Rydell asks what stops labs from deploying at prohibitive prices. Patel floated one fix: internal serving compute for a model can't exceed external serving compute.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#critiques-are-about-details"
     },
     {
-      "id": "bezos-sleeping-on-silicon",
-      "headline": "People are a little sleeping on our silicon business. I think they'll be surprised.",
+      "id": "sholto-singletons",
+      "headline": "The labs shouldn't become singletons that absorb the entire economy. That is bad for everyone.",
       "type": "quote",
       "segment": "main",
-      "timestamp": "28:00",
-      "attribution": "Jeff Bezos, in his Ergo announcement thread",
-      "summary": "Bezos says Trainium4 is on track for 10\u00d7 the compute, 5\u00d7 the memory bandwidth, and 2\u00d7 the memory capacity of Trainium3. AWS CEO Matt Garman expects Trainium4 servers to begin shipping in the second half of next year.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#bezos-sleeping-on-silicon"
+      "timestamp": "31:00",
+      "attribution": "Sholto Douglas, Anthropic",
+      "summary": "Anthropic's Sholto Douglas likes the idea but would start the lag at two weeks rather than 90 days and use it as \"a dynamic control rod the government can adjust,\" with allowances for minor pre-release updates. Some skeptics still expect labs to widen the public-private frontier gap anyway.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#sholto-singletons"
     },
     {
-      "id": "best-base-model-to-train-from",
-      "headline": "Ergo just needs to be the best base model to fine-tune",
+      "id": "venn-diagram-overlap",
+      "headline": "Finally, a proposal everyone can find overlap in",
       "type": "take",
       "segment": "main",
-      "timestamp": "29:00",
+      "timestamp": "32:00",
       "attribution": null,
-      "summary": "Enterprises wary of costs and of handing proprietary data to the labs are increasingly training specialized models on their own data, as the WSJ CIO report documents. AWS says customers want two things: private prompts and controlled costs. If fine-tuning takes off, Ergo can upend enterprise AI without ever being state-of-the-art, and NLW expects this to be a massive battleground in 2027.",
-      "link": "https://aidailybrief.ai/e/2026-12-02#best-base-model-to-train-from"
+      "summary": "NLW says AI desperately needs overlap between very different worldviews, and this is the first tangible proposal he has seen that could fairly easily become policy and that draws agreement across the safety spectrum. If everyone from the most risk-averse to the arch accelerationists agrees that lab monopolies on top intelligence are bad, that's a powerful place to start.",
+      "link": "https://aidailybrief.ai/e/2026-12-03#venn-diagram-overlap"
     }
   ],
-  "audio": "https://davids-ai-brief.netlify.app/audio/2026-12-02.mp3",
-  "generated": "2026-12-04T06:22:57Z"
+  "audio": "https://davids-ai-brief.netlify.app/audio/2026-12-03.mp3",
+  "generated": "2026-12-05T06:22:22Z"
 }

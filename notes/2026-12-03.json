@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "title": "Encryption: from rumour to an official warning",
+   "body": "On Monday the story of broken encryption was a rumour that had been walked back. It is now an advisory from the American National Security Agency, backed by eight large technology firms, urging a move to newer methods of encryption. What has actually been found is not public and the experts quoted disagree. For a practice there is still nothing to do beyond the ordinary: keep machines and browsers updated, and do not delay supplier updates. The migration of NHS systems is a national job, and the National Cyber Security Centre already has a timetable for it. Zitron has published nothing on this, so there is no opposing view to weigh."
+  },
+  {
+   "title": "Real-world use as the only real test",
+   "body": "The argument that a model's faults only show under broad, prolonged public use is one medicine recognises. Trials find the common problems; the rare and the odd appear after launch, which is why we have Yellow Cards. The same applies to AI scribes. Errors found in ordinary surgeries are the evidence that matters, so they are worth reporting to the supplier and recording as significant events, not quietly corrected."
+  },
+  {
+   "title": "Private models on your own premises: one for trusts, not practices",
+   "body": "Amazon will now install and run leading models inside a customer's own data centre, so that neither Amazon nor the laboratory sees the data. That answers a real NHS concern about where patient information goes, but it suits a trust or a national body with a data centre and staff to run it. It has little direct relevance to a GP surgery."
+  }
+ ]
+}

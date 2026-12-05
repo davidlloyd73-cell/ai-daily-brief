@@ -1,99 +1,93 @@
 ---
-title: David's AI Daily Brief — 2026-12-02
-date: 2026-12-02
-source: https://aidailybrief.ai/e/2026-12-02
+title: David's AI Daily Brief — 2026-12-03
+date: 2026-12-03
+source: https://aidailybrief.ai/e/2026-12-03
 note: Personal, non-commercial distillation of The AI Daily Brief podcast. GP's Corner is AI commentary, not from the podcast.
 ---
 
 # David's AI Daily Brief
 
-**Wednesday 02 December 2026 · 30 min listen**
+**Thursday 03 December 2026 · 34 min listen**
 
-## Bezos Is Back With America’s Best Open AI Model
+## Why OpenAI and Anthropic Must Release Their Secret Models
 
-_Amazon drops Ergo, the strongest American open-weight model yet, and it's Jeff Bezos himself who announces it. It's a bet that enterprises worried about cost and data sovereignty want a base model they can own. Also in this episode: Meta's Muse Charm goes on sale, OpenAI's cash crunch deepens, Google plans to rebuild Search as a personal agent, and Jensen Huang spends twelve hours on the Hill._
+_The NSA's cryptic post-quantum alert, issued after frontier labs disclosed cryptography discoveries, exposes how far internal AI may be running ahead of public AI. Dwarkesh Patel's proposal to make labs publicly deploy a model before using it to build its successor is drawing rare agreement from safetyists and accelerationists alike._
 
-Source: https://aidailybrief.ai/e/2026-12-02
+Source: https://aidailybrief.ai/e/2026-12-03
 
-Audio: https://davids-ai-brief.netlify.app/audio/2026-12-02.mp3
+Audio: https://davids-ai-brief.netlify.app/audio/2026-12-03.mp3
 
 ## The One Idea
 
-### Ergo doesn't have to be state-of-the-art. It has to be the best base model to train from.
+### If a model is too dangerous for the public, it's too dangerous to build its successor.
 
-Amazon's Ergo is the first US open model past a trillion parameters and the strongest American open model by a wide margin. It still trails the proprietary frontier by 20-plus points. That gap misses the point. Enterprises are increasingly wary of AI costs and of shipping proprietary data to the labs, so they're fine-tuning their own models. For that, what matters is a strong, ownable base model, ideally from the cloud you already run on. It's the old AWS playbook: free model, paid compute. With Trainium chips underneath and Bezos promoting it from the top rope, Amazon is making a serious play for what could be a massive enterprise battleground in 2027.
-
-## The Other Side
-
-Zitron's piece, published the day before, does not mention Ergo, but it attacks the premise the episode rests on: that enterprises are a large, independent market for AI compute. He argues that the cloud firms, Amazon included, depend on two customers for their AI growth, and writes: "There are no other companies with anything close to Anthropic and OpenAI's compute demands." He adds that most AI start-ups are unprofitable wrappers around those two labs' models, and that OpenAI's difficulty raising money puts the cloud firms' expected revenue at risk.
-
-Source: Ed Zitron, "The Rot-Bomb Bubble", 1 December 2026 — https://www.wheresyoured.at/the-rot-bomb-bubble/
-
-## The Truth Beneath
-
-The variable both men orbit is who actually pays for AI compute. Both accept as fact that OpenAI is burning far more cash than it forecast and is struggling to raise money, and that the cloud firms' AI revenue leans heavily on the two leading labs. The empirical question is whether ordinary enterprises become large buyers of compute in their own right; the observable is whether Amazon and its rivals begin to report AI revenue from customers training and running their own models, separate from the labs. The residue is worldview: whether a firm's wish to own its model is durable demand or a passing enthusiasm. For Whittemore to be vindicated, fine-tuning on open models must become a visible line of cloud revenue during 2027. For Zitron, the labs must remain the only customers of any size, so that their troubles become the cloud firms' troubles. Both are polemicists with incentives: Whittemore bullish and anti-doom, Zitron bubble-certain and anti-hype. The signal is that both see OpenAI's finances as fragile. Watch Amazon's cloud disclosures.
+Labs are increasingly holding back their most powerful models while using them internally, and the gap may only widen as competition commoditizes intelligence and labs consider selling outputs instead of models. Dwarkesh Patel's fix: no model can help build the next one until it has been publicly deployed, initially for 90 days. Accelerationists like it because it blocks monopoly. Many safety-minded people like it because real-world deployment is the only alignment eval we have. Critics argue over the details, not the principle. NLW thinks that shared ground is a rare and powerful foundation for the next phase of AI policy.
 
 ## GP's Corner
 
 _Claude's notes on what today means for UK general practice and the NHS - commentary, not from the podcast itself._
 
-### A model you can own: the case and the catch
+### Encryption: from rumour to an official warning
 
-The appeal of an open model that can be trained and run on your own servers is the one the NHS feels most sharply: patient data need not leave to a laboratory overseas, and the running cost is known. NLW thinks this will be a large market next year; Zitron doubts that anyone beyond the two big labs buys computing at scale. For general practice the catch is practical. Ergo performs like a proprietary model from six months ago, and a model trained locally on clinical records still needs someone to test it, maintain it and answer for it. That is a job for a national body or a large supplier, not a practice.
+On Monday the story of broken encryption was a rumour that had been walked back. It is now an advisory from the American National Security Agency, backed by eight large technology firms, urging a move to newer methods of encryption. What has actually been found is not public and the experts quoted disagree. For a practice there is still nothing to do beyond the ordinary: keep machines and browsers updated, and do not delay supplier updates. The migration of NHS systems is a national job, and the National Cyber Security Centre already has a timetable for it. Zitron has published nothing on this, so there is no opposing view to weigh.
 
-### Supplier fragility is now a clinical safety question
+### Real-world use as the only real test
 
-OpenAI expects to spend forty-five billion dollars more than it earns this year and is struggling to raise money. Both commentators accept this. Zitron adds that most AI start-ups are thin layers over one of two laboratories and lose money themselves. Many scribe products fit that description. It is reasonable to ask a supplier which model sits underneath, what happens if it is withdrawn or repriced, and whether your notes and settings can be taken elsewhere.
+The argument that a model's faults only show under broad, prolonged public use is one medicine recognises. Trials find the common problems; the rare and the odd appear after launch, which is why we have Yellow Cards. The same applies to AI scribes. Errors found in ordinary surgeries are the evidence that matters, so they are worth reporting to the supplier and recording as significant events, not quietly corrected.
 
-### Search becoming an agent: modest relevance
+### Private models on your own premises: one for trusts, not practices
 
-Google plans to turn search into a personal agent, and Meta is selling a pocket device that does the same. The link to practice is indirect. Patients already arrive with an AI summary of their symptoms; in time the summary will come from an agent that knows their history and has booked the appointment. Nothing to act on now, beyond asking where the advice came from.
+Amazon will now install and run leading models inside a customer's own data centre, so that neither Amazon nor the laboratory sees the data. That answers a real NHS concern about where patient information goes, but it suits a trust or a national body with a data centre and staff to run it. It has little direct relevance to a GP surgery.
 
 ## NLW's Takes
 
-### A billion free users: a cost center or an opportunity?
+### Amazon is betting on enterprise control, and trying to make that bet come true
 
-A viral post argued that ChatGPT's free users are now OpenAI's most expensive liability, since Claude has taken the paying customers and Google can outlast everyone on compute. NLW notes the debate goes back to fall 2025 and turns on your beliefs about AI advertising and commerce. Either way, a billion users is a challenge a lot of entrepreneurs would kill for.
+Pair private frontier-model hosting with Amazon's leading open-source model, Ergo, and Amazon wins either way: enterprises that want private proprietary models and enterprises that move to open source both land on AWS. The more infrastructure makes control available, the more this looks like an attempt at a self-fulfilling prophecy.
 
-### With search volume collapsing, Google has to disrupt itself
+### Some version of this should become policy
 
-Search volume fell at a 40% annualized pace in October, after a quarter in which Google missed on search revenue. Features like Preferred Sources do little when users' preferred source is becoming an AI agent. Remaking its central product risks backlash, but NLW argues Google can't win back its search monopoly by sitting on its hands.
+The proposal: Anthropic, OpenAI and eventually Google DeepMind shouldn't be allowed to secretly keep and use their most powerful models. If a model is too powerful to release, it should be too powerful for the labs to use as well. NLW argues this could unite safetyists and accelerationists as a shared foundation for the next phase of AI.
 
-### Measuring Ergo against the state of the art misses the point
+### Secret doom plus clout-chasing is no way to manage anything
 
-The real news is another competent American open-weight model, from a US lab that can credibly compete. This could be the first in a string of releases rather than a one-off.
+Critics called the rollout irresponsible and panic-inducing, and Vitalik Buterin said it turned cryptography into "a toxic social game" of climbing the leak chain. NLW fiercely agrees. Insiders holding apocalyptic-sounding secrets, plus posters desperate for any crumb of them, create a terrible incentive loop.
 
-### Ergo just needs to be the best base model to fine-tune
+### Commoditization could push labs to keep their best models in-house
 
-Enterprises wary of costs and of handing proprietary data to the labs are increasingly training specialized models on their own data, as the WSJ CIO report documents. AWS says customers want two things: private prompts and controlled costs. If fine-tuning takes off, Ergo can upend enterprise AI without ever being state-of-the-art, and NLW expects this to be a massive battleground in 2027.
+Patel expects the internal-external gap to widen as deployment gets costlier. NLW adds a market reason: if competition flattens the price of intelligence, labs may stop selling models to companies like Pfizer and make and patent the drugs themselves. Anthropic already has a wet lab, and in that world the best models become a competitive advantage to hoard.
+
+### Finally, a proposal everyone can find overlap in
+
+NLW says AI desperately needs overlap between very different worldviews, and this is the first tangible proposal he has seen that could fairly easily become policy and that draws agreement across the safety spectrum. If everyone from the most risk-averse to the arch accelerationists agrees that lab monopolies on top intelligence are bad, that's a powerful place to start.
 
 ## All Headlines, Briefly
 
-- [Meta's Muse Charm hits the market in time for Christmas](https://aidailybrief.ai/e/2026-12-02#muse-charm-on-sale) (01:00)
-- [Early reviewers say the Charm covers a lot of why we reach for our phones](https://aidailybrief.ai/e/2026-12-02#muse-charm-reviews) (02:00)
-- [OpenAI expects to burn $45 billion this year](https://aidailybrief.ai/e/2026-12-02#openai-45b-burn) (04:00)
-- [A billion free users: a cost center or an opportunity?](https://aidailybrief.ai/e/2026-12-02#billion-users-albatross) (06:00)
-- [OpenAI's funding pool is running dry](https://aidailybrief.ai/e/2026-12-02#openai-round-struggles) (06:00)
-- [OpenAI's usual backers are tapped out](https://aidailybrief.ai/e/2026-12-02#softbank-debt-high-teens) (07:00)
-- [Google plans to turn Search into a personal agent](https://aidailybrief.ai/e/2026-12-02#google-personal-knowledge-agent) (08:00)
-- [With search volume collapsing, Google has to disrupt itself](https://aidailybrief.ai/e/2026-12-02#search-volume-plunge) (09:00)
-- [Jensen's written testimony makes the case for open models](https://aidailybrief.ai/e/2026-12-02#jensen-open-models-pitch) (10:00)
-- [Twelve hours, eight lawyers, and a lot of "I don't remember"](https://aidailybrief.ai/e/2026-12-02#jensen-twelve-hours) (12:00)
-- [“This is clearly a case of willful blindness.”](https://aidailybrief.ai/e/2026-12-02#mast-willful-blindness) — Rep. Brian Mast, chair of the House Foreign Affairs Committee (13:00)
-- [Hearing reveals Jensen's ties to the White House](https://aidailybrief.ai/e/2026-12-02#vance-ballroom-revelations) (13:00)
-- [Lutnick ducks the Senate as the Megaspeed story widens](https://aidailybrief.ai/e/2026-12-02#lutnick-megaspeed-pressure) (15:00)
-- [Bezos announces Amazon's Ergo, America's strongest open model](https://aidailybrief.ai/e/2026-12-02#ergo-bezos-announces) (19:00)
-- [Amazon was supposed to be out of the model game](https://aidailybrief.ai/e/2026-12-02#amazon-out-of-nowhere) (20:00)
-- [The first American open model past a trillion parameters](https://aidailybrief.ai/e/2026-12-02#trillion-parameter-barrier) (21:00)
-- [Ergo is competitive with Chinese open models, still well behind the frontier](https://aidailybrief.ai/e/2026-12-02#ergo-benchmarks) (22:00)
-- [Cheap for an open model, but not cheap enough to lure people off proprietary](https://aidailybrief.ai/e/2026-12-02#ergo-cost-per-task) (23:00)
-- [First impressions: the benchmarks look about right](https://aidailybrief.ai/e/2026-12-02#ergo-early-reviews) (23:00)
-- [Measuring Ergo against the state of the art misses the point](https://aidailybrief.ai/e/2026-12-02#ergo-missing-the-point) (24:00)
-- [Free model, paid compute: the old AWS playbook](https://aidailybrief.ai/e/2026-12-02#free-model-paid-compute) (25:00)
-- [Hugging Face: the open frontier is two to five months behind](https://aidailybrief.ai/e/2026-12-02#hugging-face-state-of-open) (26:00)
-- [Ergo doubles as a coming-out party for Trainium](https://aidailybrief.ai/e/2026-12-02#trainium-coming-out-party) (27:00)
-- [“People are a little sleeping on our silicon business. I think they'll be surprised.”](https://aidailybrief.ai/e/2026-12-02#bezos-sleeping-on-silicon) — Jeff Bezos, in his Ergo announcement thread (28:00)
-- [Ergo just needs to be the best base model to fine-tune](https://aidailybrief.ai/e/2026-12-02#best-base-model-to-train-from) (29:00)
+- [Hell freezes over: OpenAI models land in Grok Build](https://aidailybrief.ai/e/2026-12-03#openai-models-in-grok-build) (01:00)
+- [OpenAI's Dot drops to $20 and arrives in Europe](https://aidailybrief.ai/e/2026-12-03#dot-plus-tier-europe) (03:00)
+- [OpenAI reportedly in talks to buy an agent marketplace](https://aidailybrief.ai/e/2026-12-03#openai-cowboy-labs) (04:00)
+- [AWS will run private OpenAI and Anthropic models in your own data center](https://aidailybrief.ai/e/2026-12-03#aws-ai-factories) (05:00)
+- [Amazon is betting on enterprise control, and trying to make that bet come true](https://aidailybrief.ai/e/2026-12-03#amazon-self-fulfilling-prophecy) (06:00)
+- [Jeff Dean raises $1.2B to close the loop](https://aidailybrief.ai/e/2026-12-03#jeff-dean-discovery-loop-3) (06:00)
+- [Google overtakes Anthropic in OpenRouter spend](https://aidailybrief.ai/e/2026-12-03#google-tops-openrouter-spend) (07:00)
+- [Claude-first teams are the ones adding Gemini](https://aidailybrief.ai/e/2026-12-03#vercel-claude-first-teams) (07:00)
+- [Outside the dev bubble, Google is still a rounding error](https://aidailybrief.ai/e/2026-12-03#ramp-switching-friction) (08:00)
+- [Neon is eating Claude, not GPT](https://aidailybrief.ai/e/2026-12-03#neon-eating-claude) (09:00)
+- [Bernie Sanders declares AI a national emergency](https://aidailybrief.ai/e/2026-12-03#sanders-national-emergency) (09:00)
+- [Some version of this should become policy](https://aidailybrief.ai/e/2026-12-03#too-dangerous-to-release-too-dangerous-to-use) (13:00)
+- [The NSA says migrate to post-quantum now, citing frontier-lab discoveries](https://aidailybrief.ai/e/2026-12-03#nsa-post-quantum-advisory) (14:00)
+- [“Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal.”](https://aidailybrief.ai/e/2026-12-03#prince-do-not-ignore) — Matthew Prince, Cloudflare CEO (16:00)
+- [Secret doom plus clout-chasing is no way to manage anything](https://aidailybrief.ai/e/2026-12-03#leak-chain-incentives) (18:00)
+- [The real problem isn't the panic. It's the power gap.](https://aidailybrief.ai/e/2026-12-03#internal-external-asymmetry) (19:00)
+- [“Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.”](https://aidailybrief.ai/e/2026-12-03#dwarkesh-deploy-before-rsi) — Dwarkesh Patel (20:00)
+- [The data center may be the most dangerous place to deploy an untrusted model](https://aidailybrief.ai/e/2026-12-03#public-safety-is-a-subset) (21:00)
+- [Commoditization could push labs to keep their best models in-house](https://aidailybrief.ai/e/2026-12-03#labs-sell-outputs-not-models) (23:00)
+- [The real world is the only alignment eval we have](https://aidailybrief.ai/e/2026-12-03#real-world-only-eval) (24:00)
+- [Public utilities, not everything companies](https://aidailybrief.ai/e/2026-12-03#utilities-not-everything-companies) (25:00)
+- [Garry Tan and Max Tegmark agree on something](https://aidailybrief.ai/e/2026-12-03#strange-bedfellows) (26:00)
+- [The critiques target the details, not the principle](https://aidailybrief.ai/e/2026-12-03#critiques-are-about-details) (28:00)
+- [“The labs shouldn't become singletons that absorb the entire economy. That is bad for everyone.”](https://aidailybrief.ai/e/2026-12-03#sholto-singletons) — Sholto Douglas, Anthropic (31:00)
+- [Finally, a proposal everyone can find overlap in](https://aidailybrief.ai/e/2026-12-03#venn-diagram-overlap) (32:00)
 
 ---
 

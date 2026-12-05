@@ -2145,6 +2145,15 @@
    "resolution": "Vindicated if, through results for the third quarter of 2027, company disclosures or credible analyst estimates still show Anthropic and OpenAI providing the majority of the large cloud firms' AI revenue. Fails if those firms disclose that other enterprise customers make up most of it.",
    "check_by": "2027-11-30",
    "status": "open"
+  },
+  {
+   "edition": "2026-12-03",
+   "side": "NLW",
+   "claim": "That the proposal to require a model to be publicly deployed before it may be used to build its successor commands agreement across the safety spectrum and could fairly easily become policy.",
+   "source_url": "https://aidailybrief.ai/e/2026-12-03",
+   "resolution": "Vindicated if by the end of June 2027 at least one of Anthropic, OpenAI or Google DeepMind has publicly committed to deploy a model publicly before using it to develop its successor, or a bill containing such a requirement has been introduced in the United States Congress. Fails if neither has happened.",
+   "check_by": "2027-06-30",
+   "status": "open"
   }
  ]
 }

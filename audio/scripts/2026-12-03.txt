@@ -1,0 +1,23 @@
+David's AI brief for Thursday, the third of December.
+
+The One Idea today: if a model is too dangerous to release to the public, it is too dangerous to be used to build its successor.
+
+The background is an unusual warning. The American National Security Agency has advised organisations to move now to newer methods of encryption, saying that leading AI companies had disclosed discoveries affecting systems in current use. Eight large firms, including Apple, Google, OpenAI and Anthropic, backed the advice. The head of Cloudflare said plainly that he had been briefed on something and that it is a big deal. What exactly has been found is not public, and the experts disagree.
+
+Nathaniel Whittemore dislikes the way this came out, with insiders hinting at secrets and others chasing scraps. But he thinks the deeper issue is the gap between what the laboratories hold privately and what the rest of us can use.
+
+The interviewer Dwarkesh Patel has proposed a remedy. A laboratory should not be allowed to use a new model to help build the next one until it has been publicly deployed, at first for ninety days. His reasoning is that making a model safe for the public is the easier part of making it safe to work unsupervised inside the laboratory. And real use, by many people over time, is the only true test of how a model behaves.
+
+What interests Whittemore is who agrees. People who want AI to move faster like it, because it stops any one company hoarding the best systems. Many who worry about safety like it too. A researcher at Anthropic supported the idea, though with a lag of two weeks. The critics argue about details: what stops a company releasing a model at an impossible price, for example. Whittemore thinks this is the first concrete proposal that could fairly easily become policy.
+
+In the headlines, Amazon will now run leading models inside a customer's own data centre. Google's new models are winning back developers. And OpenAI's personal agent has dropped to twenty dollars a month and launched in Europe.
+
+Ed Zitron has published nothing on this subject. His latest pieces concern the finances of data centres, so there is no opposing source today.
+
+Turning to general practice. First, encryption. On Monday this was a rumour that had been walked back. It is now an official warning, though without detail. For a practice there is still nothing to do beyond the ordinary: keep machines and browsers updated, and do not put off supplier updates. Moving NHS systems to newer encryption is a national job.
+
+Second, real-world use as the only real test. Medicine knows this well. Trials find the common problems, and the rare ones appear after launch, which is why we have Yellow Cards. The same holds for AI scribes. Errors found in ordinary surgeries are the evidence that matters. Report them to the supplier and record them, and do not just quietly correct them.
+
+Third, private models on your own premises. That answers a real concern about where patient data goes, but it suits a hospital trust with a data centre. It has little relevance to a surgery.
+
+That's the brief. Source, The AI Daily Brief.
