@@ -148,6 +148,8 @@ exited 0.
 
 ## Other scheduled work on this repo
 
-A cloud scheduled task ("AI daily brief site (cloud)", 06:20 UK time) also
-builds missing editions and pushes to `main`. The run above is safe alongside
-it because it starts from a fresh pull and only builds dates still missing.
+The cloud scheduled task "AI daily brief site (cloud)" (06:20 UK time), which
+used to build editions, was disabled on 7 December 2026. The launchd run above
+is now the only job that builds editions. If the cloud task is ever re-enabled,
+the two are safe together: each starts from a fresh pull and only builds dates
+still missing.
