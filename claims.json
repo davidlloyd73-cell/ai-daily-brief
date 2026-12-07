@@ -2154,6 +2154,33 @@
    "resolution": "Vindicated if by the end of June 2027 at least one of Anthropic, OpenAI or Google DeepMind has publicly committed to deploy a model publicly before using it to develop its successor, or a bill containing such a requirement has been introduced in the United States Congress. Fails if neither has happened.",
    "check_by": "2027-06-30",
    "status": "open"
+  },
+  {
+   "edition": "2026-12-04",
+   "side": "NLW",
+   "claim": "That the discoveries behind the NSA's encryption advisory did not break RSA 2048, so the right response is an accelerated move to post-quantum methods over about a year, not an emergency.",
+   "source_url": "https://aidailybrief.ai/e/2026-12-04",
+   "resolution": "Vindicated if by the end of June 2027 the American government or the laboratories concerned have publicly identified the affected schemes and RSA 2048 is not among those compromised, with no public demonstration of a practical break of RSA 2048. Fails if RSA 2048 is named as compromised or such a break is demonstrated.",
+   "check_by": "2027-06-30",
+   "status": "open"
+  },
+  {
+   "edition": "2026-12-04",
+   "side": "Zitron",
+   "claim": "That Jensen Huang's reinstatement fixes none of Nvidia's underlying problems, including purchasing commitments that strain its balance sheet and large numbers of chips not yet installed.",
+   "source_url": "https://www.wheresyoured.at/defective-accelerationism/",
+   "resolution": "Vindicated if, through results reported by the end of November 2027, Nvidia records a material inventory or commitment write-down, cuts its guidance, or reports a year-on-year fall in data-centre revenue. Fails if data-centre revenue keeps growing over that period with none of these.",
+   "check_by": "2027-11-30",
+   "status": "open"
+  },
+  {
+   "edition": "2026-12-06",
+   "side": "NLW",
+   "claim": "That agents shared by a team, sitting where one person's work connects with another's, will be a big theme of 2027.",
+   "source_url": "https://aidailybrief.ai/e/2026-12-06",
+   "resolution": "Vindicated if by the end of December 2027 at least two of OpenAI, Anthropic, Google and Microsoft have released a product explicitly sold as a shared or team agent that acts across several people's work. Fails if fewer than two have.",
+   "check_by": "2027-12-31",
+   "status": "open"
   }
  ]
 }

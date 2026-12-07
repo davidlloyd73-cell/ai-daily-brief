@@ -1,0 +1,21 @@
+David's AI brief for Friday, the fourth of December.
+
+The One Idea today: there is real work to do, and there are real things to be angry about, but the temper we bring to them still matters.
+
+Two stories have been running at full volume. The first is the warning from the American National Security Agency about encryption. Two days on, it looks less alarming. Sources told the Financial Times that the discoveries behind it did not break the main standard that protects websites, banking and email. Google has said that its Chrome browser will stop trusting one older type of key in three months, which hints at where the weakness lies. Nathaniel Whittemore's reading is that this is a call to arms and not an emergency. If moving to newer encryption was a three-year plan, it should now be a one-year plan. He is sharp about the head of Cloudflare, who posted alarming messages overnight, deleted them, and then published what amounted to a sales brochure.
+
+The second story is the Senate hearing with Jensen Huang of Nvidia. Whittemore calls it outrage theatre: questions built for video clips, and still no answer on how many chips reached a company called Megaspeed. Huang did concede, for the first time in public, that computers containing Nvidia chips are being smuggled.
+
+In the headlines, the Chinese laboratory DeepSeek says it may hold back future open models on safety grounds. OpenAI's revenue is reported to have been flat since September, at about fifty billion dollars a year. And the coding company Cognition has tripled its valuation to seventy-eight billion dollars.
+
+Now, the other side. Ed Zitron has not written about the hearing itself. His most recent piece on the affair, ten days earlier, argues the reverse of turning the volume down. He calls the diversion of chips a smuggling operation worth billions, says those who welcomed Huang's return are choosing to look away, and argues that the return fixes none of Nvidia's underlying problems.
+
+So both men circle one question: how much heat does this affair deserve? They agree that chips reached China, and that the basic numbers are still missing. Both are polemicists with incentives, one bullish and one certain of a bubble. The thing to watch is the Commerce Secretary's public hearing on the seventeenth of December.
+
+Turning to general practice. First, encryption. The picture is calmer than on Wednesday, but the timetable has shortened. There is nothing for a practice to change by hand. The exposure is old equipment and software that cannot be updated. Keep browsers and machines updating themselves, and ask suppliers when they will move to the newer methods.
+
+Second, expect the scare to be used by fraudsters. One large exchange has already warned its customers that it will never ask them to move to a so-called quantum safe account. Messages urging staff or patients to upgrade a login for the same reason should be treated as phishing.
+
+Third, a habit worth keeping. A chief executive who fans alarm at night and sells the remedy at noon is a pattern you will meet in health technology too. Buy on what has been verified. The Nvidia hearing itself has little bearing on practice.
+
+That's the brief. Source, The AI Daily Brief.

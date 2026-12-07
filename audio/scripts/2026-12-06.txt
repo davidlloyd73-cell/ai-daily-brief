@@ -1,0 +1,23 @@
+David's AI brief for Sunday, the sixth of December.
+
+The One Idea today: most of us are underusing the AI we already have, and the remedy is experiment, not best practice.
+
+This is a weekend edition, and a practical one. After a week of hearings and warnings, Nathaniel Whittemore sets out fifteen ways to get more from the tools as they stand. A few are worth carrying away.
+
+First, go back and try again the things AI could not do. It is easy to write off a use because an older model failed at it. Two or three releases later it may simply work, and people only find that out by trying again.
+
+Second, accept a change of role. In the newer tools a coordinating agent hands work to other agents, while you set the aims and the limits, read the first draft and send it back. You are the director, he says, and the editor. He admits he resented the hours spent editing long essays drafted by AI, until he saw that without it the essays would not exist at all. Editing is the job. Refuse it, and what you get is slop.
+
+Third, audit what your assistant actually knows about you. Much of the background you assume it holds may never have been there, or has been lost along the way. Ask it to set out everything it can see about your work, and put that in order.
+
+He has other suggestions. Speak to the machine instead of typing. Present a yearly report as a small website instead of a slide deck. Build one small tool for yourself. Use a model from a different company as a second opinion, because it thinks differently; he rates Google's newest for that. Write your team a short note of tips. And when unsure how to start, ask the AI itself. Things move so fast, he argues, that the best practice is to drop the best practices and work from the newest information.
+
+There is no other side today. Ed Zitron has published nothing that bears on this episode, so none is offered.
+
+Turning to general practice. First, trying again is sound advice, within limits. A scribe or a letter tool that disappointed a year ago may behave quite differently now. But experiment belongs in administrative work, and with tools the practice has approved. Patient information does not go into something new because a podcast suggested it.
+
+Second, directing and editing is already how a clinician should work with a scribe. Reading the draft note and correcting it is not an overhead on the consultation. It is the clinical act, and the record remains yours. Slop in a newsletter is a nuisance. In a medical record it is a safety matter.
+
+Third, the cheapest idea here may be the best. If each member of a practice team shared one use of AI that had saved them time, once a month, the practice would learn faster than from any course. It would also show what people are already doing quietly, which is worth knowing.
+
+That's the brief. Source, The AI Daily Brief.

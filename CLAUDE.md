@@ -91,10 +91,11 @@ c. **GP's Corner.** Write `notes/<date>.json` as
    general practice and the NHS, reasoning from both positions where there is
    a contrast. Concrete; if there is little healthcare relevance, say so.
 
-d. **Calibration ledger.** `claims.json` is large: never rewrite it. With the
-   Edit tool, append to the end of its `claims` array one falsifiable claim
+d. **Calibration ledger.** `claims.json` is large: never rewrite it. Read its
+   last 15 lines first (the Edit tool refuses a file it has not read), then
+   with the Edit tool append to the end of its `claims` array one falsifiable claim
    from NLW and, when match is true, one from Zitron, using the keys the
-   existing entries use (`edition`, `side`, `claim`, `source`, `resolution`,
+   existing entries use (`edition`, `side`, `claim`, `source_url`, `resolution`,
    `check_by`, `status` "open").
 
 e. **Audio script.** Write `audio/scripts/<date>.txt`, 450 to 550 words. Open
