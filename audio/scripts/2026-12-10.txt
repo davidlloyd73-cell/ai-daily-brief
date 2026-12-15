@@ -1,0 +1,21 @@
+David's AI brief for Thursday, the tenth of December.
+
+The One Idea today: the predictions that matter most are the ones you never made.
+
+A year ago Nathaniel Whittemore made forty-seven predictions for twenty twenty-six. He asked three AI models to mark them. The kindest judge gave him twenty-eight correct, the harshest twenty-two, and all three agreed on only seventeen of the forty-seven. So even the marking came down to interpretation.
+
+He thinks the list held up in direction. Capability improved steadily without a sudden take-off. The contest moved from the raw model to the product wrapped around it. People who are not engineers did put software into use: at one company more than five hundred staff built three hundred and fifty internal applications. And knowledge work did become a matter of reviewing what the machine produces, which is where the term work slop comes from.
+
+The more useful lesson is what he missed. He did not foresee companies training their own models on open foundations. He expected a year of dashboards measuring return on investment, and got a year of counting tokens, first spending as many as possible and then economising. And he predicted that neither big laboratory would float. Anthropic did, having overtaken OpenAI on revenue. He ends by saying next year is harder to predict, not easier.
+
+Now, the other side. Ed Zitron has not answered the scorecard, but two days earlier he published the opposite reading of one of its calls. Whittemore says the bubble debate has moved from whether demand exists to how the building is paid for. Zitron argues the demand was never established. Nvidia's sales were the one solid proof, and he says a meaningful share rested on a loophole for Chinese customers that has now closed, on smuggling, and on circular financing. He cites analysts who put a fifth to a quarter of Nvidia's revenue at stake.
+
+So both men circle one question: is the demand for AI computing real? They agree that the spending is enormous, that much of it is now borrowed, and that lenders are getting tougher. Both are polemicists with incentives, one bullish and one certain of a bubble. The thing to watch is Nvidia's overdue quarterly report, and whether any revenue is restated.
+
+Turning to general practice. First, reviewing is the job now. With a scribe, the clinician's task is to check the note. Unchecked machine text in a record or a referral letter is the clinical form of work slop, and the signature on it is still yours.
+
+Second, staff will build their own tools. Someone in the practice will make a small application for recalls or the rota. That is welcome, provided you know where the patient data goes and somebody keeps a list of what has been built.
+
+Third, a rule that holds on either reading. Whether the problem is demand or financing, the companies behind your tools depend on computing paid for with borrowed money that is getting harder to raise. Prices and terms can change. Prefer shorter contracts, make sure you can export your data, and keep a way of working without the tool.
+
+That's the brief. Source, The AI Daily Brief.

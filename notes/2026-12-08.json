@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "title": "An unverified claim is an unverified claim",
+   "body": "The proofs have not been released. The files contain the statements of the problems and nothing more. NLW admits to scepticism and takes the claims as true for now. A clinician has met this before: a result announced without its method, usually in a press release. The sensible position is the one you would take with a trial reported only by headline, which is to be interested and wait for independent checking. Zitron has published nothing on the claim, so there is no opposing view to weigh."
+  },
+  {
+   "title": "Who holds the best tools",
+   "body": "The sharpest point in the episode is that staff inside the laboratories work with models the public cannot use and with budgets to run a thousand agents for a week. What a practice can buy is a step or two behind that, and a supplier's demonstration may rest on computing that no surgery will ever pay for. Judge a tool on the version you can buy, at the price you will pay."
+  },
+  {
+   "title": "Standards for what agents read and write",
+   "body": "Nvidia, Microsoft, OpenAI and Notion have promised common standards so that agents and their working context can move between products. Notion says agents now generate more of its data than people do. The same question arises in a clinical record: which words were written by a machine, and can you tell afterwards? Ask suppliers whether machine-written text is marked, and whether templates and settings could move with you to another product."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+David's AI brief for Friday, the eleventh of December.
+
+The One Idea today: a pause in AI development is no longer a fringe demand. It is becoming a problem of co-ordination that the builders themselves want to solve.
+
+In twenty twenty-three, more than thirty thousand people signed a letter asking for a six-month pause. No laboratory paused. Nathaniel Whittemore's explanation is that the risks described were too far from most people's experience of the tools. He thinks that gap has now closed, because of three things: software agents that pose real security risks, models that help to build their successors, and the discovery that internal models threaten encryption.
+
+What is different this time is who is speaking and how specific they are. Dario Amodei of Anthropic has proposed outside evaluators working inside the laboratories, and a waiting period of sixty to ninety days during which a much more capable model may not be used to improve the next one. He says nobody should pause alone, and that a lasting global pause including China is unlikely but worth attempting. The realistic aim is an extra year or two for safety work. OpenAI's chief scientist says a stopping point must be established. Microsoft has suggested confining the riskiest research to government, as with nuclear work. Even the investor Ben Horowitz, long associated with going faster, says that pushing intelligence much further before we have dealt with what we already have seems worrying.
+
+Whittemore is careful. A pause is not settled, and no single laboratory can stop alone. But he would prefer a slowdown agreed in daylight to one arranged behind closed doors, and he expects the details to be fought over when American legislators return in January.
+
+There is no other side today. Ed Zitron has published nothing on the pause debate. His recent work is on Nvidia and the chip smuggling affair, so there is no contrast to offer, and I will not manufacture one.
+
+Turning to general practice. The direct relevance is modest, and I would not overstate it.
+
+First, the proposals will sound familiar. Independent inspection, staged release, and a period of observation before wider use are how medicine has handled new treatments for decades. Seen from a consulting room, these are ordinary safety habits arriving late in a young industry.
+
+Second, a slower frontier would not slow a practice. The debate concerns the most capable models and their use in building successors. Scribes and document tools run on smaller models several steps behind. Even a co-ordinated slowdown would leave the health service years of work in adopting what already exists. It is no reason to delay a purchase, or to hurry one.
+
+Third, notice where the rules are being written. The bills that matter are in California and in Washington. The models used in British surgeries will be shaped by them, with little British say. The practical watch is on what our own regulators require of suppliers, and whether your supplier can tell you which model sits underneath its product and when it last changed.
+
+That's the brief. Source, The AI Daily Brief.

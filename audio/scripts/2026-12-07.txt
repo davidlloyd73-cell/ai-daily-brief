@@ -1,0 +1,19 @@
+David's AI brief for Monday, the seventh of December.
+
+The One Idea today: artificial intelligence has reopened the oldest fight in cryptography, which is who gets to control it.
+
+After the Second World War, governments treated strong encryption as a tool of war and intelligence and kept it from the public. That changed in the nineteen nineties, when it spread to everyone. Now OpenAI and Anthropic have jointly confirmed that their unreleased models found weaknesses in the mathematics behind the encryption that protects the internet. They say the flaws have always existed, that they have told the government, that the newer standards designed to resist quantum computers are not affected, and that there is no immediate threat to the public. Nathaniel Whittemore's summary is that nothing became solvable overnight. The cost of solving it collapsed.
+
+The response is what interests him. According to Axios, the American National Security Agency asked the laboratories to pause this work, and it is weighing security clearances for researchers, mandatory review of findings, and limits on which models can be distributed. Much of this happens out of public view. Researchers have found their tools suddenly refusing certain tasks. Whittemore does not pick a side. He thinks the government may be sincerely worried and also content to win back power it lost thirty years ago. Both laboratories have brought forward the upgrade of their own systems to the first half of next year.
+
+In the headlines, Google's new coding model is being widely adopted by businesses at a fraction of the price of larger rivals. OpenAI has told staff to stop chasing user numbers and concentrate on revenue, which is reported flat at about fifty billion dollars a year. And Nvidia missed the deadline for its quarterly accounts and admitted weaknesses in its internal controls. Its shares fell nearly eight per cent.
+
+There is no other side today. Ed Zitron has published nothing on the encryption question, so there is no contrast to draw, and I will not invent one.
+
+Turning to general practice. First, encryption. The confirmation is firmer than last week, and the laboratories have set themselves a date, the first half of twenty twenty-seven. There is still nothing for a practice to change by hand. But it gives you a fair question for the suppliers of the clinical system, the online consultation service and the scribe: when will you have moved to the newer methods, and will it be by then?
+
+Second, tools that quietly change. Researchers discovered the new limits only when their software began to refuse. A scribe or drafting tool sits on a model whose behaviour can be altered without notice, for reasons the user never sees. It is reasonable to ask a supplier how they tell customers when the underlying model changes, and to keep a way of working without it.
+
+Third, the nearer risk. The Federal Bureau of Investigation warns that since October attackers have been running automated attacks at a speed no human team could match. Nobody will break into a surgery by solving mathematics. They will use a convincing email or a machine that has missed its updates. Two-step sign-in, automatic updates and tested backups remain the defence.
+
+That's the brief. Source, The AI Daily Brief.

@@ -1,0 +1,21 @@
+David's AI brief for Tuesday, the eighth of December.
+
+The One Idea today: one man working with Claude may have solved some of the great problems of number theory, and the real story is who holds the keys.
+
+Levent Alpoge is a mathematician at Anthropic. He has announced, in a post on social media, that he and an unnamed colleague, leaning heavily on Claude, have obtained results on around ten famous open problems, among them the ABC conjecture, first posed in nineteen eighty-five. Partial progress on some of these has already earned five Fields Medals. He says the key was finding the right definition, after which everything fell into place.
+
+There is a large caveat. The proofs have not been published. The files he released contain the statements of the problems and nothing more. Nathaniel Whittemore admits that claims of this size raise his sceptical hackles, but he takes them as true for now. If they hold, the consequences reach beyond mathematics, because number theory decides which problems computers find hard, and that is the foundation of encryption. In the short term, more of today's schemes may prove weaker than believed. In the long term, it might become possible to prove which are truly secure.
+
+The argument that followed was about access. Is Alpoge a once-in-a-generation talent, or would any able mathematician do the same with models the public cannot use and an unlimited budget to run them? A laboratory can spend a million dollars running a thousand agents for a week. Whittemore's worry is that discovery is concentrating among the employees of a few companies, and that this is not the problem regulators were expecting.
+
+In the headlines, the proposed merger of SpaceX and Tesla is off, and Tesla's shares fell ten per cent. White House policy on artificial intelligence is reported to have split into factions since the chief of staff left. And Nvidia, Microsoft, OpenAI and Notion have promised common standards so that one company's software agents can work with another's.
+
+There is no other side today. Ed Zitron has published nothing on this claim or on the question of access, so I have nothing of his to set against it.
+
+Turning to general practice. First, an unverified claim is an unverified claim. A result announced without its method is something every clinician has met, usually in a press release. The sensible position is the one you would take with a trial reported only by headline: interested, and waiting for independent checking.
+
+Second, who holds the best tools. What a practice can buy is a step or two behind what the laboratories use themselves, and their demonstrations may rest on computing budgets no surgery will ever have. Judge a tool on the version you can actually buy, at the price you will actually pay.
+
+Third, the standards agreement is dull and useful. Notion says software agents now produce more of its data than people do. In a clinical record the same question arises: which words were written by a machine, and can you tell afterwards? It is worth asking your suppliers whether machine-written text is marked, and whether your templates and settings could move with you to another product.
+
+That's the brief. Source, The AI Daily Brief.

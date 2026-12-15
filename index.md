@@ -1,146 +1,103 @@
 ---
-title: David's AI Daily Brief — 2026-12-06
-date: 2026-12-06
-source: https://aidailybrief.ai/e/2026-12-06
+title: David's AI Daily Brief — 2026-12-14
+date: 2026-12-14
+source: https://aidailybrief.ai/e/2026-12-14
 note: Personal, non-commercial distillation of The AI Daily Brief podcast. GP's Corner is AI commentary, not from the podcast.
 ---
 
 # David's AI Daily Brief
 
-**Sunday 06 December 2026 · 25 min listen**
+**Monday 14 December 2026 · 29 min listen**
 
-## 15 Ways to Do More With AI Right Now
+## How GPT-6.3 Astra Changes What You Can Build With AI
 
-_With the AI discourse running hot — Jensen in DC, NSA cryptography warnings — NLW takes a weekend operator's cut to focus on the payoff: 15 off-the-cuff ideas for getting more out of the tools right now, from context audits and monothreads to reframing yourself as director and editor._
+_OpenAI's GPT-6.3 Astra has to recover from a poorly received 6.2 and fend off both Anthropic and a resurgent Google. Its biggest plays are not raw capability. They are cost and native audio and video understanding, which together turn what was technically possible into what is economically viable._
 
-Source: https://aidailybrief.ai/e/2026-12-06
+Source: https://aidailybrief.ai/e/2026-12-14
 
-Audio: https://davids-ai-brief.netlify.app/audio/2026-12-06.mp3
+Audio: https://davids-ai-brief.netlify.app/audio/2026-12-14.mp3
 
 ## The One Idea
 
-### Most of us are underusing the AI we already have — and the fix is experimentation, not best practices.
+### Astra 6.3 isn't about what's possible — it's about what's affordable.
 
-The whole point of fighting through AI's big policy and economic questions is the payoff of what we can do with it, and for most people that payoff is still mostly unclaimed. Retry what failed on older models, accept that directing and editing are now the job, move work into Claude Code and Codex, audit your context, test the new personal agents and Gemini Neon, share what you learn with your team — and when in doubt, just ask the AI how to do it. Things move so fast that the best practice is to throw out the best practices and figure it out from the newest information available.
+The ultra-large models had already moved the frontier of what AI can technically do. GPT-6.3 Astra's contribution is making that frontier economically viable. Its benchmark scores are roughly in line with the leaders at a fraction of the cost per task. It also processes audio and video natively, so it can watch, listen to, and critique its own output. That is why the flood of Blender demos means more this time. You can't talk about the democratization of creation on the single axis of capability. Cost is the other half of the story.
+
+## The Other Side
+
+Zitron has not written about Astra 6.3. His most recent piece that bears on price, published on 1 December, argues that what customers pay is not what the service costs. He says tokens are so expensive that the startups built on OpenAI's and Anthropic's models are forced to subsidise their users, and cites one coding company whose 200-dollar monthly plan lets a customer burn as much as 1,300 dollars of tokens. He argues the arrangement lasts only while venture capital keeps paying, and that when it stops customers will "have to start paying more for the same service."
+
+Source: Ed Zitron, "The Rot-Bomb Bubble", 1 December 2026 — https://www.wheresyoured.at/the-rot-bomb-bubble/
+
+## The Truth Beneath
+
+The variable both men orbit is the true cost of a unit of AI work. Both accept as fact that heavy users on flat monthly plans consume more computing than the fee would buy at list prices; the edition itself reports a tester whose three days of use would, by his own account, have cost about four thousand dollars inside a 200-dollar plan. The empirical question is whether falling cost per task outruns the subsidy; the observable is whether OpenAI holds its tripled usage limits and its prices through the first half of 2027. The residue is worldview: whether a subsidy is an investment in a market or a concealed loss. Whittemore is vindicated if limits stay generous and prices hold. Zitron is vindicated if limits tighten or prices rise once funding gets harder. Both are polemicists with incentives, Whittemore bullish and against doom, Zitron certain of a bubble and against hype; the signal is that both think the ticket price is not the whole story. Watch the usage limits.
 
 ## GP's Corner
 
 _Claude's notes on what today means for UK general practice and the NHS - commentary, not from the podcast itself._
 
-### Try again, within limits
+### Cost per task, and the effort setting
 
-The advice to retry what an older model could not do applies to practice tools. A scribe or a letter-drafting tool that disappointed a year ago may behave quite differently now, and the only way to find out is to test it again. But NLW's case for experiment over best practice was made for marketing teams and podcasters. In a surgery, experiment belongs in administrative work and with tools the practice has approved. Patient information does not go into something new because a podcast suggested it.
+The new OpenAI model scores within a point of the most expensive rival on an independent index, and the run cost about six dollars against about twenty-six. OpenAI itself says the everyday medium setting gives the best results for the money, and that maximum effort burns tokens for small gains. Most surgery tasks are short: a consultation note, a referral letter, a summary of a discharge letter. It is fair to ask a scribe supplier which model and which setting sit underneath the product, and whether falling costs will reach the price.
 
-### Editing is the clinical act
+### A model that listens to the sound itself
 
-NLW's point that the job is now directing and editing is already how a clinician should work with a scribe. Reading the draft note and correcting it is not an overhead on the consultation; it is the consultation's record, and it remains the clinician's. He warns that refusing the editing produces slop. In a newsletter that is a nuisance. In a medical record it is a safety matter.
+Earlier OpenAI models worked from a transcript. This one takes in the audio directly, so it registers tone of voice and background noise. For a scribe that may help in a noisy room or when two people talk at once. It also raises a question about what is inferred from how a patient sounds, which is more than most consent wording for recording describes. There is no clinical evidence yet either way. Wait for a supplier's own evaluation before treating it as an improvement.
 
-### A tips note for the practice team
+### Is the price real? Budget as if it may not last
 
-The cheapest idea in the episode may be the most useful. If each member of a practice team shared one use of AI that had saved them time, once a month, the practice would learn faster than from any course. It would also bring into the open what people are already doing quietly, which a practice needs to know. There is no opposing view from Ed Zitron on this edition; he has published nothing that bears on it.
+NLW's reading is that the frontier has become affordable. Zitron's is that flat monthly plans are subsidised by investors and that customers will pay more for the same service when the money tightens. Both agree heavy users consume more than they pay for. A practice does not have to decide who is right. Fix the price for the length of the contract, ask what happens to usage allowances at renewal, and make sure data can be exported.
 
 ## NLW's Takes
 
-### Honorable mention: you should be talking to AI more
+### Looping is becoming a native model feature
 
-Whether through Whisper on your machine or native voice tools in ChatGPT, voice is a lot faster for the go-go-go of working with AI. Writing still has its place for structuring thoughts, but it can feel weird for older generations — get over it.
+Persistent mode builds into the UX much of what people were doing with /goal and other looping systems. That lowers the barrier to entry and gives OpenAI an incentive to keep improving it. Custom time budgets, like "I need this in two minutes" or "take 20 minutes, polish it," may feel far more natural than dialing in effort settings.
 
-### Go back and retry the things AI couldn't do
+### The benchmarks a lab chooses tell you how it wants to be seen
 
-It's easy to write off use cases because older models weren't good enough — but two or three releases later, models like Opus 4.5 and Opus 5.5 brought subtle but clear capability jumps that unlocked new uses. People only discover those unlocks by trying again, so take a personal inventory of what you'd given up on.
+Google leans on multimodal benchmarks where it is differentiated. For Astra, OpenAI dropped most abstract capability tests and led with real-world work benchmarks. That is a clear signal of how it wants the model judged.
 
-### Can AI really write like you? NLW still isn't sold
+### From technically possible to economically viable
 
-Every recently published a guide to getting AI to sound like you in writing — a long-desired capability for content creators. NLW admits he still doesn't believe it, but concedes that may be old biases getting in the way of something powerful.
+The token fight isn't just a social media bun fight. The ultra-large models had already shifted what was technically possible. This release is about making it affordable. You can't think about democratizing creation on the single axis of capability; cost has to be part of it.
 
-### You're the director now, not the doer
+### This time, the 3D demos actually tell you something
 
-In modern harnesses, a coordinator agent spins up sub-agents to do the work while you set goals, parameters and guardrails, review first drafts and give feedback. For big chunks of knowledge work, that's how you have to think about yourself: managing a team of digital intelligences rather than doing the work.
+NLW has made the "Blender demos are a poor way to judge a model" critique himself. This time is different because native audio and video understanding is one of the model's two defining features. The renders show off exactly what is new.
 
-### Editing isn't a distraction from the job — it is the job
+### Video today is a bit like coding a year ago
 
-NLW was annoyed at how long he spent editing AI drafts of 5,000–6,000-word companion essays for How We Got Here — he even built a custom CMS to edit line by line. Then he realized that without AI those essays couldn't exist at all, so if he wants the asset, being the editor is the job.
-
-### Refusing the new painful parts of the job is how we get slop
-
-Our jobs are changing in ways we don't always love but that enable things that weren't possible before. If we don't accept work like editing as part of the job, the result is a world of slop — and the occasional three-armed woman from an image model.
-
-### Not a coder? Do your normal work in Claude Code or Codex anyway
-
-The interfaces are blending, but Claude Code and Codex are where the labs debut new features and interaction principles first — like Claude Code Projects, home of the monothread. Try running an ongoing brainstorm or marketing campaign there to feel how the interfaces differ.
-
-### Do your year-end report as a website
-
-Swapping a deck, spreadsheet or report for an HTML site lets each reader wander their own trail — the finance person, the campaign-examples person, the narrative person — in a way a click-through presentation never could. It won't fit everywhere, and finding where it's worth it takes experimentation.
-
-### Next step: build one small tool just for you
-
-Pick a discrete need that off-the-shelf software doesn't fit or prices out — personal CRMs were the most common example from last week's personal-software episode, and NLW built his own CMS instead of using Substack. It also builds reps with the services you'll need to integrate, like Vercel, GitHub and model APIs.
-
-### Run a context audit before the new year
-
-Have Claude, Codex or Gemini audit everything it can access about you, your work and your projects. Much of the context you assume your AI has may never have been there, or was lost to compaction, shifting workflows and differences between models and harnesses — and better-organized context almost always improves performance.
-
-### Use Neon as the second opinion that thinks differently
-
-OpenAI and Anthropic models often see the world the same way and offer similar strategy suggestions; Gemini, especially Neon, thinks about things in a genuinely different way. NLW uses it to unclog narrative structure — no need to drop anything from your rotation yet, but keep an eye on it heading into next year.
-
-### Pit the personal agents against each other
-
-Muse, Dots, Duet and Grokbot are all getting heavy investment and redesigns, and even a couple of tasks reveal how different they are. If you can be omnivorous, run one task through several; if you're locked into one ecosystem, still test where a personal agent fits.
-
-### Don't let the 'personal' label scare you off work uses
-
-The labs keep advertising restaurant reservations and plane tickets, but that's not necessarily where the value is. Give personal agents a concerted effort on real work before writing them off.
-
-### Team agents will be a big theme of 2027
-
-As personal agent stacks mature, the next frontier is agents that sit where our work connects with others'. The labs aren't doing much to enable it yet; NLW plans to experiment by wrapping his How We Got Here content agents in software that manages them and sits between people.
-
-### Write your team an AI tips doc — even a one-liner counts
-
-Everyone is new at this; the people who look advanced have usually just spent a bit more time. Share your three favorite use cases or a context-transfer markdown template. If everyone shared their single best AI use case once a month, NLW argues, adoption would radically accelerate.
-
-### Go try making a video
-
-Fire up Claude Code or Codex, connect it to something like Fal with its range of video generation models, and find an idea that video could communicate. It's a democratizing process that will be really useful for communicating ideas and entertaining those around us.
-
-### Let the AI tell you what it should help with next year
-
-Give your agent of choice access to as much as you can and ask what work you should hand it in 2027. We don't always have to be the ones telling AI how it can help — its ideas may be better, or at least different — and the audit can feed your AI resolutions for the year.
-
-### The best way to start is to just ask the AI
-
-A friend running fashion businesses asked whether Claude could be her marketing lead. Instead of watching YouTube tutorials on AI video, NLW told her to talk to Claude about her specific uses and assets and let it build the pipeline — even what it doesn't know, it can go read up on faster than we can.
-
-### Many of the best practices are throwing best practices out the window
-
-Asking the AI first doesn't mean it's always right or that you surrender your role as director. But things move so fast that the smart move is figuring it out from whatever information is newest.
+Ignoring what people said about AI coding because you weren't a coder was a mistake, and something similar is true for video now. It's to a lesser extent: coding is a universal unlock, an input to many other tasks, while video is mostly an output. Still, expect many people who never touch video today to be using it in their work a year from now.
 
 ## All Headlines, Briefly
 
-- [Honorable mention: you should be talking to AI more](https://aidailybrief.ai/e/2026-12-06#use-voice-more) (01:00)
-- [Go back and retry the things AI couldn't do](https://aidailybrief.ai/e/2026-12-06#retry-what-used-to-fail) (02:00)
-- [Can AI really write like you? NLW still isn't sold](https://aidailybrief.ai/e/2026-12-06#ai-writing-voice-skeptic) (03:00)
-- [You're the director now, not the doer](https://aidailybrief.ai/e/2026-12-06#think-like-a-director) (03:00)
-- [Editing isn't a distraction from the job — it is the job](https://aidailybrief.ai/e/2026-12-06#editing-is-the-real-stuff) (05:00)
-- [Refusing the new painful parts of the job is how we get slop](https://aidailybrief.ai/e/2026-12-06#skipping-the-pain-means-slop) (06:00)
-- [Not a coder? Do your normal work in Claude Code or Codex anyway](https://aidailybrief.ai/e/2026-12-06#move-work-into-claude-code-codex) (06:00)
-- [Do your year-end report as a website](https://aidailybrief.ai/e/2026-12-06#websites-not-decks) (08:00)
-- [Next step: build one small tool just for you](https://aidailybrief.ai/e/2026-12-06#build-one-personal-tool) (09:00)
-- [The monothread is to projects what search was to folders](https://aidailybrief.ai/e/2026-12-06#monothread-folders-to-search) (10:00)
-- [Run a context audit before the new year](https://aidailybrief.ai/e/2026-12-06#context-audit) (15:00)
-- [Google is back in the conversation with Gemini 4 Neon](https://aidailybrief.ai/e/2026-12-06#gemini-back-in-conversation) (15:00)
-- [Use Neon as the second opinion that thinks differently](https://aidailybrief.ai/e/2026-12-06#gemini-different-thinking-partner) (16:00)
-- [Pit the personal agents against each other](https://aidailybrief.ai/e/2026-12-06#personal-agent-test) (17:00)
-- [How NLW actually uses Claude's Duet](https://aidailybrief.ai/e/2026-12-06#duet-drafts-email) (18:00)
-- [Don't let the 'personal' label scare you off work uses](https://aidailybrief.ai/e/2026-12-06#personal-agents-not-just-reservations) (19:00)
-- [Team agents will be a big theme of 2027](https://aidailybrief.ai/e/2026-12-06#team-agents-2027) (19:00)
-- [Write your team an AI tips doc — even a one-liner counts](https://aidailybrief.ai/e/2026-12-06#ai-tips-document) (20:00)
-- [Go try making a video](https://aidailybrief.ai/e/2026-12-06#go-make-a-video) (21:00)
-- [Let the AI tell you what it should help with next year](https://aidailybrief.ai/e/2026-12-06#ai-work-audit-resolutions) (22:00)
-- [The best way to start is to just ask the AI](https://aidailybrief.ai/e/2026-12-06#just-ask-the-ai) (23:00)
-- [Many of the best practices are throwing best practices out the window](https://aidailybrief.ai/e/2026-12-06#throw-out-best-practices) (24:00)
+- [“Please forgive us for the last model. We are so back.”](https://aidailybrief.ai/e/2026-12-14#altman-forgive-us) — Sam Altman, OpenAI CEO, announcing GPT-6.3 Astra on X (02:00)
+- [OpenAI's first model with native audio and video](https://aidailybrief.ai/e/2026-12-14#native-audio-video) (03:00)
+- [From one tennis clip to two new camera angles](https://aidailybrief.ai/e/2026-12-14#tennis-rally-demo) (04:00)
+- [Hour-long video analysis just got 20× cheaper](https://aidailybrief.ai/e/2026-12-14#lv-bench-cost-collapse) (04:00)
+- [Persistent mode lets Astra grind on a task for up to 24 hours](https://aidailybrief.ai/e/2026-12-14#persistent-mode) (05:00)
+- [Looping is becoming a native model feature](https://aidailybrief.ai/e/2026-12-14#persistent-mode-ux) (06:00)
+- [The benchmarks a lab chooses tell you how it wants to be seen](https://aidailybrief.ai/e/2026-12-14#benchmarks-reveal-positioning) (06:00)
+- [Astra leads on professional-work benchmarks — narrowly](https://aidailybrief.ai/e/2026-12-14#vals-index-lead) (07:00)
+- [On legal agent work, Astra more than doubles Fable](https://aidailybrief.ai/e/2026-12-14#legal-agent-benchmark) (08:00)
+- [Same coding scores, a tenth of the cost](https://aidailybrief.ai/e/2026-12-14#cost-per-task-coding) (08:00)
+- [4,000 extra tokens vs 230,000](https://aidailybrief.ai/e/2026-12-14#token-efficiency-gap) (09:00)
+- [Triple the usage limits, same API price, 25% faster](https://aidailybrief.ai/e/2026-12-14#usage-limits-tripled) (10:00)
+- [Max effort is usually the wrong setting](https://aidailybrief.ai/e/2026-12-14#medium-effort-sweet-spot) (10:00)
+- [Every's verdict: good, but not enough to switch back](https://aidailybrief.ai/e/2026-12-14#every-review) (14:00)
+- [Persistent mode isn't plug-and-play yet](https://aidailybrief.ai/e/2026-12-14#persistence-mixed-results) (15:00)
+- [The 'one-shot' game that drew a community note](https://aidailybrief.ai/e/2026-12-14#shumer-aftershock-controversy) (16:00)
+- [A Blizzard veteran rebuilt it on 16% of his plan](https://aidailybrief.ai/e/2026-12-14#grummz-replication) (17:00)
+- [From technically possible to economically viable](https://aidailybrief.ai/e/2026-12-14#possible-to-viable) (18:00)
+- [Theo's submarine test game went from demo to two hours of gameplay](https://aidailybrief.ai/e/2026-12-14#theo-slop-water) (19:00)
+- [Rebuilding lost and historic landmarks in Blender](https://aidailybrief.ai/e/2026-12-14#blender-reconstructions) (20:00)
+- [The backlash: hype and 'Blender slop'](https://aidailybrief.ai/e/2026-12-14#blender-slop-backlash) (21:00)
+- [This time, the 3D demos actually tell you something](https://aidailybrief.ai/e/2026-12-14#why-demos-matter-this-time) (22:00)
+- [An AI that edits, renders, watches, and edits again](https://aidailybrief.ai/e/2026-12-14#riley-brown-video-loop) (23:00)
+- [Video today is a bit like coding a year ago](https://aidailybrief.ai/e/2026-12-14#video-like-coding) (24:00)
+- [“The release of Astra 6.3 today marks a turning point in how 3D content is made.”](https://aidailybrief.ai/e/2026-12-14#epic-vogel-turning-point) — Daniel Vogel, COO of Epic Games (25:00)
 
 ---
 

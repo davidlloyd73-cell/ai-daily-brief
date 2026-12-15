@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "title": "Cost per task, and the effort setting",
+   "body": "The new OpenAI model scores within a point of the most expensive rival on an independent index, and the run cost about six dollars against about twenty-six. OpenAI itself says the everyday medium setting gives the best results for the money, and that maximum effort burns tokens for small gains. Most surgery tasks are short: a consultation note, a referral letter, a summary of a discharge letter. It is fair to ask a scribe supplier which model and which setting sit underneath the product, and whether falling costs will reach the price."
+  },
+  {
+   "title": "A model that listens to the sound itself",
+   "body": "Earlier OpenAI models worked from a transcript. This one takes in the audio directly, so it registers tone of voice and background noise. For a scribe that may help in a noisy room or when two people talk at once. It also raises a question about what is inferred from how a patient sounds, which is more than most consent wording for recording describes. There is no clinical evidence yet either way. Wait for a supplier's own evaluation before treating it as an improvement."
+  },
+  {
+   "title": "Is the price real? Budget as if it may not last",
+   "body": "NLW's reading is that the frontier has become affordable. Zitron's is that flat monthly plans are subsidised by investors and that customers will pay more for the same service when the money tightens. Both agree heavy users consume more than they pay for. A practice does not have to decide who is right. Fix the price for the length of the contract, ask what happens to usage allowances at renewal, and make sure data can be exported."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "title": "Reviewing is the job now",
+   "body": "NLW's scorecard confirms that knowledge work has become a matter of reviewing what the machine produces, and that 'work slop' is what happens when people do not notice the change. With a scribe the clinician's task is to check the note. Unchecked machine text in a record or a referral letter is the clinical form of work slop, and the signature on it is still the clinician's."
+  },
+  {
+   "title": "Staff will build their own tools",
+   "body": "At one company more than 500 staff built 350 internal applications, and a survey found one in four AI-using employees runs part of the job on something they made. A practice will see the same: a small application for recalls or the rota. That is welcome, provided someone knows where the patient data goes and keeps a list of what has been built."
+  },
+  {
+   "title": "Demand or financing: one rule holds on either reading",
+   "body": "NLW says the bubble argument has moved from whether demand exists to how the building is paid for. Zitron says the demand was never established and that part of Nvidia's sales rested on a closed loophole and smuggling. A practice does not need to settle that. On either reading, the companies behind clinical AI tools depend on computing paid for with borrowed money that is getting harder to raise, so prices and terms can change. Prefer shorter contracts, make sure data can be exported, and keep a way of working without the tool."
+  }
+ ]
+}

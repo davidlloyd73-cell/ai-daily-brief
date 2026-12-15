@@ -1,253 +1,291 @@
 {
-  "date": "2026-12-06",
-  "title": "15 Ways to Do More With AI Right Now",
-  "dek": "With the AI discourse running hot \u2014 Jensen in DC, NSA cryptography warnings \u2014 NLW takes a weekend operator's cut to focus on the payoff: 15 off-the-cuff ideas for getting more out of the tools right now, from context audits and monothreads to reframing yourself as director and editor.",
-  "source": "https://aidailybrief.ai/e/2026-12-06",
+  "date": "2026-12-14",
+  "title": "How GPT-6.3 Astra Changes What You Can Build With AI",
+  "dek": "OpenAI's GPT-6.3 Astra has to recover from a poorly received 6.2 and fend off both Anthropic and a resurgent Google. Its biggest plays are not raw capability. They are cost and native audio and video understanding, which together turn what was technically possible into what is economically viable.",
+  "source": "https://aidailybrief.ai/e/2026-12-14",
   "oneIdea": {
-    "headline": "Most of us are underusing the AI we already have \u2014 and the fix is experimentation, not best practices.",
-    "summary": "The whole point of fighting through AI's big policy and economic questions is the payoff of what we can do with it, and for most people that payoff is still mostly unclaimed. Retry what failed on older models, accept that directing and editing are now the job, move work into Claude Code and Codex, audit your context, test the new personal agents and Gemini Neon, share what you learn with your team \u2014 and when in doubt, just ask the AI how to do it. Things move so fast that the best practice is to throw out the best practices and figure it out from the newest information available."
+    "headline": "Astra 6.3 isn't about what's possible \u2014 it's about what's affordable.",
+    "summary": "The ultra-large models had already moved the frontier of what AI can technically do. GPT-6.3 Astra's contribution is making that frontier economically viable. Its benchmark scores are roughly in line with the leaders at a fraction of the cost per task. It also processes audio and video natively, so it can watch, listen to, and critique its own output. That is why the flood of Blender demos means more this time. You can't talk about the democratization of creation on the single axis of capability. Cost is the other half of the story."
   },
   "gpCorner": {
     "note": "AI commentary for UK general practice; not from the podcast",
     "items": [
       {
-        "title": "Try again, within limits",
-        "body": "The advice to retry what an older model could not do applies to practice tools. A scribe or a letter-drafting tool that disappointed a year ago may behave quite differently now, and the only way to find out is to test it again. But NLW's case for experiment over best practice was made for marketing teams and podcasters. In a surgery, experiment belongs in administrative work and with tools the practice has approved. Patient information does not go into something new because a podcast suggested it."
+        "title": "Cost per task, and the effort setting",
+        "body": "The new OpenAI model scores within a point of the most expensive rival on an independent index, and the run cost about six dollars against about twenty-six. OpenAI itself says the everyday medium setting gives the best results for the money, and that maximum effort burns tokens for small gains. Most surgery tasks are short: a consultation note, a referral letter, a summary of a discharge letter. It is fair to ask a scribe supplier which model and which setting sit underneath the product, and whether falling costs will reach the price."
       },
       {
-        "title": "Editing is the clinical act",
-        "body": "NLW's point that the job is now directing and editing is already how a clinician should work with a scribe. Reading the draft note and correcting it is not an overhead on the consultation; it is the consultation's record, and it remains the clinician's. He warns that refusing the editing produces slop. In a newsletter that is a nuisance. In a medical record it is a safety matter."
+        "title": "A model that listens to the sound itself",
+        "body": "Earlier OpenAI models worked from a transcript. This one takes in the audio directly, so it registers tone of voice and background noise. For a scribe that may help in a noisy room or when two people talk at once. It also raises a question about what is inferred from how a patient sounds, which is more than most consent wording for recording describes. There is no clinical evidence yet either way. Wait for a supplier's own evaluation before treating it as an improvement."
       },
       {
-        "title": "A tips note for the practice team",
-        "body": "The cheapest idea in the episode may be the most useful. If each member of a practice team shared one use of AI that had saved them time, once a month, the practice would learn faster than from any course. It would also bring into the open what people are already doing quietly, which a practice needs to know. There is no opposing view from Ed Zitron on this edition; he has published nothing that bears on it."
+        "title": "Is the price real? Budget as if it may not last",
+        "body": "NLW's reading is that the frontier has become affordable. Zitron's is that flat monthly plans are subsidised by investors and that customers will pay more for the same service when the money tightens. Both agree heavy users consume more than they pay for. A practice does not have to decide who is right. Fix the price for the length of the contract, ask what happens to usage allowances at renewal, and make sure data can be exported."
       }
     ]
   },
-  "the_other_side": null,
-  "the_truth_beneath": null,
+  "the_other_side": {
+    "source": "The Rot-Bomb Bubble",
+    "url": "https://www.wheresyoured.at/the-rot-bomb-bubble/",
+    "date": "2026-12-01",
+    "same_day": false,
+    "text": "Zitron has not written about Astra 6.3. His most recent piece that bears on price, published on 1 December, argues that what customers pay is not what the service costs. He says tokens are so expensive that the startups built on OpenAI's and Anthropic's models are forced to subsidise their users, and cites one coding company whose 200-dollar monthly plan lets a customer burn as much as 1,300 dollars of tokens. He argues the arrangement lasts only while venture capital keeps paying, and that when it stops customers will \"have to start paying more for the same service.\""
+  },
+  "the_truth_beneath": {
+    "text": "The variable both men orbit is the true cost of a unit of AI work. Both accept as fact that heavy users on flat monthly plans consume more computing than the fee would buy at list prices; the edition itself reports a tester whose three days of use would, by his own account, have cost about four thousand dollars inside a 200-dollar plan. The empirical question is whether falling cost per task outruns the subsidy; the observable is whether OpenAI holds its tripled usage limits and its prices through the first half of 2027. The residue is worldview: whether a subsidy is an investment in a market or a concealed loss. Whittemore is vindicated if limits stay generous and prices hold. Zitron is vindicated if limits tighten or prices rise once funding gets harder. Both are polemicists with incentives, Whittemore bullish and against doom, Zitron certain of a bubble and against hype; the signal is that both think the ticket price is not the whole story. Watch the usage limits."
+  },
   "headlines": [
     {
-      "id": "use-voice-more",
-      "headline": "Honorable mention: you should be talking to AI more",
-      "type": "take",
-      "segment": "main",
-      "timestamp": "01:00",
-      "attribution": null,
-      "summary": "Whether through Whisper on your machine or native voice tools in ChatGPT, voice is a lot faster for the go-go-go of working with AI. Writing still has its place for structuring thoughts, but it can feel weird for older generations \u2014 get over it.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#use-voice-more"
-    },
-    {
-      "id": "retry-what-used-to-fail",
-      "headline": "Go back and retry the things AI couldn't do",
-      "type": "take",
+      "id": "altman-forgive-us",
+      "headline": "Please forgive us for the last model. We are so back.",
+      "type": "quote",
       "segment": "main",
       "timestamp": "02:00",
-      "attribution": null,
-      "summary": "It's easy to write off use cases because older models weren't good enough \u2014 but two or three releases later, models like Opus 4.5 and Opus 5.5 brought subtle but clear capability jumps that unlocked new uses. People only discover those unlocks by trying again, so take a personal inventory of what you'd given up on.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#retry-what-used-to-fail"
+      "attribution": "Sam Altman, OpenAI CEO, announcing GPT-6.3 Astra on X",
+      "summary": "OpenAI came into this launch battling on two fronts: GPT-6.2 Astra was poorly received, and Google's Gemini 4 Neon had pulled Google back into the lead conversation. Altman told The Information that users missed ease of use, clear writing and intent understanding, and that the team worked hard to fix them.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#altman-forgive-us"
     },
     {
-      "id": "ai-writing-voice-skeptic",
-      "headline": "Can AI really write like you? NLW still isn't sold",
-      "type": "take",
+      "id": "native-audio-video",
+      "headline": "OpenAI's first model with native audio and video",
+      "type": "insight",
       "segment": "main",
       "timestamp": "03:00",
       "attribution": null,
-      "summary": "Every recently published a guide to getting AI to sound like you in writing \u2014 a long-desired capability for content creators. NLW admits he still doesn't believe it, but concedes that may be old biases getting in the way of something powerful.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#ai-writing-voice-skeptic"
+      "summary": "Earlier OpenAI models relied on transcripts for audio and series of stills for video. Astra tokenizes audio directly, so it picks up tone of voice and background noise. It also processes multiple video frames at once and can revisit key sections at higher fidelity.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#native-audio-video"
     },
     {
-      "id": "think-like-a-director",
-      "headline": "You're the director now, not the doer",
-      "type": "take",
+      "id": "tennis-rally-demo",
+      "headline": "From one tennis clip to two new camera angles",
+      "type": "insight",
       "segment": "main",
-      "timestamp": "03:00",
+      "timestamp": "04:00",
       "attribution": null,
-      "summary": "In modern harnesses, a coordinator agent spins up sub-agents to do the work while you set goals, parameters and guardrails, review first drafts and give feedback. For big chunks of knowledge work, that's how you have to think about yourself: managing a team of digital intelligences rather than doing the work.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#think-like-a-director"
+      "summary": "OpenAI's demo gave Astra a single-angle clip of a tennis rally. The model detected every racket hit, ball bounce and shoe squeak, then combined that with the video to estimate the ball's 3D path. It recreated the rally plus two new camera angles, all synced to the audio.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#tennis-rally-demo"
     },
     {
-      "id": "editing-is-the-real-stuff",
-      "headline": "Editing isn't a distraction from the job \u2014 it is the job",
-      "type": "take",
+      "id": "lv-bench-cost-collapse",
+      "headline": "Hour-long video analysis just got 20\u00d7 cheaper",
+      "type": "insight",
+      "segment": "main",
+      "timestamp": "04:00",
+      "attribution": null,
+      "summary": "On LV-Bench, which asks questions about an hour-long video, accuracy barely moved: 90.6% vs 89.5% for 6.2. Cost per answer fell from $5.11 to $0.26. That is native processing paying off.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#lv-bench-cost-collapse"
+    },
+    {
+      "id": "persistent-mode",
+      "headline": "Persistent mode lets Astra grind on a task for up to 24 hours",
+      "type": "insight",
       "segment": "main",
       "timestamp": "05:00",
       "attribution": null,
-      "summary": "NLW was annoyed at how long he spent editing AI drafts of 5,000\u20136,000-word companion essays for How We Got Here \u2014 he even built a custom CMS to edit line by line. Then he realized that without AI those essays couldn't exist at all, so if he wants the asset, being the editor is the job.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#editing-is-the-real-stuff"
+      "summary": "A new mode in Codex and the Responses API has Astra challenge and improve its own outputs continuously. On OpenAI's hardest internal tests it lifted open-math scores from 67.3% to 78.5% and kernel programming from 60.8% to 76.5%. Those runs took 13 and 19 hours, versus about 45 minutes on max effort.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#persistent-mode"
     },
     {
-      "id": "skipping-the-pain-means-slop",
-      "headline": "Refusing the new painful parts of the job is how we get slop",
+      "id": "persistent-mode-ux",
+      "headline": "Looping is becoming a native model feature",
       "type": "take",
       "segment": "main",
       "timestamp": "06:00",
       "attribution": null,
-      "summary": "Our jobs are changing in ways we don't always love but that enable things that weren't possible before. If we don't accept work like editing as part of the job, the result is a world of slop \u2014 and the occasional three-armed woman from an image model.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#skipping-the-pain-means-slop"
+      "summary": "Persistent mode builds into the UX much of what people were doing with /goal and other looping systems. That lowers the barrier to entry and gives OpenAI an incentive to keep improving it. Custom time budgets, like \"I need this in two minutes\" or \"take 20 minutes, polish it,\" may feel far more natural than dialing in effort settings.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#persistent-mode-ux"
     },
     {
-      "id": "move-work-into-claude-code-codex",
-      "headline": "Not a coder? Do your normal work in Claude Code or Codex anyway",
+      "id": "benchmarks-reveal-positioning",
+      "headline": "The benchmarks a lab chooses tell you how it wants to be seen",
       "type": "take",
       "segment": "main",
       "timestamp": "06:00",
       "attribution": null,
-      "summary": "The interfaces are blending, but Claude Code and Codex are where the labs debut new features and interaction principles first \u2014 like Claude Code Projects, home of the monothread. Try running an ongoing brainstorm or marketing campaign there to feel how the interfaces differ.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#move-work-into-claude-code-codex"
+      "summary": "Google leans on multimodal benchmarks where it is differentiated. For Astra, OpenAI dropped most abstract capability tests and led with real-world work benchmarks. That is a clear signal of how it wants the model judged.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#benchmarks-reveal-positioning"
     },
     {
-      "id": "websites-not-decks",
-      "headline": "Do your year-end report as a website",
-      "type": "take",
+      "id": "vals-index-lead",
+      "headline": "Astra leads on professional-work benchmarks \u2014 narrowly",
+      "type": "insight",
+      "segment": "main",
+      "timestamp": "07:00",
+      "attribution": null,
+      "summary": "On the VALS index of knowledge-work tasks, 6.3 Astra scored 71.7%, beating Opus 5.5, Fable 5.2 and Gemini 4 Neon by one to three points. It also led on Terminal Bench Science, Harvey's Legal Agent Benchmark and Julius Deep Finance.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#vals-index-lead"
+    },
+    {
+      "id": "legal-agent-benchmark",
+      "headline": "On legal agent work, Astra more than doubles Fable",
+      "type": "insight",
       "segment": "main",
       "timestamp": "08:00",
       "attribution": null,
-      "summary": "Swapping a deck, spreadsheet or report for an HTML site lets each reader wander their own trail \u2014 the finance person, the campaign-examples person, the narrative person \u2014 in a way a click-through presentation never could. It won't fit everywhere, and finding where it's worth it takes experimentation.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#websites-not-decks"
+      "summary": "The gap between Fable and Astra was modest on most tests. Harvey's Legal Agent Benchmark was the exception: Astra scored 17.5%, more than twice Fable's result.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#legal-agent-benchmark"
     },
     {
-      "id": "build-one-personal-tool",
-      "headline": "Next step: build one small tool just for you",
-      "type": "take",
+      "id": "cost-per-task-coding",
+      "headline": "Same coding scores, a tenth of the cost",
+      "type": "insight",
+      "segment": "main",
+      "timestamp": "08:00",
+      "attribution": null,
+      "summary": "OpenAI listed cost per task under every benchmark score. On Terminal Bench 4.1, Astra edged Fable by about 1.5 points, and on Frontier Code it trailed by 0.4. It finished those runs for under one-tenth and one-fifth of Fable's cost, and slightly cheaper than the smaller Gemini 4 Neon.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#cost-per-task-coding"
+    },
+    {
+      "id": "token-efficiency-gap",
+      "headline": "4,000 extra tokens vs 230,000",
+      "type": "insight",
       "segment": "main",
       "timestamp": "09:00",
       "attribution": null,
-      "summary": "Pick a discrete need that off-the-shelf software doesn't fit or prices out \u2014 personal CRMs were the most common example from last week's personal-software episode, and NLW built his own CMS instead of using Substack. It also builds reps with the services you'll need to integrate, like Vercel, GitHub and model APIs.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#build-one-personal-tool"
+      "summary": "On the Artificial Analysis Intelligence Index, Astra scored 64 to Fable 5.2's 65. Astra's run cost $6.13; Fable's cost $26.54. Artificial Analysis credited model improvements rather than extra effort. Astra used just 4,000 more tokens per task than its predecessor, while Fable used 230,000 more to get its one-point lead.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#token-efficiency-gap"
     },
     {
-      "id": "monothread-folders-to-search",
-      "headline": "The monothread is to projects what search was to folders",
+      "id": "usage-limits-tripled",
+      "headline": "Triple the usage limits, same API price, 25% faster",
       "type": "insight",
       "segment": "main",
       "timestamp": "10:00",
       "attribution": null,
-      "summary": "Claude's old projects grouped separate sessions like a folder; the new projects run one main thread with a coordinator agent that spins up collapsible sub-threads you can inspect or ignore. For AIDB, social clips, episode ideas, custom software and sponsors all run through a single thread \u2014 messy for some, but NLW thinks it's worth getting reps with the new paradigm.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#monothread-folders-to-search"
+      "summary": "OpenAI raised usage limits 3\u00d7 across Plus, Pro and Business to put its frontier model \"within reach of more people for more of their work.\" API pricing stays at $8 per million input and $40 per million output tokens, with a 25% speed boost in standard and fast modes.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#usage-limits-tripled"
     },
     {
-      "id": "context-audit",
-      "headline": "Run a context audit before the new year",
-      "type": "take",
+      "id": "medium-effort-sweet-spot",
+      "headline": "Max effort is usually the wrong setting",
+      "type": "insight",
       "segment": "main",
-      "timestamp": "15:00",
+      "timestamp": "10:00",
       "attribution": null,
-      "summary": "Have Claude, Codex or Gemini audit everything it can access about you, your work and your projects. Much of the context you assume your AI has may never have been there, or was lost to compaction, shifting workflows and differences between models and harnesses \u2014 and better-organized context almost always improves performance.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#context-audit"
+      "summary": "Max effort burns a lot of tokens for modest gains. On the Intelligence Index, extra-high scored 62, only two points below max and level with Gemini 4 Neon, while medium matched 6.2 on max. OpenAI itself pitched medium, the everyday setting, as where Astra posts the highest scores at the lowest cost per task.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#medium-effort-sweet-spot"
     },
     {
-      "id": "gemini-back-in-conversation",
-      "headline": "Google is back in the conversation with Gemini 4 Neon",
+      "id": "every-review",
+      "headline": "Every's verdict: good, but not enough to switch back",
+      "type": "insight",
+      "segment": "main",
+      "timestamp": "14:00",
+      "attribution": null,
+      "summary": "Dan Shipper's team found Astra fast, concise, cheap and action-oriented, but sometimes too much of all four. It is a much better coder than 6.2, and staff writer Katie Parrott liked writing with it again. With Anthropic and Google pushing so hard, though, many on the team didn't switch after testing.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#every-review"
+    },
+    {
+      "id": "persistence-mixed-results",
+      "headline": "Persistent mode isn't plug-and-play yet",
       "type": "insight",
       "segment": "main",
       "timestamp": "15:00",
       "attribution": null,
-      "summary": "Since Opus 4.5 kicked off the agent era, Google's models mostly weren't good enough at core functions like coding to rival OpenAI and Anthropic. Now, on sites like OpenRouter and T3 Code, Gemini \u2014 and Neon in particular \u2014 is eating into budgets, especially Anthropic's.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#gemini-back-in-conversation"
+      "summary": "Every found persistent mode promising but hard to dial in. Shipper noted it sometimes lowered scores on their benchmark. The team also flagged low creativity: run to run, the model tends to do the same thing, consistent but short on wow moments.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#persistence-mixed-results"
     },
     {
-      "id": "gemini-different-thinking-partner",
-      "headline": "Use Neon as the second opinion that thinks differently",
-      "type": "take",
+      "id": "shumer-aftershock-controversy",
+      "headline": "The 'one-shot' game that drew a community note",
+      "type": "insight",
       "segment": "main",
       "timestamp": "16:00",
       "attribution": null,
-      "summary": "OpenAI and Anthropic models often see the world the same way and offer similar strategy suggestions; Gemini, especially Neon, thinks about things in a genuinely different way. NLW uses it to unclog narrative structure \u2014 no need to drop anything from your rotation yet, but keep an eye on it heading into next year.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#gemini-different-thinking-partner"
+      "summary": "Matt Shumer, who called 6.2 \"utterly unusable,\" showed off Aftershock, an open-world game with fully destructible environments. A community note said he used 300 billion tokens in three days, renewing the critique that unlimited early-access tokens hide what normal users can do. Shumer countered that it would be about $4,000 in API costs with caching, within a $200/month plan.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#shumer-aftershock-controversy"
     },
     {
-      "id": "personal-agent-test",
-      "headline": "Pit the personal agents against each other",
-      "type": "take",
+      "id": "grummz-replication",
+      "headline": "A Blizzard veteran rebuilt it on 16% of his plan",
+      "type": "insight",
       "segment": "main",
       "timestamp": "17:00",
       "attribution": null,
-      "summary": "Muse, Dots, Duet and Grokbot are all getting heavy investment and redesigns, and even a couple of tasks reveal how different they are. If you can be omnivorous, run one task through several; if you're locked into one ecosystem, still test where a personal agent fits.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#personal-agent-test"
+      "summary": "Legendary Blizzard developer Mark Kern (Grummz) rebuilt Shumer's game with a cyberpunk twist in about four and a half hours, just prompting his way along. He used 16% of his Pro usage. His conclusion: Shumer was attacked unfairly, and you can now solo dev without hiring a coder or an artist.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#grummz-replication"
     },
     {
-      "id": "duet-drafts-email",
-      "headline": "How NLW actually uses Claude's Duet",
-      "type": "insight",
+      "id": "possible-to-viable",
+      "headline": "From technically possible to economically viable",
+      "type": "take",
       "segment": "main",
       "timestamp": "18:00",
       "attribution": null,
-      "summary": "No cute name or icon, which suits him. It's replaced Notion as a running to-do board he updates from his phone, and connected to his AIDB email and Google Drive it now drafts a significant share of his email replies and is starting to maintain next year's sponsor calendar \u2014 the begrudging end-of-week tasks.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#duet-drafts-email"
+      "summary": "The token fight isn't just a social media bun fight. The ultra-large models had already shifted what was technically possible. This release is about making it affordable. You can't think about democratizing creation on the single axis of capability; cost has to be part of it.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#possible-to-viable"
     },
     {
-      "id": "personal-agents-not-just-reservations",
-      "headline": "Don't let the 'personal' label scare you off work uses",
-      "type": "take",
+      "id": "theo-slop-water",
+      "headline": "Theo's submarine test game went from demo to two hours of gameplay",
+      "type": "insight",
       "segment": "main",
       "timestamp": "19:00",
       "attribution": null,
-      "summary": "The labs keep advertising restaurant reservations and plane tickets, but that's not necessarily where the value is. Give personal agents a concerted effort on real work before writing them off.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#personal-agents-not-just-reservations"
+      "summary": "Theo has tested models by having them build a submarine game, \"Fish Slop.\" Earlier models produced small demos; Astra produced missions, a giant map and around two hours of gameplay from a vague prompt. He rebranded it \"Slop Water\" and published it. He called Astra the best model ever made and said it should have been named GPT-7.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#theo-slop-water"
     },
     {
-      "id": "team-agents-2027",
-      "headline": "Team agents will be a big theme of 2027",
-      "type": "take",
-      "segment": "main",
-      "timestamp": "19:00",
-      "attribution": null,
-      "summary": "As personal agent stacks mature, the next frontier is agents that sit where our work connects with others'. The labs aren't doing much to enable it yet; NLW plans to experiment by wrapping his How We Got Here content agents in software that manages them and sits between people.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#team-agents-2027"
-    },
-    {
-      "id": "ai-tips-document",
-      "headline": "Write your team an AI tips doc \u2014 even a one-liner counts",
-      "type": "take",
+      "id": "blender-reconstructions",
+      "headline": "Rebuilding lost and historic landmarks in Blender",
+      "type": "insight",
       "segment": "main",
       "timestamp": "20:00",
       "attribution": null,
-      "summary": "Everyone is new at this; the people who look advanced have usually just spent a bit more time. Share your three favorite use cases or a context-transfer markdown template. If everyone shared their single best AI use case once a month, NLW argues, adoption would radically accelerate.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#ai-tips-document"
+      "summary": "Early testers used Astra to reconstruct San Francisco's long-destroyed Sutro Baths from blueprints and archival photos. Another got a 3D time-lapse of the Sagrada Familia's 144-year construction from a single prompt over 20 hours of work. Testers described it as working with an actual 3D artist.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#blender-reconstructions"
     },
     {
-      "id": "go-make-a-video",
-      "headline": "Go try making a video",
-      "type": "take",
+      "id": "blender-slop-backlash",
+      "headline": "The backlash: hype and 'Blender slop'",
+      "type": "insight",
       "segment": "main",
       "timestamp": "21:00",
       "attribution": null,
-      "summary": "Fire up Claude Code or Codex, connect it to something like Fal with its range of video generation models, and find an idea that video could communicate. It's a democratizing process that will be really useful for communicating ideas and entertaining those around us.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#go-make-a-video"
+      "summary": "Some experienced game developers called the launch campaign misleading. A $200 subscription won't one-shot a pro-level game, they argued, and the hype leaves people blaming themselves. Others, including a16z's Martin Casado, mocked a timeline flooded with half-baked Blender and Three.js demos that look nothing like what most people use models for.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#blender-slop-backlash"
     },
     {
-      "id": "ai-work-audit-resolutions",
-      "headline": "Let the AI tell you what it should help with next year",
+      "id": "why-demos-matter-this-time",
+      "headline": "This time, the 3D demos actually tell you something",
       "type": "take",
       "segment": "main",
       "timestamp": "22:00",
       "attribution": null,
-      "summary": "Give your agent of choice access to as much as you can and ask what work you should hand it in 2027. We don't always have to be the ones telling AI how it can help \u2014 its ideas may be better, or at least different \u2014 and the audit can feed your AI resolutions for the year.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#ai-work-audit-resolutions"
+      "summary": "NLW has made the \"Blender demos are a poor way to judge a model\" critique himself. This time is different because native audio and video understanding is one of the model's two defining features. The renders show off exactly what is new.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#why-demos-matter-this-time"
     },
     {
-      "id": "just-ask-the-ai",
-      "headline": "The best way to start is to just ask the AI",
-      "type": "take",
+      "id": "riley-brown-video-loop",
+      "headline": "An AI that edits, renders, watches, and edits again",
+      "type": "insight",
       "segment": "main",
       "timestamp": "23:00",
       "attribution": null,
-      "summary": "A friend running fashion businesses asked whether Claude could be her marketing lead. Instead of watching YouTube tutorials on AI video, NLW told her to talk to Claude about her specific uses and assets and let it build the pipeline \u2014 even what it doesn't know, it can go read up on faster than we can.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#just-ask-the-ai"
+      "summary": "Riley Brown ran Astra in a video-editing loop: edit, render, watch, revise. It caught subtle issues in sound and pacing. It can also record itself using an app or Blender scene and critique the footage. Brown thinks it may beat Gemini at this kind of understanding and called it \"without a doubt the model of the year.\"",
+      "link": "https://aidailybrief.ai/e/2026-12-14#riley-brown-video-loop"
     },
     {
-      "id": "throw-out-best-practices",
-      "headline": "Many of the best practices are throwing best practices out the window",
+      "id": "video-like-coding",
+      "headline": "Video today is a bit like coding a year ago",
       "type": "take",
       "segment": "main",
       "timestamp": "24:00",
       "attribution": null,
-      "summary": "Asking the AI first doesn't mean it's always right or that you surrender your role as director. But things move so fast that the smart move is figuring it out from whatever information is newest.",
-      "link": "https://aidailybrief.ai/e/2026-12-06#throw-out-best-practices"
+      "summary": "Ignoring what people said about AI coding because you weren't a coder was a mistake, and something similar is true for video now. It's to a lesser extent: coding is a universal unlock, an input to many other tasks, while video is mostly an output. Still, expect many people who never touch video today to be using it in their work a year from now.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#video-like-coding"
+    },
+    {
+      "id": "epic-vogel-turning-point",
+      "headline": "The release of Astra 6.3 today marks a turning point in how 3D content is made.",
+      "type": "quote",
+      "segment": "main",
+      "timestamp": "25:00",
+      "attribution": "Daniel Vogel, COO of Epic Games",
+      "summary": "Vogel says many artists are quietly adopting AI workflows but avoid speaking up because of social pressure. He acknowledges the loss for people whose passion is the mechanical craft itself. He expects the impact on game art to rival the shift from 2D to 3D modeling tools, and potentially exceed it.",
+      "link": "https://aidailybrief.ai/e/2026-12-14#epic-vogel-turning-point"
     }
   ],
-  "audio": "https://davids-ai-brief.netlify.app/audio/2026-12-06.mp3",
-  "generated": "2026-12-07T22:19:24Z"
+  "audio": "https://davids-ai-brief.netlify.app/audio/2026-12-14.mp3",
+  "generated": "2026-12-15T17:02:17Z"
 }

@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "title": "Encryption: confirmed, and the labs have set themselves a date",
+   "body": "OpenAI and Anthropic have now said jointly that their unreleased models found weaknesses in the mathematics behind internet encryption. They add that the newer standards built to resist quantum computers are not affected and that there is no immediate threat to the public. Both have brought the upgrade of their own systems forward to the first half of 2027. For a practice there is still nothing to change by hand. What has changed is that there is now a benchmark. It is fair to ask the suppliers of the clinical system, the online consultation service and the scribe when they will have moved to the newer methods, and whether it will be by then."
+  },
+  {
+   "title": "Tools that quietly change what they will do",
+   "body": "Researchers found out about the new limits on cryptography work only when their AI tools began refusing tasks. The restrictions came from requests the public never saw. A scribe or drafting tool sits on a model whose behaviour can be altered without notice. Ask a supplier how customers are told when the underlying model changes, and keep a way of working without it."
+  },
+  {
+   "title": "The nearer risk is the ordinary one",
+   "body": "The FBI warns that since October attackers have been running automated attacks at a speed no human team could match. Nobody will get into a surgery by solving mathematics. They will use a convincing email or a machine that has missed its updates. Two-step sign-in, automatic updates and tested backups remain the defence. Ed Zitron has published nothing on the encryption question, so there is no second position to reason from in this edition."
+  }
+ ]
+}

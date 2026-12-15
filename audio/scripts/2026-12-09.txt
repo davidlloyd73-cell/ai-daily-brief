@@ -1,0 +1,21 @@
+David's AI brief for Wednesday, the ninth of December.
+
+The One Idea today: artificial intelligence is not being nationalised, but the line between the laboratories and the American state is quietly disappearing.
+
+In February, Sam Altman of OpenAI said a government project to build advanced AI did not seem very likely. Ten months on, Nathaniel Whittemore thinks the picture has changed. The New York Times has confirmed that the weakness the laboratories found is in elliptic curve cryptography, which secures banking, messaging and Bitcoin. Anthropic found it in October and OpenAI reproduced it in November. Sources say the attack is not theoretical and does not need a quantum computer. The National Security Agency has asked both companies to confine further work to a small team that co-ordinates with the agency, and the Times raises the possibility that such knowledge could be made a state secret. Anthropic's public models will now refuse to help find new ways of breaking widely used encryption, though defensive work is allowed. The agency says it is not slowing technology down.
+
+There is more. The Washington Post reports that the Central Intelligence Agency is briefing the leading companies on China's work, which breaks a long-standing rule against passing foreign commercial secrets to domestic firms. Whittemore's conclusion is measured. This closeness may be what so powerful a technology requires. But decisions about which research is done, who may do it, and when models are released are being taken out of public view, and in a democracy the public needs a stake in that.
+
+In the headlines, Google's new image model lets you edit each object in a picture separately. Meta's small model has become forty per cent cheaper in four weeks. And new charges in the Megaspeed case allege that servers worth two and a half billion dollars were smuggled into China.
+
+There is no other side today. Ed Zitron's latest piece, published on the eighth, is about Nvidia's accounts and the smuggling affair. It says nothing on the relationship between the laboratories and the state, so I will not stretch it to fit.
+
+Turning to general practice. The main argument has little direct bearing on a surgery. Three smaller points do.
+
+First, limits you cannot see. A model can now decline a category of work because of an understanding between its maker and a government. That will not affect a scribe. But the health service buys American models, and what they may do is being settled in Washington, largely in private. That is worth knowing when a supplier describes its product as stable.
+
+Second, breaches. The State Department has disclosed that its payment systems were hacked, and Australia Post reported that the details of five million people were exposed. The White House is urging companies to report early and without fear. The same holds in a practice. A member of staff who clicks on the wrong link should feel able to say so at once, and a serious breach of personal data has to be reported to the Information Commissioner within seventy-two hours.
+
+Third, price. The cost of routine summarising keeps falling at the cheap end of the market. Remember that when a scribe contract comes up for renewal.
+
+That's the brief. Source, The AI Daily Brief.

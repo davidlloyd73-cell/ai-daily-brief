@@ -1,0 +1,21 @@
+David's AI brief for Monday, the fourteenth of December.
+
+The One Idea today: OpenAI's new model matters less for what is possible than for what is affordable.
+
+The model is called GPT six point three Astra. Its predecessor was badly received, and Google had pulled ahead in the conversation, so OpenAI needed this one to land. Nathaniel Whittemore's reading is that the very largest models had already moved the limit of what AI can do. This release makes that limit cheap enough to use.
+
+The figures support him. On one independent index Astra scored sixty-four, against sixty-five for the leading Anthropic model. Running the test cost about six dollars for Astra and about twenty-six for its rival. OpenAI has tripled the usage limits on its paid plans and left its prices alone. It also says that the everyday medium setting gives the best results for the money, and that maximum effort mostly burns tokens.
+
+The second change is that the model takes in sound and video directly. Earlier versions worked from a transcript and a series of still pictures. This one hears tone of voice and background noise. The cost of answering questions about an hour-long video fell from about five dollars to twenty-six cents. A new persistent mode lets it work on one task for up to a day, checking and improving its own output. Early testers say that mode is promising but hard to set up, and one team decided not to switch back to OpenAI at all.
+
+Now, the other side. Ed Zitron has not written about this model. His most recent piece on price, from the first of December, argues that what customers pay is not what the service costs. He says tokens are so expensive that the companies built on these models subsidise their users, and he cites one whose two-hundred-dollar monthly plan allows thirteen hundred dollars of use. When venture money tightens, he says, customers will pay more for the same service.
+
+So both men circle one question: what does a unit of AI work really cost? They agree that heavy users on flat plans consume more than they pay for. Both are polemicists with incentives, one bullish and one certain of a bubble. The thing to watch is whether OpenAI's tripled limits survive the first half of next year.
+
+Turning to general practice. First, cost per task and the effort setting. Most surgery jobs are short: a consultation note, a referral letter, a summary of a discharge letter. Ask a scribe supplier which model and which setting sit underneath the product, and whether falling costs will reach your price.
+
+Second, a model that listens to the sound itself. For a scribe that may help in a noisy room, or when two people speak at once. It also raises a question about what is inferred from how a patient sounds, which goes beyond most consent wording for recording. There is no clinical evidence yet. Wait for a supplier's own evaluation.
+
+Third, is the price real? You do not have to decide who is right. Fix the price for the length of the contract, ask what happens to usage allowances at renewal, and make sure your data can be exported.
+
+That's the brief. Source, The AI Daily Brief.

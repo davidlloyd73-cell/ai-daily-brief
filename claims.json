@@ -26,7 +26,8 @@
    "source": "https://aidailybrief.ai/e/2026-06-10#raises-the-bar",
    "resolution": "By the check date, multiple independent enterprises report production agentic-coding workflows running many hours unattended and shipping merged code at scale (in the spirit of the Stripe 50M-line migration). Fails if Fable-class gains prove demo-bound and day-to-day developer workflows look essentially unchanged.",
    "check_by": "2026-12-10",
-   "status": "open"
+   "status": "vindicated",
+   "review_note": "Reviewed 2026-12-15 (provisional): 2026 developer surveys describe agentic coding as routine in production, one reporting that nearly half of enterprises run agents through the whole working day, and the fail condition of unchanged day-to-day workflows is plainly not met. The link to Fable 5 specifically, and merged code at the scale of the Stripe example, were not verified."
   },
   {
    "edition": "2026-06-10",
@@ -62,7 +63,8 @@
    "source": "https://aidailybrief.ai/e/2026-06-12#growth-dwarfs-cheaper-baskets",
    "resolution": "By the check date, OpenAI + Anthropic combined revenue run-rate is at least 30% above the ~$60B/yr projected for 2026, without across-the-board price rises doing the work.",
    "check_by": "2026-12-12",
-   "status": "open"
+   "status": "vindicated",
+   "review_note": "Reviewed 2026-12-15: Anthropic's filed run-rate was about 81 billion dollars at 31 October and OpenAI's was reported at about 50 billion at the end of November, roughly 131 billion combined against a threshold of 78 billion. Fable's per-token prices were unchanged. Note that OpenAI's own run-rate has been flat since September."
   },
   {
    "edition": "2026-06-12",
@@ -98,7 +100,8 @@
    "source": "https://aidailybrief.ai/e/2026-06-15#if-dario-not-on-the-plane",
    "resolution": "When Fable/Mythos access is restored, contemporaneous reporting attributes the resolution chiefly to direct executive/political engagement (e.g. Amodei meeting administration principals) rather than to a technical remediation of the jailbreak. Fails if access returns via a documented technical fix with no such engagement, or via litigation alone.",
    "check_by": "2026-12-15",
-   "status": "open"
+   "status": "unresolvable",
+   "review_note": "Reviewed 2026-12-15: access was restored on 1 July after Commerce lifted the controls on 30 June. Reporting credits both a hardened safety classifier with security commitments and weeks of meetings between Howard Lutnick's staff and Anthropic representatives, reportedly led by Tom Brown and not Dario Amodei. Neither the purely interpersonal nor the purely technical reading is borne out."
   },
   {
    "edition": "2026-06-15",
@@ -1145,7 +1148,8 @@
    "source_url": "https://www.wheresyoured.at/what-happens-if-openai-dies/",
    "resolution": "Vindicated if, by the check date, OpenAI announces or is credibly reported to be closing a new financing (equity, debt or vendor financing) in the tens of billions, or shows public signs of cash strain (missed or renegotiated compute payments, asset sales). Fails if OpenAI passes the period with no new financing and no reported payment difficulties.",
    "check_by": "2026-12-15",
-   "status": "open"
+   "status": "vindicated",
+   "review_note": "Reviewed 2026-12-15 (provisional): OpenAI sought 30 billion dollars from September, cut the target to 20 billion, and closed about 11 billion in November; the Financial Times reported on 1 December that it was struggling to close the rest, and The Information reported about 18 billion of chip financing it could not close. That is a tens-of-billions need with public signs of strain, though no missed payment has been reported and less was raised than sought."
   },
   {
    "edition": "2026-09-01",
@@ -1172,7 +1176,8 @@
    "source_url": "https://aidailybrief.ai/e/2026-09-02",
    "resolution": "Vindicated if by the check date an independent benchmark (e.g. Artificial Analysis) reports Fable 5.1 cost per task at or below Fable 5's $3.14 on a comparable run, or Anthropic materially loosens usage limits without a price rise. Fails if measured cost per task remains above Fable 5's and limits stay as tight or tighter.",
    "check_by": "2026-12-01",
-   "status": "open"
+   "status": "unresolvable",
+   "review_note": "Reviewed 2026-12-15: Artificial Analysis still lists Fable 5.1 at maximum effort at 3.76 dollars a task against Fable 5's 3.14, which counts against the claim like for like. At the next effort setting down it measured 2.72 dollars at nearly the same score, which counts for it. The answer turns on what counts as a comparable run. Usage limits were not checked."
   },
   {
    "edition": "2026-09-02",
@@ -1874,7 +1879,8 @@
    "source_url": "https://aidailybrief.ai/e/2026-11-11",
    "resolution": "Vindicated if Anthropic lists by the check date, prices its shares at or above $78, and the shares close above the offer price at the end of their first week of trading. Fails if it prices within or below the original range, delays the listing, or the shares end their first week below the offer price.",
    "check_by": "2026-12-11",
-   "status": "open"
+   "status": "vindicated",
+   "review_note": "Reviewed 2026-12-15: Anthropic priced at 83 dollars on 18 November, above the 70 to 78 range, began trading on 19 November, closed its second day about seven per cent above the offer and stood at 91.88 dollars on 27 November."
   },
   {
    "edition": "2026-11-11",
@@ -2179,6 +2185,78 @@
    "claim": "That agents shared by a team, sitting where one person's work connects with another's, will be a big theme of 2027.",
    "source_url": "https://aidailybrief.ai/e/2026-12-06",
    "resolution": "Vindicated if by the end of December 2027 at least two of OpenAI, Anthropic, Google and Microsoft have released a product explicitly sold as a shared or team agent that acts across several people's work. Fails if fewer than two have.",
+   "check_by": "2027-12-31",
+   "status": "open"
+  },
+  {
+   "edition": "2026-12-07",
+   "side": "NLW",
+   "claim": "That because very few organisations can audit a frontier laboratory, the auditors who can have the leverage to demand more access, and the public dispute between Apollo Research and OpenAI is a sign of it.",
+   "source_url": "https://aidailybrief.ai/e/2026-12-07",
+   "resolution": "Vindicated if by the end of June 2027 an external auditor publicly confirms that a frontier laboratory widened the scope of its assessment after the auditor pressed for more, or publishes an audit covering the full training of a laboratory's frontier model. Fails if published audits stay within scopes the laboratories set, or an auditor is dropped after complaining.",
+   "check_by": "2027-06-30",
+   "status": "open"
+  },
+  {
+   "edition": "2026-12-08",
+   "side": "NLW",
+   "claim": "That Levent Alpoge's claimed number theory results, obtained with heavy use of Claude and announced with the proofs withheld, should be taken as true for now and would be a seismic change in mathematics.",
+   "source_url": "https://aidailybrief.ai/e/2026-12-08",
+   "resolution": "Vindicated if by the end of December 2027 a full proof of at least one of the major claimed results, such as the ABC conjecture over number fields or effective Mordell, has been released and either checked publicly in a formal proof system or accepted by recognised number theorists. Fails if the proofs are still withheld or have been found to be flawed.",
+   "check_by": "2027-12-31",
+   "status": "open"
+  },
+  {
+   "edition": "2026-12-09",
+   "side": "NLW",
+   "claim": "That the line between the laboratories and the American state will keep blurring, and that the view that the classification system cannot cover private-sector discoveries will not hold for ever.",
+   "source_url": "https://aidailybrief.ai/e/2026-12-09",
+   "resolution": "Vindicated if by the end of December 2027 the US government formally classifies cryptographic findings made by a private AI laboratory, or makes a security clearance a legal requirement for that research, as shown by an official statement or credible reporting. Fails if the arrangements remain voluntary and no finding has been classified.",
+   "check_by": "2027-12-31",
+   "status": "open"
+  },
+  {
+   "edition": "2026-12-10",
+   "side": "NLW",
+   "claim": "That AI capability is neither on a plateau nor in sudden take-off but is accelerating into 2027, with METR's November estimate putting the doubling time at 3.6 months.",
+   "source_url": "https://aidailybrief.ai/e/2026-12-10",
+   "resolution": "Vindicated if the most recent doubling-time estimate METR has published by the end of June 2027 is 3.6 months or shorter. Fails if it is longer than 3.6 months, which would mean progress had slowed.",
+   "check_by": "2027-06-30",
+   "status": "open"
+  },
+  {
+   "edition": "2026-12-10",
+   "side": "Zitron",
+   "claim": "That closing the loophole which let Chinese companies rent Nvidia's chips remotely, and ending smuggling, removes at least a fifth of Nvidia's revenue: about 140 billion dollars against its projection of roughly 700 billion for the financial year starting February 2027.",
+   "source_url": "https://www.wheresyoured.at/the-great-siliconspiracy/",
+   "resolution": "Vindicated if Nvidia's first two reported quarters of that financial year together annualise at about 560 billion dollars or less, or Nvidia cuts its outlook for the year by a fifth or more. Fails if those two quarters annualise at about 700 billion or more. Anything in between is partly right.",
+   "check_by": "2027-09-15",
+   "status": "open"
+  },
+  {
+   "edition": "2026-12-11",
+   "side": "NLW",
+   "claim": "That momentum towards a co-ordinated slowdown of frontier AI is real, and that the legislative season beginning in January 2027 is where the specifics get decided.",
+   "source_url": "https://aidailybrief.ai/e/2026-12-11",
+   "resolution": "Vindicated if by the end of June 2027 a bill in the US Congress or the California legislature containing a waiting period on using new frontier models to build their successors, or government-appointed evaluators inside the laboratories, has passed at least one chamber. Fails if no such bill has.",
+   "check_by": "2027-06-30",
+   "status": "open"
+  },
+  {
+   "edition": "2026-12-14",
+   "side": "NLW",
+   "claim": "That GPT-6.3 Astra makes frontier capability economically viable, with usage limits tripled and API pricing unchanged at 8 dollars per million input tokens and 40 dollars per million output tokens.",
+   "source_url": "https://aidailybrief.ai/e/2026-12-14",
+   "resolution": "Vindicated if at the end of June 2027 OpenAI's frontier model is still priced at or below 8 and 40 dollars per million tokens and the tripled limits on the Plus, Pro and Business plans have not been cut. Fails if OpenAI raises those prices or reduces those limits before then.",
+   "check_by": "2027-06-30",
+   "status": "open"
+  },
+  {
+   "edition": "2026-12-14",
+   "side": "Zitron",
+   "claim": "That AI startups subsidise their users' token spend, and that once venture funding tightens their customers will have to pay more for the same service.",
+   "source_url": "https://www.wheresyoured.at/the-rot-bomb-bubble/",
+   "resolution": "Vindicated if by the end of December 2027 at least two prominent AI application companies, such as Cognition, Cursor, Harvey or Replit, have raised prices or materially cut usage allowances on existing plans. Fails if their plans have held or become more generous over that period.",
    "check_by": "2027-12-31",
    "status": "open"
   }

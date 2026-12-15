@@ -1,0 +1,9 @@
+{
+ "match": true,
+ "source_title": "The Rot-Bomb Bubble",
+ "source_url": "https://www.wheresyoured.at/the-rot-bomb-bubble/",
+ "source_date": "2026-12-01",
+ "same_day": false,
+ "other_side": "Zitron has not written about Astra 6.3. His most recent piece that bears on price, published on 1 December, argues that what customers pay is not what the service costs. He says tokens are so expensive that the startups built on OpenAI's and Anthropic's models are forced to subsidise their users, and cites one coding company whose 200-dollar monthly plan lets a customer burn as much as 1,300 dollars of tokens. He argues the arrangement lasts only while venture capital keeps paying, and that when it stops customers will \"have to start paying more for the same service.\"",
+ "truth_beneath": "The variable both men orbit is the true cost of a unit of AI work. Both accept as fact that heavy users on flat monthly plans consume more computing than the fee would buy at list prices; the edition itself reports a tester whose three days of use would, by his own account, have cost about four thousand dollars inside a 200-dollar plan. The empirical question is whether falling cost per task outruns the subsidy; the observable is whether OpenAI holds its tripled usage limits and its prices through the first half of 2027. The residue is worldview: whether a subsidy is an investment in a market or a concealed loss. Whittemore is vindicated if limits stay generous and prices hold. Zitron is vindicated if limits tighten or prices rise once funding gets harder. Both are polemicists with incentives, Whittemore bullish and against doom, Zitron certain of a bubble and against hype; the signal is that both think the ticket price is not the whole story. Watch the usage limits."
+}
