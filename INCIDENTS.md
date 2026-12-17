@@ -93,3 +93,17 @@ error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 ```
+
+## 2026-12-17 07:00 UTC: Daily run could not sync with origin
+
+- Status: NOT DONE
+- Commit at the time: `89838f6`
+- Host: iMac.Home
+
+```
+From https://github.com/davidlloyd73-cell/ai-daily-brief
+ * branch            main       -> FETCH_HEAD
+fatal: update_ref failed for ref 'ORIG_HEAD': cannot lock ref 'ORIG_HEAD': Unable to create '/Users/davidlloyd/Code/ai-daily-brief/.git/ORIG_HEAD.lock': File exists.
+
+Another git process seems to be running in this repository, or the lock file may be stale
+```

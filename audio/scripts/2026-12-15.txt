@@ -1,0 +1,19 @@
+David's AI brief for Tuesday, the fifteenth of December.
+
+The One Idea today: the tools for directing AI agents are still being invented, and OpenAI has just made a large bet on what they should look like.
+
+The product is called Skydive. Earlier attempts at letting an AI operate a computer worked by taking a screenshot, deciding on one action, and repeating. Skydive instead watches a live video of your desktop and listens to you as you speak. It clicks and types in ordinary programs, as a person would, and you can change your mind while it works. OpenAI says it is up to seventeen times faster than the older method, with a top speed of two hundred and ten clicks a second. The fastest human on record, a competitive gamer, manages about sixteen.
+
+Nathaniel Whittemore's reading is that this year knowledge workers began to move from doing the work to directing agents that do it. Skydive is a design for a person who stays in command in real time, which is different from an agent that goes away and works alone. One tester left it unsupervised for fifty minutes and came back to a working copy of a familiar note-taking app.
+
+The reaction has split. Enthusiasts call it the nearest thing yet to the assistant in the Iron Man films. Sceptics say ordinary people will never talk to their computers, and that anything it does could be done better through a direct connection to the software. The cost is hard to ignore. At the speed shown in the demonstration, it would use a week's allowance on a five-hundred-dollar plan in under three hours, which works out at about two point three million dollars a year. It runs only on a Mac, only on the top plan, and transcripts are kept. Whittemore suggests the disagreement may itself be the sign of a real shift, and that building for a small number of very productive users may be enough. That is an argument which is difficult to disprove, so treat it with some care.
+
+There is no other side today. Ed Zitron's recent writing is about chip smuggling and data centre finance, and he has published nothing on Skydive or personal agents.
+
+Turning to general practice. First, an agent that works the screen. Clinical systems offer few modern connections, and much of the day is clicking, so the idea has appeal. But Skydive works by sending live video of the whole desktop to OpenAI. A screen showing a patient record is identifiable data leaving the building. It is not something to try on a clinical machine.
+
+Second, commanding versus delegating. A scribe is the commanding kind: you are present, you read the note, you sign it. When a supplier offers features that file or send things without review, ask who has checked the output.
+
+Third, security. Microsoft's latest monthly update fixed more than fifteen hundred critical flaws, against fifty-seven a year ago, and faster patching is bringing outages. Surgery desktops are patched centrally. What a practice controls is its continuity plan: paper fallbacks, a printed contact list, and up-to-date home devices.
+
+That's the brief. Source, The AI Daily Brief.

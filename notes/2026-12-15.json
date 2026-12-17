@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "title": "An agent that works the screen, and what it would see",
+   "body": "Skydive operates ordinary programs by clicking and typing, with no special connection to the software. That is interesting for general practice, because clinical systems such as EMIS offer little in the way of modern connections and much of the day is spent clicking through them. But it works by streaming live video of the whole desktop to OpenAI, with transcripts retained, and it currently runs only on a Mac on the most expensive plan. A screen showing a patient record is identifiable data leaving the building. This is not something to try on a clinical machine; it would need a data protection impact assessment and a supplier contract first."
+  },
+  {
+   "title": "Commanding the work is the model scribes already use",
+   "body": "The edition separates two designs: an agent you direct in real time while watching, and one that goes away and works alone. An AI scribe is the first kind. The clinician is present, reads the note and signs it. That is also what NHS England guidance and the defence organisations expect. When a supplier offers features that act without review, such as filing results or sending letters automatically, it has moved to the second kind, and the question of who checked the output needs a clear answer before it is switched on."
+  },
+  {
+   "title": "Patching and outages: check the continuity plan",
+   "body": "The news section reports that Microsoft's latest monthly update fixed more than 1,500 critical flaws against 57 a year earlier, that updates are now pushed out faster with outages as a side effect, and that an attack on an Australian supermarket chain disrupted supply for days. Surgery desktops are patched centrally, so there is little a practice controls. What it does control is its business continuity plan: paper fallbacks for prescriptions and appointments, a printed contact list, and prompt updates on home-working and personal devices. Ed Zitron published nothing relevant to this edition, so there is no opposing view to weigh this time."
+  }
+ ]
+}

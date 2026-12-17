@@ -2259,6 +2259,15 @@
    "resolution": "Vindicated if by the end of December 2027 at least two prominent AI application companies, such as Cognition, Cursor, Harvey or Replit, have raised prices or materially cut usage allowances on existing plans. Fails if their plans have held or become more generous over that period.",
    "check_by": "2027-12-31",
    "status": "open"
+  },
+  {
+   "edition": "2026-12-15",
+   "side": "NLW",
+   "claim": "That OpenAI's Skydive, real-time voice-directed computer use, marks a real shift in how people use AI and not a gimmick, and that its cost will fall fast enough to reach ordinary users.",
+   "source_url": "https://aidailybrief.ai/e/2026-12-15",
+   "resolution": "Vindicated if by 15 December 2027 Skydive or a direct successor is available on an OpenAI plan costing 20 dollars a month or less, or at least one of Google, Anthropic or Microsoft has shipped a comparable real-time, voice-directed computer-use product. Fails if by then Skydive has been withdrawn, or is still confined to the top-priced plans with no comparable rival product.",
+   "check_by": "2027-12-15",
+   "status": "open"
   }
  ]
 }

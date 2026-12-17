@@ -1,103 +1,98 @@
 ---
-title: David's AI Daily Brief — 2026-12-14
-date: 2026-12-14
-source: https://aidailybrief.ai/e/2026-12-14
+title: David's AI Daily Brief — 2026-12-15
+date: 2026-12-15
+source: https://aidailybrief.ai/e/2026-12-15
 note: Personal, non-commercial distillation of The AI Daily Brief podcast. GP's Corner is AI commentary, not from the podcast.
 ---
 
 # David's AI Daily Brief
 
-**Monday 14 December 2026 · 29 min listen**
+**Tuesday 15 December 2026 · 28 min listen**
 
-## How GPT-6.3 Astra Changes What You Can Build With AI
+## The Next Big Shift in How We Use AI
 
-_OpenAI's GPT-6.3 Astra has to recover from a poorly received 6.2 and fend off both Anthropic and a resurgent Google. Its biggest plays are not raw capability. They are cost and native audio and video understanding, which together turn what was technically possible into what is economically viable._
+_OpenAI's Skydive lets AI drive your computer in real time at superhuman speed, and the reaction splits cleanly. For some it's the closest thing yet to Jarvis. For others it's a token-hungry gimmick normal people will never want. Meanwhile Google and Meta open new fronts in the personal-agent wars, Dario Amodei becomes Time's Person of the Year, and AI-written math starts to look alien._
 
-Source: https://aidailybrief.ai/e/2026-12-14
+Source: https://aidailybrief.ai/e/2026-12-15
 
-Audio: https://davids-ai-brief.netlify.app/audio/2026-12-14.mp3
+Audio: https://davids-ai-brief.netlify.app/audio/2026-12-15.mp3
 
 ## The One Idea
 
-### Astra 6.3 isn't about what's possible — it's about what's affordable.
+### We're in the UX experimentation stage of personal agents, and OpenAI is betting the point of Jarvis is to make everyone Tony Stark.
 
-The ultra-large models had already moved the frontier of what AI can technically do. GPT-6.3 Astra's contribution is making that frontier economically viable. Its benchmark scores are roughly in line with the leaders at a fraction of the cost per task. It also processes audio and video natively, so it can watch, listen to, and critique its own output. That is why the flood of Blender demos means more this time. You can't talk about the democratization of creation on the single axis of capability. Cost is the other half of the story.
-
-## The Other Side
-
-Zitron has not written about Astra 6.3. His most recent piece that bears on price, published on 1 December, argues that what customers pay is not what the service costs. He says tokens are so expensive that the startups built on OpenAI's and Anthropic's models are forced to subsidise their users, and cites one coding company whose 200-dollar monthly plan lets a customer burn as much as 1,300 dollars of tokens. He argues the arrangement lasts only while venture capital keeps paying, and that when it stops customers will "have to start paying more for the same service."
-
-Source: Ed Zitron, "The Rot-Bomb Bubble", 1 December 2026 — https://www.wheresyoured.at/the-rot-bomb-bubble/
-
-## The Truth Beneath
-
-The variable both men orbit is the true cost of a unit of AI work. Both accept as fact that heavy users on flat monthly plans consume more computing than the fee would buy at list prices; the edition itself reports a tester whose three days of use would, by his own account, have cost about four thousand dollars inside a 200-dollar plan. The empirical question is whether falling cost per task outruns the subsidy; the observable is whether OpenAI holds its tripled usage limits and its prices through the first half of 2027. The residue is worldview: whether a subsidy is an investment in a market or a concealed loss. Whittemore is vindicated if limits stay generous and prices hold. Zitron is vindicated if limits tighten or prices rise once funding gets harder. Both are polemicists with incentives, Whittemore bullish and against doom, Zitron certain of a bubble and against hype; the signal is that both think the ticket price is not the whole story. Watch the usage limits.
+2026 is the year knowledge workers started moving from doing things themselves to directing agents that do it for them. The interfaces for that kind of direction are still being invented. Skydive streams live video of your desktop to a model that clicks 210 times a second while you talk to it. It's a bet on real-time, human-in-the-loop command rather than fire-and-forget autonomy. Critics say normies will never talk to their computers, and right now it costs a fortune. The divergence itself may be the signal: real paradigm shifts rarely land with everyone at once. And whether or not it's for everyone, building for power users who already out-produce hundreds of others may be enough.
 
 ## GP's Corner
 
 _Claude's notes on what today means for UK general practice and the NHS - commentary, not from the podcast itself._
 
-### Cost per task, and the effort setting
+### An agent that works the screen, and what it would see
 
-The new OpenAI model scores within a point of the most expensive rival on an independent index, and the run cost about six dollars against about twenty-six. OpenAI itself says the everyday medium setting gives the best results for the money, and that maximum effort burns tokens for small gains. Most surgery tasks are short: a consultation note, a referral letter, a summary of a discharge letter. It is fair to ask a scribe supplier which model and which setting sit underneath the product, and whether falling costs will reach the price.
+Skydive operates ordinary programs by clicking and typing, with no special connection to the software. That is interesting for general practice, because clinical systems such as EMIS offer little in the way of modern connections and much of the day is spent clicking through them. But it works by streaming live video of the whole desktop to OpenAI, with transcripts retained, and it currently runs only on a Mac on the most expensive plan. A screen showing a patient record is identifiable data leaving the building. This is not something to try on a clinical machine; it would need a data protection impact assessment and a supplier contract first.
 
-### A model that listens to the sound itself
+### Commanding the work is the model scribes already use
 
-Earlier OpenAI models worked from a transcript. This one takes in the audio directly, so it registers tone of voice and background noise. For a scribe that may help in a noisy room or when two people talk at once. It also raises a question about what is inferred from how a patient sounds, which is more than most consent wording for recording describes. There is no clinical evidence yet either way. Wait for a supplier's own evaluation before treating it as an improvement.
+The edition separates two designs: an agent you direct in real time while watching, and one that goes away and works alone. An AI scribe is the first kind. The clinician is present, reads the note and signs it. That is also what NHS England guidance and the defence organisations expect. When a supplier offers features that act without review, such as filing results or sending letters automatically, it has moved to the second kind, and the question of who checked the output needs a clear answer before it is switched on.
 
-### Is the price real? Budget as if it may not last
+### Patching and outages: check the continuity plan
 
-NLW's reading is that the frontier has become affordable. Zitron's is that flat monthly plans are subsidised by investors and that customers will pay more for the same service when the money tightens. Both agree heavy users consume more than they pay for. A practice does not have to decide who is right. Fix the price for the length of the contract, ask what happens to usage allowances at renewal, and make sure data can be exported.
+The news section reports that Microsoft's latest monthly update fixed more than 1,500 critical flaws against 57 a year earlier, that updates are now pushed out faster with outages as a side effect, and that an attack on an Australian supermarket chain disrupted supply for days. Surgery desktops are patched centrally, so there is little a practice controls. What it does control is its business continuity plan: paper fallbacks for prescriptions and appointments, a printed contact list, and prompt updates on home-working and personal devices. Ed Zitron published nothing relevant to this edition, so there is no opposing view to weigh this time.
 
 ## NLW's Takes
 
-### Looping is becoming a native model feature
+### 2026 is when knowledge workers started directing instead of doing
 
-Persistent mode builds into the UX much of what people were doing with /goal and other looping systems. That lowers the barrier to entry and gives OpenAI an incentive to keep improving it. Custom time budgets, like "I need this in two minutes" or "take 20 minutes, polish it," may feel far more natural than dialing in effort settings.
+The year's big shift is less about agents themselves than what they represent: people moving from doing the work to directing agents that do it. The capability is here. The interfaces for that new kind of direction are still emerging, and Skydive may be the fullest expression of the new paradigm yet.
 
-### The benchmarks a lab chooses tell you how it wants to be seen
+### Designing for a human commanding the work is different from designing for agents that go off alone
 
-Google leans on multimodal benchmarks where it is differentiated. For Astra, OpenAI dropped most abstract capability tests and led with real-world work benchmarks. That is a clear signal of how it wants the model judged.
+The line blurs for work with long iteration cycles, where each run is effectively autonomous. But for the vast majority of knowledge work, sitting there instructing, or pacing around excitedly while talking, is much closer to the fit.
 
-### From technically possible to economically viable
+### Does every feature need to be for normies?
 
-The token fight isn't just a social media bun fight. The ultra-large models had already shifted what was technically possible. This release is about making it affordable. You can't think about democratizing creation on the single axis of capability; cost has to be part of it.
+If the AI gap keeps widening into a chasm and super users end up with the output of 100 or 1,000 others, building for power users may be enough. Even they are still figuring it out: analyst Max Weinbach struggled to find uses not already better served by an MCP connection or a ChatGPT thread.
 
-### This time, the 3D demos actually tell you something
+### Wildly divergent reactions may be the tell of a real paradigm shift
 
-NLW has made the "Blender demos are a poor way to judge a model" critique himself. This time is different because native audio and video understanding is one of the model's two defining features. The renders show off exactly what is new.
+It could be nothing. But a genuine shift in interaction patterns wouldn't be grokked by everyone right away, and even believers would need hands-on time to see how it changes their work. At minimum, it opens another front in the agent wars. Pin for 2027 predictions: an Apple–OpenAI merger.
 
-### Video today is a bit like coding a year ago
+### The labs aren't betting personal agents stay personal
 
-Ignoring what people said about AI coding because you weren't a coder was a mistake, and something similar is true for video now. It's to a lesser extent: coding is a universal unlock, an input to many other tasks, while video is mostly an output. Still, expect many people who never touch video today to be using it in their work a year from now.
+Gemini Agent's edges are native Google Suite context and deployment under Google's existing enterprise governance and security tools. Large enterprises haven't rolled out personal agents at scale yet. But the labs are betting a core agent that spins other agents up and down becomes the way we all use AI, and Google's IT relationships could be a big advantage. It's also one continuous thread, monothread-style.
+
+### Personal agents have entered the UX experimentation stage
+
+Every lab now agrees the future runs through a core interaction with a main agent. The race is over what to build around it. With Skydive, OpenAI is leveraging its recent technical gains to offer something genuinely different while keeping the user firmly in control.
 
 ## All Headlines, Briefly
 
-- [“Please forgive us for the last model. We are so back.”](https://aidailybrief.ai/e/2026-12-14#altman-forgive-us) — Sam Altman, OpenAI CEO, announcing GPT-6.3 Astra on X (02:00)
-- [OpenAI's first model with native audio and video](https://aidailybrief.ai/e/2026-12-14#native-audio-video) (03:00)
-- [From one tennis clip to two new camera angles](https://aidailybrief.ai/e/2026-12-14#tennis-rally-demo) (04:00)
-- [Hour-long video analysis just got 20× cheaper](https://aidailybrief.ai/e/2026-12-14#lv-bench-cost-collapse) (04:00)
-- [Persistent mode lets Astra grind on a task for up to 24 hours](https://aidailybrief.ai/e/2026-12-14#persistent-mode) (05:00)
-- [Looping is becoming a native model feature](https://aidailybrief.ai/e/2026-12-14#persistent-mode-ux) (06:00)
-- [The benchmarks a lab chooses tell you how it wants to be seen](https://aidailybrief.ai/e/2026-12-14#benchmarks-reveal-positioning) (06:00)
-- [Astra leads on professional-work benchmarks — narrowly](https://aidailybrief.ai/e/2026-12-14#vals-index-lead) (07:00)
-- [On legal agent work, Astra more than doubles Fable](https://aidailybrief.ai/e/2026-12-14#legal-agent-benchmark) (08:00)
-- [Same coding scores, a tenth of the cost](https://aidailybrief.ai/e/2026-12-14#cost-per-task-coding) (08:00)
-- [4,000 extra tokens vs 230,000](https://aidailybrief.ai/e/2026-12-14#token-efficiency-gap) (09:00)
-- [Triple the usage limits, same API price, 25% faster](https://aidailybrief.ai/e/2026-12-14#usage-limits-tripled) (10:00)
-- [Max effort is usually the wrong setting](https://aidailybrief.ai/e/2026-12-14#medium-effort-sweet-spot) (10:00)
-- [Every's verdict: good, but not enough to switch back](https://aidailybrief.ai/e/2026-12-14#every-review) (14:00)
-- [Persistent mode isn't plug-and-play yet](https://aidailybrief.ai/e/2026-12-14#persistence-mixed-results) (15:00)
-- [The 'one-shot' game that drew a community note](https://aidailybrief.ai/e/2026-12-14#shumer-aftershock-controversy) (16:00)
-- [A Blizzard veteran rebuilt it on 16% of his plan](https://aidailybrief.ai/e/2026-12-14#grummz-replication) (17:00)
-- [From technically possible to economically viable](https://aidailybrief.ai/e/2026-12-14#possible-to-viable) (18:00)
-- [Theo's submarine test game went from demo to two hours of gameplay](https://aidailybrief.ai/e/2026-12-14#theo-slop-water) (19:00)
-- [Rebuilding lost and historic landmarks in Blender](https://aidailybrief.ai/e/2026-12-14#blender-reconstructions) (20:00)
-- [The backlash: hype and 'Blender slop'](https://aidailybrief.ai/e/2026-12-14#blender-slop-backlash) (21:00)
-- [This time, the 3D demos actually tell you something](https://aidailybrief.ai/e/2026-12-14#why-demos-matter-this-time) (22:00)
-- [An AI that edits, renders, watches, and edits again](https://aidailybrief.ai/e/2026-12-14#riley-brown-video-loop) (23:00)
-- [Video today is a bit like coding a year ago](https://aidailybrief.ai/e/2026-12-14#video-like-coding) (24:00)
-- [“The release of Astra 6.3 today marks a turning point in how 3D content is made.”](https://aidailybrief.ai/e/2026-12-14#epic-vogel-turning-point) — Daniel Vogel, COO of Epic Games (25:00)
+- [Dario Amodei is Time's Person of the Year, and it's not a coronation](https://aidailybrief.ai/e/2026-12-15#dario-time-person-of-the-year) (01:00)
+- [Dario floats merging all AI companies into one](https://aidailybrief.ai/e/2026-12-15#dario-merge-ai-companies) (03:00)
+- [“I don't think they understand the nature of these systems, that there's no one specific bug.”](https://aidailybrief.ai/e/2026-12-15#dario-rivals-dont-understand-ai) — Dario Amodei, on 60 Minutes, about Jensen Huang and Mark Zuckerberg (03:00)
+- [The AI math blitz escalates to an extended Riemann hypothesis proof](https://aidailybrief.ai/e/2026-12-15#openai-extended-riemann-proof) (04:00)
+- [Mathematicians say OpenAI's proofs read like alien mathematics](https://aidailybrief.ai/e/2026-12-15#alien-mathematics-tensor-geometry) (05:00)
+- [Coming soon: proofs no human will ever fully comprehend](https://aidailybrief.ai/e/2026-12-15#proofs-no-one-comprehends) (06:00)
+- [Patching has become a race against AI, and outages are the side effect](https://aidailybrief.ai/e/2026-12-15#azure-outage-patching-race) (07:00)
+- [A cyber attack empties Woolworths' shelves](https://aidailybrief.ai/e/2026-12-15#woolworths-cyber-attack) (08:00)
+- [OpenAI points the cyber-attack finger at Chinese models](https://aidailybrief.ai/e/2026-12-15#openai-blames-chinese-models) (08:00)
+- [Musk's answer to data-center backlash: a 64-foot wall](https://aidailybrief.ai/e/2026-12-15#spacex-64-foot-wall) (09:00)
+- [2026 is when knowledge workers started directing instead of doing](https://aidailybrief.ai/e/2026-12-15#from-doing-to-directing) (14:00)
+- [Skydive is true computer use, driven by your voice](https://aidailybrief.ai/e/2026-12-15#skydive-true-computer-use) (15:00)
+- [210 clicks per second: 13× the best human ever](https://aidailybrief.ai/e/2026-12-15#skydive-210-clicks-per-second) (15:00)
+- [OpenAI swapped screenshots for live video](https://aidailybrief.ai/e/2026-12-15#skydive-live-video-rebuild) (16:00)
+- [Early testers are calling it Jarvis, and one cloned Apple Notes over dinner](https://aidailybrief.ai/e/2026-12-15#apple-notes-clone-unsupervised) (17:00)
+- [OpenAI is innovating on the human-in-the-loop experience, not just autonomy](https://aidailybrief.ai/e/2026-12-15#human-in-the-loop-bet) (19:00)
+- [“Skydive feels like a human-first way of working with technology.”](https://aidailybrief.ai/e/2026-12-15#brockman-human-first) — Greg Brockman, OpenAI President (19:00)
+- [Designing for a human commanding the work is different from designing for agents that go off alone](https://aidailybrief.ai/e/2026-12-15#commanding-vs-delegating) (19:00)
+- [The skeptics: nobody wants to say "scroll down, computer"](https://aidailybrief.ai/e/2026-12-15#normies-wont-care) (20:00)
+- [Does every feature need to be for normies?](https://aidailybrief.ai/e/2026-12-15#power-users-enough) (21:00)
+- [At demo speed, Skydive costs $2.3 million a year](https://aidailybrief.ai/e/2026-12-15#skydive-impractically-expensive) (22:00)
+- [Wildly divergent reactions may be the tell of a real paradigm shift](https://aidailybrief.ai/e/2026-12-15#divergence-as-signal) (23:00)
+- [Google's third shot at a personal agent](https://aidailybrief.ai/e/2026-12-15#gemini-agent-third-try) (23:00)
+- [The labs aren't betting personal agents stay personal](https://aidailybrief.ai/e/2026-12-15#gemini-agent-enterprise-edge) (25:00)
+- [UK orders Meta to reopen WhatsApp to rival agents](https://aidailybrief.ai/e/2026-12-15#meta-whatsapp-uk-watchdog) (26:00)
+- [Personal agents have entered the UX experimentation stage](https://aidailybrief.ai/e/2026-12-15#ux-experimentation-stage) (27:00)
 
 ---
 
