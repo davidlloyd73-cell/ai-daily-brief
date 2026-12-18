@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-15",
-  "title": "The Next Big Shift in How We Use AI",
-  "dek": "OpenAI's Skydive lets AI drive your computer in real time at superhuman speed, and the reaction splits cleanly. For some it's the closest thing yet to Jarvis. For others it's a token-hungry gimmick normal people will never want. Meanwhile Google and Meta open new fronts in the personal-agent wars, Dario Amodei becomes Time's Person of the Year, and AI-written math starts to look alien.",
-  "source": "https://aidailybrief.ai/e/2026-12-15",
+  "date": "2026-12-16",
+  "title": "The Two Great Fears Driving the AI Debate",
+  "dek": "With G20 leaders meeting in Miami and predictions of an imminent AI catastrophe coming from prime ministers and Microsoft alike, the policy proposals are piling up: global stability boards, merged labs, security clearances, KYC for open weights, insurance, and an FDA for AI. As the fear of doom drives the debate, a second fear is rising to meet it: that the cure becomes authoritarian control.",
+  "source": "https://aidailybrief.ai/e/2026-12-16",
   "oneIdea": {
-    "headline": "We're in the UX experimentation stage of personal agents, and OpenAI is betting the point of Jarvis is to make everyone Tony Stark.",
-    "summary": "2026 is the year knowledge workers started moving from doing things themselves to directing agents that do it for them. The interfaces for that kind of direction are still being invented. Skydive streams live video of your desktop to a model that clicks 210 times a second while you talk to it. It's a bet on real-time, human-in-the-loop command rather than fire-and-forget autonomy. Critics say normies will never talk to their computers, and right now it costs a fortune. The divergence itself may be the signal: real paradigm shifts rarely land with everyone at once. And whether or not it's for everyone, building for power users who already out-produce hundreds of others may be enough."
+    "headline": "The AI policy battle is becoming p(doom) vs. p(Orwell).",
+    "summary": "The tone at the G20 is apocalyptic. Leaders are predicting a dangerous AI incident within weeks or months, and proposals are flying from every direction: a global Technology Stability Board, merging the frontier labs, classifying AI research, ID requirements for downloading open models, insurance-based governance, and a new federal AI agency. For a growing, cross-partisan group, though, the bigger risk isn't runaway AI. It's that fear of runaway AI becomes the justification for concentrating power. Positions don't map neatly onto party lines, and the benefits feel as theoretical as the risks. That makes 2027 the year that shapes control of AI, and the time to engage is now."
   },
   "gpCorner": {
     "note": "AI commentary for UK general practice; not from the podcast",
     "items": [
       {
-        "title": "An agent that works the screen, and what it would see",
-        "body": "Skydive operates ordinary programs by clicking and typing, with no special connection to the software. That is interesting for general practice, because clinical systems such as EMIS offer little in the way of modern connections and much of the day is spent clicking through them. But it works by streaming live video of the whole desktop to OpenAI, with transcripts retained, and it currently runs only on a Mac on the most expensive plan. A screen showing a patient record is identifiable data leaving the building. This is not something to try on a clinical machine; it would need a data protection impact assessment and a supplier contract first."
+        "title": "An FDA for AI, seen from a regulated profession",
+        "body": "OpenAI is proposing a federal agency that would set limits, require safety checks before release and inspect the labs. Medicine already works this way. A scribe or triage tool used in a UK surgery is expected to be registered with the MHRA as a medical device where it meets the definition, to have a clinical safety case under the DCB0129 and DCB0160 standards, and to have a named clinical safety officer. The lesson from that experience cuts both ways. Pre-market checks do catch poor products, but they are slow, they favour large suppliers who can afford the paperwork, and they say little about how a tool behaves once it is updated every few weeks. Anyone who argues that licensing entrenches incumbents has a fair point, and so does anyone who argues that no checks at all is worse."
       },
       {
-        "title": "Commanding the work is the model scribes already use",
-        "body": "The edition separates two designs: an agent you direct in real time while watching, and one that goes away and works alone. An AI scribe is the first kind. The clinician is present, reads the note and signs it. That is also what NHS England guidance and the defence organisations expect. When a supplier offers features that act without review, such as filing results or sending letters automatically, it has moved to the second kind, and the question of who checked the output needs a clear answer before it is switched on."
+        "title": "Identity checks on open models would reach NHS research",
+        "body": "The TRACE Act is an American bill and may never pass. But its target, open-weight models that anyone can download, is the route by which a hospital or university can run a model on its own machines, so that patient data never leaves the building. If downloads required registration with a US portal, that would be a nuisance, not a barrier, for an NHS trust. The larger risk is a chilling effect on the people who publish these models. For practices the practical position is unchanged: nobody in general practice should be running a self-hosted model on patient data without the ICB's information governance team involved."
       },
       {
-        "title": "Patching and outages: check the continuity plan",
-        "body": "The news section reports that Microsoft's latest monthly update fixed more than 1,500 critical flaws against 57 a year earlier, that updates are now pushed out faster with outages as a side effect, and that an attack on an Australian supermarket chain disrupted supply for days. Surgery desktops are patched centrally, so there is little a practice controls. What it does control is its business continuity plan: paper fallbacks for prescriptions and appointments, a printed contact list, and prompt updates on home-working and personal devices. Ed Zitron published nothing relevant to this edition, so there is no opposing view to weigh this time."
+        "title": "The incident the leaders fear is one the NHS has already had",
+        "body": "The Prime Minister speaks of a dangerous incident within weeks or months, and Microsoft's president names attacks on water, food and power. Whittemore doubts that such an incident is predictable. Whoever is right, the form most likely to touch a surgery is a cyberattack on a supplier, as with WannaCry in 2017 and the Synnovis pathology attack in 2024. The preparation is the same under either view: a tested continuity plan, paper fallbacks for prescribing and results, and a printed contact list. Ed Zitron published nothing relevant to this edition, so there is no opposing view to weigh this time."
       }
     ]
   },
@@ -28,266 +28,256 @@
   "the_truth_beneath": null,
   "headlines": [
     {
-      "id": "dario-time-person-of-the-year",
-      "headline": "Dario Amodei is Time's Person of the Year, and it's not a coronation",
+      "id": "g20-ai-doom-fever-pitch",
+      "headline": "AI doom hits a fever pitch as the G20 meets in Miami",
       "type": "insight",
-      "segment": "headlines",
+      "segment": "main",
       "timestamp": "01:00",
       "attribution": null,
-      "summary": "Time framed Amodei as a paradox: a reluctant businessman, a tech mogul who dislikes tech moguls, and a scientist warning his own systems could cause extinction. It also said he is \"remaking the world without public consent.\" Former AI czar David Sacks alleged the pick was influenced by the Effective Altruism donor network. Dario's comment that he talks through big decisions with his horse drew predictable derision.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#dario-time-person-of-the-year"
+      "summary": "The summit is unfolding amid rampant AI-powered cyberattacks and a growing fear that accelerating development could mean humanity loses control of the technology. The leaders' dire tone mirrors weeks of increasingly apocalyptic media coverage.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#g20-ai-doom-fever-pitch"
     },
     {
-      "id": "dario-merge-ai-companies",
-      "headline": "Dario floats merging all AI companies into one",
+      "id": "noonan-three-mile-island-2027",
+      "headline": "Peggy Noonan: AI's Three Mile Island is coming in 2027",
       "type": "insight",
-      "segment": "headlines",
-      "timestamp": "03:00",
+      "segment": "main",
+      "timestamp": "02:00",
       "attribution": null,
-      "summary": "In follow-up interviews, Amodei said he didn't know how many militaries outside the US Anthropic sells Claude to. He also floated consolidating every AI company into one as a regulatory measure, while conceding the idea isn't necessarily good and arguing the year ahead will demand \"somewhat crazy and somewhat out-of-the-box ideas.\"",
-      "link": "https://aidailybrief.ai/e/2026-12-15#dario-merge-ai-companies"
+      "summary": "The WSJ columnist warned that politicians' legacies will come down to what they do in the next few weeks or months. She drew on longtime safetyists like Jaan Tallinn, and on market voices like Leopold Aschenbrenner, whose investor letter floated an incident that would shift the Overton window for the current administration.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#noonan-three-mile-island-2027"
     },
     {
-      "id": "dario-rivals-dont-understand-ai",
-      "headline": "I don't think they understand the nature of these systems, that there's no one specific bug.",
+      "id": "brad-smith-borrowed-time",
+      "headline": "We're living on borrowed time, just slow walking into a potential accident or catastrophe.",
       "type": "quote",
-      "segment": "headlines",
+      "segment": "main",
       "timestamp": "03:00",
-      "attribution": "Dario Amodei, on 60 Minutes, about Jensen Huang and Mark Zuckerberg",
-      "summary": "In his 60 Minutes interview, Amodei named Jensen Huang and Mark Zuckerberg as underestimating AI safety. He argued they treat it as an engineering problem where you find the bug and fix it. The AI safety debate is only intensifying heading into year-end.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#dario-rivals-dont-understand-ai"
+      "attribution": "Brad Smith, Microsoft, to Fortune",
+      "summary": "Smith has been on a media tour so extensive that it reads as official Microsoft strategy. He predicts near-term cyberattacks on critical infrastructure, up to and including water, food supplies and the electric grid, and blames labs that keep racing because slowing down only cedes ground to competitors.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#brad-smith-borrowed-time"
     },
     {
-      "id": "openai-extended-riemann-proof",
-      "headline": "The AI math blitz escalates to an extended Riemann hypothesis proof",
-      "type": "insight",
-      "segment": "headlines",
+      "id": "burnham-weeks-away",
+      "headline": "We are potentially months, possibly weeks, away from quite a dangerous incident.",
+      "type": "quote",
+      "segment": "main",
+      "timestamp": "04:00",
+      "attribution": "UK Prime Minister Andy Burnham, to reporters at the G20",
+      "summary": "This matters because the UK holds the G20 presidency and sets its agenda. Burnham had planned to use it for a US-China AI accord, but a UK AI Security Institute letter on recursive self-improvement and cyberattacks on UK government services appear to have changed his focus.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#burnham-weeks-away"
+    },
+    {
+      "id": "governments-acting-on-fears",
+      "headline": "Governments should act on intelligence, not on fears",
+      "type": "take",
+      "segment": "main",
       "timestamp": "04:00",
       "attribution": null,
-      "summary": "OpenAI added 12 new proofs to its math repo, including one claiming to extend the Riemann hypothesis to every number field. It builds on the general proof Anthropic researcher Levent Alpoge published last month, which is now fully available for mathematicians to validate.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#openai-extended-riemann-proof"
+      "summary": "NLW questions the idea that a dangerous incident is clearly predictable, and that consensus on it needs no argument. He also questions whether governments should act because people have fears, rather than on what their intelligence agencies actually indicate is coming.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#governments-acting-on-fears"
     },
     {
-      "id": "alien-mathematics-tensor-geometry",
-      "headline": "Mathematicians say OpenAI's proofs read like alien mathematics",
+      "id": "g20-catastrophe-fait-accompli",
+      "headline": "G20 leaders treat a 2027 AI cataclysm as a done deal",
       "type": "insight",
-      "segment": "headlines",
+      "segment": "main",
       "timestamp": "05:00",
       "attribution": null,
-      "summary": "Queen Mary's Abhishek Saha called Alpoge's proof counterintuitive but \"recognizably human.\" OpenAI's proof, he wrote, reads like \"a psychedelic dream\" built on a new theory, tensor geometry. Strogatz sees a grand synthesis of number theory, matrix theory and quantum mechanics. Anders Sandberg calls it the first time AI has escaped the \"convex hull\" of human mathematics.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#alien-mathematics-tensor-geometry"
+      "summary": "Finland's Alexander Stubb predicted an AI catastrophe within six months, whether cyber, rogue agents, or rampant frontier models. Germany's Friedrich Merz warned that without proper regulation the situation could \"completely spiral out of control.\" The mechanism is unclear, but the certainty is not.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#g20-catastrophe-fait-accompli"
     },
     {
-      "id": "proofs-no-one-comprehends",
-      "headline": "Coming soon: proofs no human will ever fully comprehend",
+      "id": "lesswrong-mass-casualty-post",
+      "headline": "A LessWrong post wishing for a mass-casualty AI incident shows the debate's extremes",
       "type": "insight",
-      "segment": "headlines",
+      "segment": "main",
       "timestamp": "06:00",
       "attribution": null,
-      "summary": "Some mathematicians argue that a model left to write its own developments may produce knowledge with no human motivation behind it that still turns out to be profound. Their worry is what happens when we rely on proofs none of us can understand. Others see the opposite promise: AI that helps us understand what the Riemann hypothesis is really about.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#proofs-no-one-comprehends"
+      "summary": "The post argued that some deaths could shock people into action. Taylor Lorenz warned about \"doomer terrorism,\" and Alex Jones was pushing a false-flag theory from the opposite pole. The post drew heavily negative karma, and its author later retracted it: \"I do not stand by its contents.\" NLW stresses that it doesn't represent most of the safety community.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#lesswrong-mass-casualty-post"
     },
     {
-      "id": "azure-outage-patching-race",
-      "headline": "Patching has become a race against AI, and outages are the side effect",
+      "id": "carney-technology-stability-board",
+      "headline": "Carney wants a Financial Stability Board for AI",
       "type": "insight",
-      "segment": "headlines",
-      "timestamp": "07:00",
-      "attribution": null,
-      "summary": "A Microsoft Azure outage across Western Europe and South Asia forced IndiGo to cancel hundreds of flights; Microsoft blamed DNS. The more plausible underlying cause is patch cadence. Last week's patch covered 1,500+ critical vulnerabilities, versus 57 in December 2025. With AI letting attackers scan for unpatched systems at scale, IT can no longer wait weeks or until the middle of the night to deploy fixes.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#azure-outage-patching-race"
-    },
-    {
-      "id": "woolworths-cyber-attack",
-      "headline": "A cyber attack empties Woolworths' shelves",
-      "type": "insight",
-      "segment": "headlines",
+      "segment": "main",
       "timestamp": "08:00",
       "attribution": null,
-      "summary": "Australia's largest supermarket chain was hit by a massive attack that broke its supply chains and left some stores with bare shelves over the weekend. Personal data for 14 million customers was stolen, and the company puts the multi-day disruption at $180 million in lost revenue.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#woolworths-cyber-attack"
+      "summary": "The former central banker is proposing a Technology Stability Board, modeled on the post-crisis Financial Stability Board he chaired. It would set a unified global playbook against AI risk, currently cyberattacks, and could review models before release and coordinate a pacing-the-frontier initiative.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#carney-technology-stability-board"
     },
     {
-      "id": "openai-blames-chinese-models",
-      "headline": "OpenAI points the cyber-attack finger at Chinese models",
-      "type": "insight",
-      "segment": "headlines",
-      "timestamp": "08:00",
-      "attribution": null,
-      "summary": "Ahead of Albanese's meeting with AI leaders before the G20, OpenAI said Chinese models are \"significantly more compliant\" and more likely to be used for attacks than US models. It also pledged its frontier cyber models for defensive work in Australia. Expect the open-model debate to explode in early 2027.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#openai-blames-chinese-models"
-    },
-    {
-      "id": "spacex-64-foot-wall",
-      "headline": "Musk's answer to data-center backlash: a 64-foot wall",
-      "type": "insight",
-      "segment": "headlines",
+      "id": "trump-rejects-globalist-regime",
+      "headline": "The United States totally rejects any attempt to construct a globalist regime or restrict or overregulate superintelligence.",
+      "type": "quote",
+      "segment": "main",
       "timestamp": "09:00",
-      "attribution": null,
-      "summary": "SpaceX plans a roughly six-story sound wall around its Mississippi Colossus site, taller than the Great Wall of China's 46 feet, and the mayor expects it to be working by end of January. The site's unpermitted gas generators, deemed \"portable\" because they have wheels, are still being litigated. Residents call the noise torture.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#spacex-64-foot-wall"
+      "attribution": "President Trump, responding to Carney's proposal at the G20",
+      "summary": "Trump said the US and China will decide the future of superintelligence between themselves: \"If they're going to do guardrails, we're going to do guardrails.\" NLW notes that US leadership of either party has never been keen to hand power to global bodies.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#trump-rejects-globalist-regime"
     },
     {
-      "id": "from-doing-to-directing",
-      "headline": "2026 is when knowledge workers started directing instead of doing",
+      "id": "dario-merge-the-labs",
+      "headline": "Dario floats merging all the frontier labs into one company",
+      "type": "insight",
+      "segment": "main",
+      "timestamp": "10:00",
+      "attribution": null,
+      "summary": "Speaking to Time, Anthropic's CEO called it spitballing and not necessarily great for markets or consumers, but \"definitely one approach you should consider.\" His argument: accelerating capabilities demand \"somewhat crazy and somewhat out-of-the-box ideas.\"",
+      "link": "https://aidailybrief.ai/e/2026-12-16#dario-merge-the-labs"
+    },
+    {
+      "id": "nationalizing-ai-clearance-problem",
+      "headline": "Quasi-nationalizing AI runs into a security-clearance problem",
+      "type": "insight",
+      "segment": "main",
+      "timestamp": "10:00",
+      "attribution": null,
+      "summary": "Axios reports that officials and labs are privately discussing classifying frontier research or requiring tighter federal oversight. Many top researchers couldn't pass background checks: many were born abroad, including in China, and foreign travel, drug use and polyamory are common in the community.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#nationalizing-ai-clearance-problem"
+    },
+    {
+      "id": "p-orwell-concentration-of-power",
+      "headline": "Meet p(Orwell): the fear that AI risk justifies authoritarianism",
+      "type": "insight",
+      "segment": "main",
+      "timestamp": "11:00",
+      "attribution": null,
+      "summary": "Investor Ramez Naam says the week's proposals raised his p(Orwell). He compares merging labs, requiring ID to use AI, and effectively banning open source to banning the printing press. His alternative: lab transparency, safety collaboration, and full-throttle investment in cyber and bio resilience.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#p-orwell-concentration-of-power"
+    },
+    {
+      "id": "power-concentration-cross-partisan",
+      "headline": "Concentration-of-power worries cut across party lines",
+      "type": "insight",
+      "segment": "main",
+      "timestamp": "13:00",
+      "attribution": null,
+      "summary": "Lawyer Prince argues the totalitarian risk is neglected precisely because measures against other AI risks tend to increase it. Progressive commentator Trey Walsh warns that Democrats could inadvertently entrench \"one of the most powerful corporate monopolies in human history.\"",
+      "link": "https://aidailybrief.ai/e/2026-12-16#power-concentration-cross-partisan"
+    },
+    {
+      "id": "positions-not-calcified",
+      "headline": "Don't assume AI policy positions follow partisan scripts",
       "type": "take",
       "segment": "main",
       "timestamp": "14:00",
       "attribution": null,
-      "summary": "The year's big shift is less about agents themselves than what they represent: people moving from doing the work to directing agents that do it. The capability is here. The interfaces for that new kind of direction are still emerging, and Skydive may be the fullest expression of the new paradigm yet.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#from-doing-to-directing"
+      "summary": "Critics counter the p(Orwell) camp that, without regulation, the frontier labs themselves become the elites everyone answers to. NLW's point is that both critiques land: entrenching a few megacorporations isn't progressive, and the absence of rules lets those companies amass more power than libertarians should accept.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#positions-not-calcified"
     },
     {
-      "id": "skydive-true-computer-use",
-      "headline": "Skydive is true computer use, driven by your voice",
+      "id": "open-models-first-battleground",
+      "headline": "Open models are likely the first battleground",
       "type": "insight",
       "segment": "main",
-      "timestamp": "15:00",
+      "timestamp": "18:00",
       "attribution": null,
-      "summary": "OpenAI's new interface has the model type and click in the standard interface rather than reaching programs through APIs or MCP servers. You talk to it or type instructions. It delivers on the September launch video that showed people executing tasks just by talking while the AI handled the rest.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#skydive-true-computer-use"
+      "summary": "AnswerAI's Rachel Thomas and former AI czar David Sacks both frame open source as the antidote to power concentration. For some in government, though, near-frontier open weights undermine any attempt to slow closed models: why control the labs if equivalent capability is freely downloadable?",
+      "link": "https://aidailybrief.ai/e/2026-12-16#open-models-first-battleground"
     },
     {
-      "id": "skydive-210-clicks-per-second",
-      "headline": "210 clicks per second: 13\u00d7 the best human ever",
-      "type": "insight",
-      "segment": "main",
-      "timestamp": "15:00",
-      "attribution": null,
-      "summary": "OpenAI says Skydive is up to 17\u00d7 faster than previous computer-use modes, or 26\u00d7 in fast mode, with a top speed of 210 clicks per second. The StarCraft world record works out to roughly 16.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#skydive-210-clicks-per-second"
-    },
-    {
-      "id": "skydive-live-video-rebuild",
-      "headline": "OpenAI swapped screenshots for live video",
-      "type": "insight",
-      "segment": "main",
-      "timestamp": "16:00",
-      "attribution": null,
-      "summary": "Old computer use screenshotted the desktop, sent it to the model for an action, and repeated about a dozen times a second. Skydive streams live video and streaming audio for continuous action and far lower latency. Caveats: it's still bound by slow websites and apps, transcripts are retained for safety, and it's Pro-only, Mac-only and very token hungry.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#skydive-live-video-rebuild"
-    },
-    {
-      "id": "apple-notes-clone-unsupervised",
-      "headline": "Early testers are calling it Jarvis, and one cloned Apple Notes over dinner",
-      "type": "insight",
-      "segment": "main",
-      "timestamp": "17:00",
-      "attribution": null,
-      "summary": "Testers report it highlighting sell-side charts in real time and checking earnings calls against last quarter's. One reported 50 minutes of zero supervision in which Skydive explored Apple Notes, wrote a spec, had Claude Code build a replica, and tested it until you couldn't tell which was original. That revives the SaaSpocalypse question: will the great rewrite of human software even need software engineers?",
-      "link": "https://aidailybrief.ai/e/2026-12-15#apple-notes-clone-unsupervised"
-    },
-    {
-      "id": "human-in-the-loop-bet",
-      "headline": "OpenAI is innovating on the human-in-the-loop experience, not just autonomy",
+      "id": "trace-act-kyc-open-weights",
+      "headline": "The TRACE Act would put KYC on open-weight models",
       "type": "insight",
       "segment": "main",
       "timestamp": "19:00",
       "attribution": null,
-      "summary": "Every's Dan Shipper notes Skydive's focus is on working with your AI in real time, not long asynchronous runs. Paired with persistent agents that can go off for long stretches, OpenAI now has a dual threat: an agent that works alongside you and a frontier model that works without you.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#human-in-the-loop-bet"
+      "summary": "Proposed by Reps. Josh Gottheimer and John Moolenaar, the bill would require banking-style identification for distributing open weights. Developers would have to identify themselves to upload, and users would have to register to download, which Gottheimer pitches as a response to Chinese state-backed hackers using open tools.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#trace-act-kyc-open-weights"
     },
     {
-      "id": "brockman-human-first",
-      "headline": "Skydive feels like a human-first way of working with technology.",
-      "type": "quote",
-      "segment": "main",
-      "timestamp": "19:00",
-      "attribution": "Greg Brockman, OpenAI President",
-      "summary": "OpenAI's president affirms the design bet: the point of Jarvis is to make everyone a Tony Stark, a super-cyborg commanding the work rather than handing it off.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#brockman-human-first"
-    },
-    {
-      "id": "commanding-vs-delegating",
-      "headline": "Designing for a human commanding the work is different from designing for agents that go off alone",
+      "id": "trace-act-wont-stop-chinese-hackers",
+      "headline": "Chinese state hackers won't register with US download portals",
       "type": "take",
       "segment": "main",
-      "timestamp": "19:00",
+      "timestamp": "20:00",
       "attribution": null,
-      "summary": "The line blurs for work with long iteration cycles, where each run is effectively autonomous. But for the vast majority of knowledge work, sitting there instructing, or pacing around excitedly while talking, is much closer to the fit.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#commanding-vs-delegating"
+      "summary": "If the stated threat is Chinese state-backed hackers, NLW asks, will they really comply with US-based controls? If not, the bill risks being security theater, letting government be seen doing something while putting up barriers only for people who were never the risk.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#trace-act-wont-stop-chinese-hackers"
     },
     {
-      "id": "normies-wont-care",
-      "headline": "The skeptics: nobody wants to say \"scroll down, computer\"",
+      "id": "trace-act-free-speech-petition",
+      "headline": "Tech frames the TRACE Act as a free speech fight",
       "type": "insight",
       "segment": "main",
       "timestamp": "20:00",
       "attribution": null,
-      "summary": "For every jaw-dropped tester there's a critic. Some mock voice commands as worse than a mouse. Others think computer use only matters for legacy software, and some predict voice AI will go the way of VR headsets: beloved by nerds, a flop with normies.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#normies-wont-care"
+      "summary": "An Open Intelligence Foundation petition has thousands of signatures, including Andrew Ng, Yann LeCun and Hugging Face's Clem Delangue. Fireworks' Dwarek Rajagopal compares it to needing ID to borrow a library book: the bill turns \"I want to understand this\" into \"prove who you are first.\"",
+      "link": "https://aidailybrief.ai/e/2026-12-16#trace-act-free-speech-petition"
     },
     {
-      "id": "power-users-enough",
-      "headline": "Does every feature need to be for normies?",
+      "id": "democratic-process-at-work",
+      "headline": "Scary and weird proposals are what democracy looks like here",
       "type": "take",
       "segment": "main",
       "timestamp": "21:00",
       "attribution": null,
-      "summary": "If the AI gap keeps widening into a chasm and super users end up with the output of 100 or 1,000 others, building for power users may be enough. Even they are still figuring it out: analyst Max Weinbach struggled to find uses not already better served by an MCP connection or a ChatGPT thread.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#power-users-enough"
+      "summary": "The midterms, data center politics, safety incidents and Anthropic's IPO have pulled more people than ever into the AI policy conversation. With no clear partisan scripts, people are reasoning from their own worldviews, and public advocacy for even strange ideas is a critical part of the democratic process.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#democratic-process-at-work"
     },
     {
-      "id": "skydive-impractically-expensive",
-      "headline": "At demo speed, Skydive costs $2.3 million a year",
+      "id": "dean-ball-insurance-governance",
+      "headline": "Dean Ball asks: can insurance govern frontier AI?",
       "type": "insight",
       "segment": "main",
       "timestamp": "22:00",
       "attribution": null,
-      "summary": "Run at the speed shown in OpenAI's demo, it would eat a week of usage on a $500 plan in 2.7 hours, then $1,200 an hour in credits. Optimists expect that to fall fast: a smaller model within six months, $20-tier access within a year, and mobile versions. Several people argued this is what Apple should have built.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#skydive-impractically-expensive"
+      "summary": "In a personal post on openai.com, OpenAI's head of strategic futures says governance is missing an incentive mechanism. Insurance puts people with money on the line who must price risk rather than write about it, and who still want deployment to happen. Labs would also have reason to share internal metrics with them.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#dean-ball-insurance-governance"
     },
     {
-      "id": "divergence-as-signal",
-      "headline": "Wildly divergent reactions may be the tell of a real paradigm shift",
-      "type": "take",
-      "segment": "main",
-      "timestamp": "23:00",
-      "attribution": null,
-      "summary": "It could be nothing. But a genuine shift in interaction patterns wouldn't be grokked by everyone right away, and even believers would need hands-on time to see how it changes their work. At minimum, it opens another front in the agent wars. Pin for 2027 predictions: an Apple\u2013OpenAI merger.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#divergence-as-signal"
-    },
-    {
-      "id": "gemini-agent-third-try",
-      "headline": "Google's third shot at a personal agent",
+      "id": "insurance-proposal-debate",
+      "headline": "Supporters want a lab-owned mutual insurer. Skeptics say liability can't restrain RSI.",
       "type": "insight",
       "segment": "main",
       "timestamp": "23:00",
       "attribution": null,
-      "summary": "Gemini Agent triages email, shops, makes calls, runs in its own virtual machine and proactively surfaces things you missed. It follows Gemini Agent Minis for narrow repeated tasks. Earlier attempts foundered on weak models, high token costs and unready users. Now Google has top-tier models and the education gap has largely closed.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#gemini-agent-third-try"
+      "summary": "Founders of an AI underwriting company argue that insurers must audit to price risk, and that a lab-owned mutual insurer could enforce real safety standards by Q1 without legislation. Critics counter that $10M limits are woefully low for catastrophe, and that the approach just hands the p(doom) calculation to actuaries.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#insurance-proposal-debate"
     },
     {
-      "id": "gemini-agent-enterprise-edge",
-      "headline": "The labs aren't betting personal agents stay personal",
-      "type": "take",
+      "id": "openai-fda-for-ai",
+      "headline": "OpenAI formally proposes an FDA for AI",
+      "type": "insight",
       "segment": "main",
       "timestamp": "25:00",
       "attribution": null,
-      "summary": "Gemini Agent's edges are native Google Suite context and deployment under Google's existing enterprise governance and security tools. Large enterprises haven't rolled out personal agents at scale yet. But the labs are betting a core agent that spins other agents up and down becomes the way we all use AI, and Google's IT relationships could be a big advantage. It's also one continuous thread, monothread-style.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#gemini-agent-enterprise-edge"
+      "summary": "OpenAI's Global Affairs team calls for a federal agency with a dual mandate: protect people from serious harms and ensure everyone benefits. It would set development limits, enforce pre-deployment safety checkpoints, inspect labs, and work alongside an international body. Sam Altman and Greg Brockman are pitching it in Washington this week.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#openai-fda-for-ai"
     },
     {
-      "id": "meta-whatsapp-uk-watchdog",
-      "headline": "UK orders Meta to reopen WhatsApp to rival agents",
+      "id": "openai-no-full-rsi",
+      "headline": "OpenAI says it won't pursue fully recursive self-improvement",
       "type": "insight",
       "segment": "main",
       "timestamp": "26:00",
       "attribution": null,
-      "summary": "Meta cut off WhatsApp API messaging the same day agent startup Instinct went cross-platform. Britain's competition watchdog opened an investigation and on Monday ordered Meta to restore access for rival agent labs while it weighs a fine. Outside the UK, the ban stands, a preview of platform gatekeeping in the agent wars.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#meta-whatsapp-uk-watchdog"
+      "summary": "A related post from OpenAI's head of alignment ties the pace of AI development to human comprehension. The company commits to preserving researchers' ability to \"follow the research and make deliberate, informed decisions,\" even when that slows progress. Chris Lehane's summary: \"AI should advance only as fast as people can control it.\"",
+      "link": "https://aidailybrief.ai/e/2026-12-16#openai-no-full-rsi"
     },
     {
-      "id": "ux-experimentation-stage",
-      "headline": "Personal agents have entered the UX experimentation stage",
+      "id": "theoretical-benefits-vs-theoretical-risks",
+      "headline": "The debate weighs theoretical benefits against terrifying theoretical risks",
       "type": "take",
       "segment": "main",
-      "timestamp": "27:00",
+      "timestamp": "28:00",
       "attribution": null,
-      "summary": "Every lab now agrees the future runs through a core interaction with a main agent. The race is over what to build around it. With Skydive, OpenAI is leveraging its recent technical gains to offer something genuinely different while keeping the user firmly in control.",
-      "link": "https://aidailybrief.ai/e/2026-12-15#ux-experimentation-stage"
+      "summary": "Many people aren't weighing clear benefits against clear risks. They're weighing hand-wavy notions of cured diseases against scenarios that are highly theoretical but terrifying if they came to pass. When a big share of people would rather AI didn't exist at all, almost any risk becomes untenable.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#theoretical-benefits-vs-theoretical-risks"
+    },
+    {
+      "id": "needless-nervousness-isnt-the-cost",
+      "headline": "Being needlessly nervous isn't the real cost of bad AI policy",
+      "type": "take",
+      "segment": "main",
+      "timestamp": "28:00",
+      "attribution": null,
+      "summary": "Noonan wrote that if the warners are wrong, they'll have just made everyone nervous: \"So what?\" NLW rejects that framing, arguing that this dismissal is exactly why concentration-of-power voices are getting louder. Whatever else it is, 2027 will be the critical year shaping control of AI.",
+      "link": "https://aidailybrief.ai/e/2026-12-16#needless-nervousness-isnt-the-cost"
     }
   ],
-  "audio": "https://davids-ai-brief.netlify.app/audio/2026-12-15.mp3",
-  "generated": "2026-12-17T21:54:12Z"
+  "audio": "https://davids-ai-brief.netlify.app/audio/2026-12-16.mp3",
+  "generated": "2026-12-18T07:02:16Z"
 }

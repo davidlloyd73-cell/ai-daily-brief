@@ -2268,6 +2268,15 @@
    "resolution": "Vindicated if by 15 December 2027 Skydive or a direct successor is available on an OpenAI plan costing 20 dollars a month or less, or at least one of Google, Anthropic or Microsoft has shipped a comparable real-time, voice-directed computer-use product. Fails if by then Skydive has been withdrawn, or is still confined to the top-priced plans with no comparable rival product.",
    "check_by": "2027-12-15",
    "status": "open"
+  },
+  {
+   "edition": "2026-12-16",
+   "side": "NLW",
+   "claim": "That 2027 will be the critical year shaping who controls AI, with the proposals now circulating (a global Technology Stability Board, a US federal AI agency, identity checks for open-weight models, classified frontier research) turning into binding rules, not remaining talk.",
+   "source_url": "https://aidailybrief.ai/e/2026-12-16",
+   "resolution": "Vindicated if by 31 December 2027 at least one of the following has happened: the TRACE Act or an equivalent identity requirement for open-weight models is signed into US law; a US federal agency with pre-deployment authority over frontier AI models is established by statute or executive order; or an international body with model-review powers is formally constituted with at least the US or China as a member. Fails if none of these has happened by then.",
+   "check_by": "2027-12-31",
+   "status": "open"
   }
  ]
 }

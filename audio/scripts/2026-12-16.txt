@@ -1,0 +1,21 @@
+David's AI brief for Wednesday, the sixteenth of December.
+
+The One Idea today: the argument over AI policy is turning into a contest between two fears. One is the fear of catastrophe. The other is the fear that the cure for catastrophe becomes authoritarian control.
+
+The setting is the G20 summit in Miami, and the tone is apocalyptic. The Prime Minister, Andy Burnham, told reporters we may be months, possibly weeks, away from quite a dangerous incident. Finland's president gave it six months. Microsoft's president, Brad Smith, says we are living on borrowed time, and expects attacks on water, food supplies and the electricity grid.
+
+Proposals are arriving from every direction. Mark Carney wants a Technology Stability Board, modelled on the body set up for banks after the financial crisis, which could review models before release. President Trump rejected it outright. The head of Anthropic floated merging the frontier labs into one company. Officials are discussing classifying AI research. A bill in Congress, the TRACE Act, would require identification to upload or download open models. An OpenAI strategist asks whether insurers could do the governing, and OpenAI itself has formally proposed a federal agency, an FDA for AI.
+
+Against all this, a second camp is forming, and it does not follow party lines. The investor Ramez Naam calls his worry p Orwell: the chance that fear of AI is used to justify concentrating power. Thousands have signed a petition against the TRACE Act. Critics reply that with no rules at all, the labs themselves become the powerful few.
+
+Nathaniel Whittemore's view is that both criticisms land. He doubts that a dangerous incident is as predictable as the leaders suggest, and says governments should act on intelligence, not on fear. He also points out that Chinese state hackers are unlikely to register with an American download portal. His conclusion is that next year will decide who controls AI. That is a prediction worth holding him to.
+
+There is no other side today. Ed Zitron's recent writing is about chip smuggling and data centre finance, and he has published nothing on AI safety policy or the G20.
+
+Turning to general practice. First, an FDA for AI. Medicine already works this way. A scribe or triage tool in a surgery should be registered as a medical device where it qualifies, with a clinical safety case and a named safety officer. That experience cuts both ways. Checks before release catch poor products, but they are slow, they favour large suppliers, and they say little about a tool that changes every few weeks.
+
+Second, open models. They are how a hospital can run AI on its own machines, so patient data never leaves the building. Identity checks would be a nuisance for the NHS, not a barrier. For practices nothing changes: no self-hosted model on patient data without information governance involved.
+
+Third, the feared incident. The form most likely to reach a surgery is one the NHS has already had: a cyberattack on a supplier, as with the pathology attack in twenty twenty-four. Whoever is right about the timing, the preparation is the same. A tested continuity plan, paper fallbacks, and a printed contact list.
+
+That's the brief. Source, The AI Daily Brief.

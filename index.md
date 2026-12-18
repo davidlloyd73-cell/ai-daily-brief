@@ -1,98 +1,97 @@
 ---
-title: David's AI Daily Brief — 2026-12-15
-date: 2026-12-15
-source: https://aidailybrief.ai/e/2026-12-15
+title: David's AI Daily Brief — 2026-12-16
+date: 2026-12-16
+source: https://aidailybrief.ai/e/2026-12-16
 note: Personal, non-commercial distillation of The AI Daily Brief podcast. GP's Corner is AI commentary, not from the podcast.
 ---
 
 # David's AI Daily Brief
 
-**Tuesday 15 December 2026 · 28 min listen**
+**Wednesday 16 December 2026 · 30 min listen**
 
-## The Next Big Shift in How We Use AI
+## The Two Great Fears Driving the AI Debate
 
-_OpenAI's Skydive lets AI drive your computer in real time at superhuman speed, and the reaction splits cleanly. For some it's the closest thing yet to Jarvis. For others it's a token-hungry gimmick normal people will never want. Meanwhile Google and Meta open new fronts in the personal-agent wars, Dario Amodei becomes Time's Person of the Year, and AI-written math starts to look alien._
+_With G20 leaders meeting in Miami and predictions of an imminent AI catastrophe coming from prime ministers and Microsoft alike, the policy proposals are piling up: global stability boards, merged labs, security clearances, KYC for open weights, insurance, and an FDA for AI. As the fear of doom drives the debate, a second fear is rising to meet it: that the cure becomes authoritarian control._
 
-Source: https://aidailybrief.ai/e/2026-12-15
+Source: https://aidailybrief.ai/e/2026-12-16
 
-Audio: https://davids-ai-brief.netlify.app/audio/2026-12-15.mp3
+Audio: https://davids-ai-brief.netlify.app/audio/2026-12-16.mp3
 
 ## The One Idea
 
-### We're in the UX experimentation stage of personal agents, and OpenAI is betting the point of Jarvis is to make everyone Tony Stark.
+### The AI policy battle is becoming p(doom) vs. p(Orwell).
 
-2026 is the year knowledge workers started moving from doing things themselves to directing agents that do it for them. The interfaces for that kind of direction are still being invented. Skydive streams live video of your desktop to a model that clicks 210 times a second while you talk to it. It's a bet on real-time, human-in-the-loop command rather than fire-and-forget autonomy. Critics say normies will never talk to their computers, and right now it costs a fortune. The divergence itself may be the signal: real paradigm shifts rarely land with everyone at once. And whether or not it's for everyone, building for power users who already out-produce hundreds of others may be enough.
+The tone at the G20 is apocalyptic. Leaders are predicting a dangerous AI incident within weeks or months, and proposals are flying from every direction: a global Technology Stability Board, merging the frontier labs, classifying AI research, ID requirements for downloading open models, insurance-based governance, and a new federal AI agency. For a growing, cross-partisan group, though, the bigger risk isn't runaway AI. It's that fear of runaway AI becomes the justification for concentrating power. Positions don't map neatly onto party lines, and the benefits feel as theoretical as the risks. That makes 2027 the year that shapes control of AI, and the time to engage is now.
 
 ## GP's Corner
 
 _Claude's notes on what today means for UK general practice and the NHS - commentary, not from the podcast itself._
 
-### An agent that works the screen, and what it would see
+### An FDA for AI, seen from a regulated profession
 
-Skydive operates ordinary programs by clicking and typing, with no special connection to the software. That is interesting for general practice, because clinical systems such as EMIS offer little in the way of modern connections and much of the day is spent clicking through them. But it works by streaming live video of the whole desktop to OpenAI, with transcripts retained, and it currently runs only on a Mac on the most expensive plan. A screen showing a patient record is identifiable data leaving the building. This is not something to try on a clinical machine; it would need a data protection impact assessment and a supplier contract first.
+OpenAI is proposing a federal agency that would set limits, require safety checks before release and inspect the labs. Medicine already works this way. A scribe or triage tool used in a UK surgery is expected to be registered with the MHRA as a medical device where it meets the definition, to have a clinical safety case under the DCB0129 and DCB0160 standards, and to have a named clinical safety officer. The lesson from that experience cuts both ways. Pre-market checks do catch poor products, but they are slow, they favour large suppliers who can afford the paperwork, and they say little about how a tool behaves once it is updated every few weeks. Anyone who argues that licensing entrenches incumbents has a fair point, and so does anyone who argues that no checks at all is worse.
 
-### Commanding the work is the model scribes already use
+### Identity checks on open models would reach NHS research
 
-The edition separates two designs: an agent you direct in real time while watching, and one that goes away and works alone. An AI scribe is the first kind. The clinician is present, reads the note and signs it. That is also what NHS England guidance and the defence organisations expect. When a supplier offers features that act without review, such as filing results or sending letters automatically, it has moved to the second kind, and the question of who checked the output needs a clear answer before it is switched on.
+The TRACE Act is an American bill and may never pass. But its target, open-weight models that anyone can download, is the route by which a hospital or university can run a model on its own machines, so that patient data never leaves the building. If downloads required registration with a US portal, that would be a nuisance, not a barrier, for an NHS trust. The larger risk is a chilling effect on the people who publish these models. For practices the practical position is unchanged: nobody in general practice should be running a self-hosted model on patient data without the ICB's information governance team involved.
 
-### Patching and outages: check the continuity plan
+### The incident the leaders fear is one the NHS has already had
 
-The news section reports that Microsoft's latest monthly update fixed more than 1,500 critical flaws against 57 a year earlier, that updates are now pushed out faster with outages as a side effect, and that an attack on an Australian supermarket chain disrupted supply for days. Surgery desktops are patched centrally, so there is little a practice controls. What it does control is its business continuity plan: paper fallbacks for prescriptions and appointments, a printed contact list, and prompt updates on home-working and personal devices. Ed Zitron published nothing relevant to this edition, so there is no opposing view to weigh this time.
+The Prime Minister speaks of a dangerous incident within weeks or months, and Microsoft's president names attacks on water, food and power. Whittemore doubts that such an incident is predictable. Whoever is right, the form most likely to touch a surgery is a cyberattack on a supplier, as with WannaCry in 2017 and the Synnovis pathology attack in 2024. The preparation is the same under either view: a tested continuity plan, paper fallbacks for prescribing and results, and a printed contact list. Ed Zitron published nothing relevant to this edition, so there is no opposing view to weigh this time.
 
 ## NLW's Takes
 
-### 2026 is when knowledge workers started directing instead of doing
+### Governments should act on intelligence, not on fears
 
-The year's big shift is less about agents themselves than what they represent: people moving from doing the work to directing agents that do it. The capability is here. The interfaces for that new kind of direction are still emerging, and Skydive may be the fullest expression of the new paradigm yet.
+NLW questions the idea that a dangerous incident is clearly predictable, and that consensus on it needs no argument. He also questions whether governments should act because people have fears, rather than on what their intelligence agencies actually indicate is coming.
 
-### Designing for a human commanding the work is different from designing for agents that go off alone
+### Don't assume AI policy positions follow partisan scripts
 
-The line blurs for work with long iteration cycles, where each run is effectively autonomous. But for the vast majority of knowledge work, sitting there instructing, or pacing around excitedly while talking, is much closer to the fit.
+Critics counter the p(Orwell) camp that, without regulation, the frontier labs themselves become the elites everyone answers to. NLW's point is that both critiques land: entrenching a few megacorporations isn't progressive, and the absence of rules lets those companies amass more power than libertarians should accept.
 
-### Does every feature need to be for normies?
+### Chinese state hackers won't register with US download portals
 
-If the AI gap keeps widening into a chasm and super users end up with the output of 100 or 1,000 others, building for power users may be enough. Even they are still figuring it out: analyst Max Weinbach struggled to find uses not already better served by an MCP connection or a ChatGPT thread.
+If the stated threat is Chinese state-backed hackers, NLW asks, will they really comply with US-based controls? If not, the bill risks being security theater, letting government be seen doing something while putting up barriers only for people who were never the risk.
 
-### Wildly divergent reactions may be the tell of a real paradigm shift
+### Scary and weird proposals are what democracy looks like here
 
-It could be nothing. But a genuine shift in interaction patterns wouldn't be grokked by everyone right away, and even believers would need hands-on time to see how it changes their work. At minimum, it opens another front in the agent wars. Pin for 2027 predictions: an Apple–OpenAI merger.
+The midterms, data center politics, safety incidents and Anthropic's IPO have pulled more people than ever into the AI policy conversation. With no clear partisan scripts, people are reasoning from their own worldviews, and public advocacy for even strange ideas is a critical part of the democratic process.
 
-### The labs aren't betting personal agents stay personal
+### The debate weighs theoretical benefits against terrifying theoretical risks
 
-Gemini Agent's edges are native Google Suite context and deployment under Google's existing enterprise governance and security tools. Large enterprises haven't rolled out personal agents at scale yet. But the labs are betting a core agent that spins other agents up and down becomes the way we all use AI, and Google's IT relationships could be a big advantage. It's also one continuous thread, monothread-style.
+Many people aren't weighing clear benefits against clear risks. They're weighing hand-wavy notions of cured diseases against scenarios that are highly theoretical but terrifying if they came to pass. When a big share of people would rather AI didn't exist at all, almost any risk becomes untenable.
 
-### Personal agents have entered the UX experimentation stage
+### Being needlessly nervous isn't the real cost of bad AI policy
 
-Every lab now agrees the future runs through a core interaction with a main agent. The race is over what to build around it. With Skydive, OpenAI is leveraging its recent technical gains to offer something genuinely different while keeping the user firmly in control.
+Noonan wrote that if the warners are wrong, they'll have just made everyone nervous: "So what?" NLW rejects that framing, arguing that this dismissal is exactly why concentration-of-power voices are getting louder. Whatever else it is, 2027 will be the critical year shaping control of AI.
 
 ## All Headlines, Briefly
 
-- [Dario Amodei is Time's Person of the Year, and it's not a coronation](https://aidailybrief.ai/e/2026-12-15#dario-time-person-of-the-year) (01:00)
-- [Dario floats merging all AI companies into one](https://aidailybrief.ai/e/2026-12-15#dario-merge-ai-companies) (03:00)
-- [“I don't think they understand the nature of these systems, that there's no one specific bug.”](https://aidailybrief.ai/e/2026-12-15#dario-rivals-dont-understand-ai) — Dario Amodei, on 60 Minutes, about Jensen Huang and Mark Zuckerberg (03:00)
-- [The AI math blitz escalates to an extended Riemann hypothesis proof](https://aidailybrief.ai/e/2026-12-15#openai-extended-riemann-proof) (04:00)
-- [Mathematicians say OpenAI's proofs read like alien mathematics](https://aidailybrief.ai/e/2026-12-15#alien-mathematics-tensor-geometry) (05:00)
-- [Coming soon: proofs no human will ever fully comprehend](https://aidailybrief.ai/e/2026-12-15#proofs-no-one-comprehends) (06:00)
-- [Patching has become a race against AI, and outages are the side effect](https://aidailybrief.ai/e/2026-12-15#azure-outage-patching-race) (07:00)
-- [A cyber attack empties Woolworths' shelves](https://aidailybrief.ai/e/2026-12-15#woolworths-cyber-attack) (08:00)
-- [OpenAI points the cyber-attack finger at Chinese models](https://aidailybrief.ai/e/2026-12-15#openai-blames-chinese-models) (08:00)
-- [Musk's answer to data-center backlash: a 64-foot wall](https://aidailybrief.ai/e/2026-12-15#spacex-64-foot-wall) (09:00)
-- [2026 is when knowledge workers started directing instead of doing](https://aidailybrief.ai/e/2026-12-15#from-doing-to-directing) (14:00)
-- [Skydive is true computer use, driven by your voice](https://aidailybrief.ai/e/2026-12-15#skydive-true-computer-use) (15:00)
-- [210 clicks per second: 13× the best human ever](https://aidailybrief.ai/e/2026-12-15#skydive-210-clicks-per-second) (15:00)
-- [OpenAI swapped screenshots for live video](https://aidailybrief.ai/e/2026-12-15#skydive-live-video-rebuild) (16:00)
-- [Early testers are calling it Jarvis, and one cloned Apple Notes over dinner](https://aidailybrief.ai/e/2026-12-15#apple-notes-clone-unsupervised) (17:00)
-- [OpenAI is innovating on the human-in-the-loop experience, not just autonomy](https://aidailybrief.ai/e/2026-12-15#human-in-the-loop-bet) (19:00)
-- [“Skydive feels like a human-first way of working with technology.”](https://aidailybrief.ai/e/2026-12-15#brockman-human-first) — Greg Brockman, OpenAI President (19:00)
-- [Designing for a human commanding the work is different from designing for agents that go off alone](https://aidailybrief.ai/e/2026-12-15#commanding-vs-delegating) (19:00)
-- [The skeptics: nobody wants to say "scroll down, computer"](https://aidailybrief.ai/e/2026-12-15#normies-wont-care) (20:00)
-- [Does every feature need to be for normies?](https://aidailybrief.ai/e/2026-12-15#power-users-enough) (21:00)
-- [At demo speed, Skydive costs $2.3 million a year](https://aidailybrief.ai/e/2026-12-15#skydive-impractically-expensive) (22:00)
-- [Wildly divergent reactions may be the tell of a real paradigm shift](https://aidailybrief.ai/e/2026-12-15#divergence-as-signal) (23:00)
-- [Google's third shot at a personal agent](https://aidailybrief.ai/e/2026-12-15#gemini-agent-third-try) (23:00)
-- [The labs aren't betting personal agents stay personal](https://aidailybrief.ai/e/2026-12-15#gemini-agent-enterprise-edge) (25:00)
-- [UK orders Meta to reopen WhatsApp to rival agents](https://aidailybrief.ai/e/2026-12-15#meta-whatsapp-uk-watchdog) (26:00)
-- [Personal agents have entered the UX experimentation stage](https://aidailybrief.ai/e/2026-12-15#ux-experimentation-stage) (27:00)
+- [AI doom hits a fever pitch as the G20 meets in Miami](https://aidailybrief.ai/e/2026-12-16#g20-ai-doom-fever-pitch) (01:00)
+- [Peggy Noonan: AI's Three Mile Island is coming in 2027](https://aidailybrief.ai/e/2026-12-16#noonan-three-mile-island-2027) (02:00)
+- [“We're living on borrowed time, just slow walking into a potential accident or catastrophe.”](https://aidailybrief.ai/e/2026-12-16#brad-smith-borrowed-time) — Brad Smith, Microsoft, to Fortune (03:00)
+- [“We are potentially months, possibly weeks, away from quite a dangerous incident.”](https://aidailybrief.ai/e/2026-12-16#burnham-weeks-away) — UK Prime Minister Andy Burnham, to reporters at the G20 (04:00)
+- [Governments should act on intelligence, not on fears](https://aidailybrief.ai/e/2026-12-16#governments-acting-on-fears) (04:00)
+- [G20 leaders treat a 2027 AI cataclysm as a done deal](https://aidailybrief.ai/e/2026-12-16#g20-catastrophe-fait-accompli) (05:00)
+- [A LessWrong post wishing for a mass-casualty AI incident shows the debate's extremes](https://aidailybrief.ai/e/2026-12-16#lesswrong-mass-casualty-post) (06:00)
+- [Carney wants a Financial Stability Board for AI](https://aidailybrief.ai/e/2026-12-16#carney-technology-stability-board) (08:00)
+- [“The United States totally rejects any attempt to construct a globalist regime or restrict or overregulate superintelligence.”](https://aidailybrief.ai/e/2026-12-16#trump-rejects-globalist-regime) — President Trump, responding to Carney's proposal at the G20 (09:00)
+- [Dario floats merging all the frontier labs into one company](https://aidailybrief.ai/e/2026-12-16#dario-merge-the-labs) (10:00)
+- [Quasi-nationalizing AI runs into a security-clearance problem](https://aidailybrief.ai/e/2026-12-16#nationalizing-ai-clearance-problem) (10:00)
+- [Meet p(Orwell): the fear that AI risk justifies authoritarianism](https://aidailybrief.ai/e/2026-12-16#p-orwell-concentration-of-power) (11:00)
+- [Concentration-of-power worries cut across party lines](https://aidailybrief.ai/e/2026-12-16#power-concentration-cross-partisan) (13:00)
+- [Don't assume AI policy positions follow partisan scripts](https://aidailybrief.ai/e/2026-12-16#positions-not-calcified) (14:00)
+- [Open models are likely the first battleground](https://aidailybrief.ai/e/2026-12-16#open-models-first-battleground) (18:00)
+- [The TRACE Act would put KYC on open-weight models](https://aidailybrief.ai/e/2026-12-16#trace-act-kyc-open-weights) (19:00)
+- [Chinese state hackers won't register with US download portals](https://aidailybrief.ai/e/2026-12-16#trace-act-wont-stop-chinese-hackers) (20:00)
+- [Tech frames the TRACE Act as a free speech fight](https://aidailybrief.ai/e/2026-12-16#trace-act-free-speech-petition) (20:00)
+- [Scary and weird proposals are what democracy looks like here](https://aidailybrief.ai/e/2026-12-16#democratic-process-at-work) (21:00)
+- [Dean Ball asks: can insurance govern frontier AI?](https://aidailybrief.ai/e/2026-12-16#dean-ball-insurance-governance) (22:00)
+- [Supporters want a lab-owned mutual insurer. Skeptics say liability can't restrain RSI.](https://aidailybrief.ai/e/2026-12-16#insurance-proposal-debate) (23:00)
+- [OpenAI formally proposes an FDA for AI](https://aidailybrief.ai/e/2026-12-16#openai-fda-for-ai) (25:00)
+- [OpenAI says it won't pursue fully recursive self-improvement](https://aidailybrief.ai/e/2026-12-16#openai-no-full-rsi) (26:00)
+- [The debate weighs theoretical benefits against terrifying theoretical risks](https://aidailybrief.ai/e/2026-12-16#theoretical-benefits-vs-theoretical-risks) (28:00)
+- [Being needlessly nervous isn't the real cost of bad AI policy](https://aidailybrief.ai/e/2026-12-16#needless-nervousness-isnt-the-cost) (28:00)
 
 ---
 

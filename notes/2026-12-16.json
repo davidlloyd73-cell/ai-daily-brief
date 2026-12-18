@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "title": "An FDA for AI, seen from a regulated profession",
+   "body": "OpenAI is proposing a federal agency that would set limits, require safety checks before release and inspect the labs. Medicine already works this way. A scribe or triage tool used in a UK surgery is expected to be registered with the MHRA as a medical device where it meets the definition, to have a clinical safety case under the DCB0129 and DCB0160 standards, and to have a named clinical safety officer. The lesson from that experience cuts both ways. Pre-market checks do catch poor products, but they are slow, they favour large suppliers who can afford the paperwork, and they say little about how a tool behaves once it is updated every few weeks. Anyone who argues that licensing entrenches incumbents has a fair point, and so does anyone who argues that no checks at all is worse."
+  },
+  {
+   "title": "Identity checks on open models would reach NHS research",
+   "body": "The TRACE Act is an American bill and may never pass. But its target, open-weight models that anyone can download, is the route by which a hospital or university can run a model on its own machines, so that patient data never leaves the building. If downloads required registration with a US portal, that would be a nuisance, not a barrier, for an NHS trust. The larger risk is a chilling effect on the people who publish these models. For practices the practical position is unchanged: nobody in general practice should be running a self-hosted model on patient data without the ICB's information governance team involved."
+  },
+  {
+   "title": "The incident the leaders fear is one the NHS has already had",
+   "body": "The Prime Minister speaks of a dangerous incident within weeks or months, and Microsoft's president names attacks on water, food and power. Whittemore doubts that such an incident is predictable. Whoever is right, the form most likely to touch a surgery is a cyberattack on a supplier, as with WannaCry in 2017 and the Synnovis pathology attack in 2024. The preparation is the same under either view: a tested continuity plan, paper fallbacks for prescribing and results, and a printed contact list. Ed Zitron published nothing relevant to this edition, so there is no opposing view to weigh this time."
+  }
+ ]
+}
