@@ -1,0 +1,21 @@
+David's AI brief for Thursday, the seventeenth of December.
+
+The One Idea today: seen from high up, the labour market under AI looks frozen. Seen up close, it is churning.
+
+The starting point is the latest Economic Index from Anthropic. It finds that workers in industries exposed to AI now produce over twenty per cent more per hour than before ChatGPT arrived, against three per cent elsewhere. Anthropic says those gains are too large to be down to AI alone, and puts AI's own contribution at between a third of a point and one point of productivity growth a year. Yet it finds no visible effect on unemployment or on wages. Output is rising faster than pay, so labour's share of income has begun to fall.
+
+Then the closer view. The Wall Street Journal argues that the real effect is a silent hiring freeze: posts never backfilled, headcount held flat. ServiceNow grew revenue by a fifth with almost no new staff, and its chief executive says he would otherwise have hired nine and a half thousand people. Microsoft has offered buyouts to sixty thousand employees, about a quarter of its workforce. People who do lose a job are taking as long to find another as they would in a recession, and the number of long-term unemployed has nearly doubled to two million in three years. Enrolment in computing degrees is down almost a fifth from its peak. And in one survey, seventy-eight per cent of technology workers say AI is stressing them at work.
+
+The data also has a blind spot. Graduates in their early twenties are only two per cent of the workforce, so a sharp fall in their prospects would not move the totals, and Anthropic says its method cannot measure them.
+
+Nathaniel Whittemore's reading is that there is no unemployment crisis, but there may be an underemployment problem, a long-duration problem and an anxiety problem, each needing its own remedy. He still expects AI to create more jobs than it removes. He also asks whether the freeze reflects confidence that AI can replace people, or simply firms too uncertain to commit.
+
+There is no other side today. Ed Zitron's recent writing is about chip makers and data centre finance, and he has published nothing on jobs or productivity.
+
+Turning to general practice. First, the silent freeze has a surgery version. A summariser or a coder leaves, the software takes up some of the slack, and the post quietly goes. That may be right, but it should be a decision taken in the open, with a view on who checks the software's work.
+
+Second, decide what enough means before the time is saved. If a scribe saves two minutes a consultation, that time goes somewhere: more appointments, shorter days, or more attention to the patient. If nobody chooses, demand chooses. Only half of employees expect AI to be good for their pay, against nearly four in five owners, so staff will fairly ask who benefits.
+
+Third, a caution. This is American evidence, much of it from a company with an interest in the answer, and NHS staffing follows funding far more than productivity. Little of it transfers directly.
+
+That's the brief. Source, The AI Daily Brief.

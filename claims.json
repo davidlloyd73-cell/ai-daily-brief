@@ -2277,6 +2277,15 @@
    "resolution": "Vindicated if by 31 December 2027 at least one of the following has happened: the TRACE Act or an equivalent identity requirement for open-weight models is signed into US law; a US federal agency with pre-deployment authority over frontier AI models is established by statute or executive order; or an international body with model-review powers is formally constituted with at least the US or China as a member. Fails if none of these has happened by then.",
    "check_by": "2027-12-31",
    "status": "open"
+  },
+  {
+   "edition": "2026-12-17",
+   "side": "NLW",
+   "claim": "That AI is not producing an unemployment crisis in the United States but a long-duration and underemployment problem: the headline unemployment rate stays low while those who lose work take far longer to find it again.",
+   "source_url": "https://aidailybrief.ai/e/2026-12-17",
+   "resolution": "Vindicated if in every monthly Bureau of Labor Statistics release covering January to November 2027 the US headline unemployment rate (U-3) is below 5.0 per cent, and in the November 2027 release the number unemployed for 27 weeks or more is at least 1.5 million. Fails if the headline rate reaches 5.0 per cent or more in any of those months, or if the long-term unemployed count has fallen below 1.5 million by the November 2027 release.",
+   "check_by": "2027-12-31",
+   "status": "open"
   }
  ]
 }
