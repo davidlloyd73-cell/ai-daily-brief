@@ -19,7 +19,7 @@ if ! command -v claude >/dev/null 2>&1; then
   exit 1
 fi
 
-if ! git pull --rebase origin main >/tmp/adb-pull.$$ 2>&1; then
+if ! git pull --rebase --autostash origin main >/tmp/adb-pull.$$ 2>&1; then
   scripts/log_incident.sh "Daily run could not sync with origin" /tmp/adb-pull.$$
   rm -f /tmp/adb-pull.$$
   exit 1
