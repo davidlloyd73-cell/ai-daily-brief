@@ -2286,6 +2286,15 @@
    "resolution": "Vindicated if in every monthly Bureau of Labor Statistics release covering January to November 2027 the US headline unemployment rate (U-3) is below 5.0 per cent, and in the November 2027 release the number unemployed for 27 weeks or more is at least 1.5 million. Fails if the headline rate reaches 5.0 per cent or more in any of those months, or if the long-term unemployed count has fallen below 1.5 million by the November 2027 release.",
    "check_by": "2027-12-31",
    "status": "open"
+  },
+  {
+   "edition": "2026-12-18",
+   "side": "NLW",
+   "claim": "That in biology the bottleneck is now verification, not idea generation: the great majority of Anthropic's 270 Claude Conjectures will remain experimentally untested a year on, however good the models become.",
+   "source_url": "https://aidailybrief.ai/e/2026-12-18",
+   "resolution": "Vindicated if by 31 December 2027 fewer than 68 of the 270 Claude Conjectures (a quarter) have been publicly reported, by Anthropic or in a preprint or journal paper, as experimentally confirmed or refuted. Fails if 68 or more have been resolved by experiment by then.",
+   "check_by": "2027-12-31",
+   "status": "open"
   }
  ]
 }

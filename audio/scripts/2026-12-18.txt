@@ -1,0 +1,21 @@
+David's AI brief for Friday, the eighteenth of December.
+
+Today's one idea is that in biology, intelligence is no longer the bottleneck. Verification is.
+
+Anthropic has launched a programme called Claude Conjectures. A swarm of its AI agents was set loose on raw biological data, including DNA sequences, with a simple instruction: look for anything novel, unusual or unprecedented. The agents produced around two point three million leads. Those were whittled down to three hundred and thirty-one thousand that looked promising, two thousand that human scientists reviewed, and two hundred and seventy that have now been published as conjectures. Just four have any preliminary support from a laboratory bench. Anthropic is putting one hundred million dollars into grants for scientists to test the rest, at about two hundred and twenty thousand dollars a grantee, part cash and part computing credit.
+
+Most of the work was done by a model the public cannot use. When Anthropic switched to it for the last four weeks, the rate of good leads rose roughly tenfold. Critics call the whole thing a funnel that is ninety-nine point nine nine per cent noise, and they note that Anthropic has filed patents on its best leads while leaving cash-strapped universities to do the testing.
+
+Nathaniel Whittemore's argument leans on Sam Rodriguez of Edison Scientific. Mathematics has one bottleneck, which is intelligence, and that is why old problems are now falling weekly. Biology has two. Every idea must be tested in the physical world, and cleverer models do not make a cell culture grow any faster. Rodriguez expects quick progress in computer-based fields such as genomics, but ten to twenty years for slow work like drug development. As he puts it, no one needs five hundred plausible new drug targets for cancer; what we need is better drugs. Whittemore thinks this friction may be a blessing, because it gives society time to adapt.
+
+There is no other side today. Ed Zitron has been writing about chip makers and data centre finance, and has published nothing on AI in science, so I have not invented a view for him.
+
+For general practice, three thoughts. First, nothing in the formulary changes because of this. If a patient brings in a headline about AI finding cures, the accurate answer is that a computer has suggested where to look. The looking, meaning trials, licensing and NICE appraisal, has not been shortened.
+
+Second, the same lesson applies to the tools already on our desks. A scribe drafts a note in seconds; the limiting step is the clinician reading it and deciding it is right. A practice that counts the time saved in drafting, but not the time needed for checking, will overstate the gain. Whittemore calls slow verification a welcome brake. In a surgery it is simply the safety system.
+
+Third, keep half an eye on ownership. If AI companies come to hold patents on drug targets, that is a new party in medicines pricing, though it is years from mattering to the NHS.
+
+The thing to watch is how many of those two hundred and seventy conjectures have actually been tested a year from now.
+
+That's the brief — source, The AI Daily Brief.

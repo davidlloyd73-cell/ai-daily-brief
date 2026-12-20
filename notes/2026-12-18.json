@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "title": "New ideas are cheap; proof is what reaches the consulting room",
+   "body": "The figures in this edition make the point by themselves: 2.3 million machine-generated leads narrowed to 270 published conjectures, of which four have any preliminary laboratory support. Sam Rodriguez of Edison Scientific, who builds these tools for a living, expects slow-to-validate work such as drug development to take ten to twenty years even with the help. For general practice that means nothing in the formulary changes because of this announcement. When a patient arrives with a headline about AI finding cures, the accurate answer is that a computer has suggested where to look, and the looking, including trials, licensing and NICE appraisal, has not been shortened."
+  },
+  {
+   "title": "The same bottleneck applies to the tools we already use",
+   "body": "The lesson that producing output is easy and checking it is the hard part is not confined to genomics. An ambient scribe can draft a consultation note in seconds, and a summariser can code a discharge letter almost as fast. The limiting step is the clinician reading it and deciding it is right. If a practice counts the time saved in drafting but not the time needed for checking, it will overstate the gain and may be tempted to thin out the checking. Whittemore treats slow verification as a welcome brake. In a surgery it is simply the safety system, and it needs to be staffed and timed as such."
+  },
+  {
+   "title": "Who owns the findings, and no opposing view today",
+   "body": "One detail deserves attention from anyone who cares about NHS medicines costs. Anthropic has filed patents on its most promising leads while paying academic laboratories to do the testing, using a model the public cannot inspect. If AI companies come to hold patents on drug targets, that is a new party in pricing negotiations, though it is years away from mattering. Otherwise the direct relevance to UK general practice is limited. Ed Zitron's recent writing concerns chip makers and data centre finance; he has published nothing on AI in science or on this programme, so there is no other side to set against the podcast today."
+  }
+ ]
+}
