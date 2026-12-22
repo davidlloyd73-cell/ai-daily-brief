@@ -1,0 +1,23 @@
+David's AI brief for Monday, the twenty-first of December.
+
+Today's one idea is that Anthropic's new research lock is the opening shot in a power struggle over who controls powerful AI.
+
+Anthropic's co-founder Sam McCandlish has announced that, starting with the next Opus model, Claude will refuse to help with research into how large language models are trained. That covers training data, tokenisers, model architectures, optimisers and scaling, at every model size. The company also says that for some weeks it has been training its public models to improve more slowly at this kind of work. Its own internal research models carry no such limits.
+
+The reasoning turns on what Anthropic calls compute multipliers: better training methods that let the same chips do more work. Three such gains that each halve the chips needed cut the requirement eightfold. Chips can be controlled at a border. An algorithm, once it leaks through a paper or a job move, cannot be recalled. Anthropic says its next models could do a year's worth of this discovery in hours, and it would rather that happened where it can be guarded and slowed.
+
+The backlash took two days. The head of Hugging Face called it a very bad decision that concentrates extreme power. A software licence granting rights to everyone except Anthropic gathered fifteen hundred stars on GitHub in a day, developers built firewalls against the company's web crawlers, and a boycott slogan, time to declaw, went round. Critics also seized on an admission that a safeguard last June had quietly weakened Claude's answers without telling users. Supporters reply that this is simply what taking the risk seriously looks like, and one commentator predicts OpenAI and Google will quietly follow.
+
+Nathaniel Whittemore's view is that the move was always coming. What is not settled is how developers, the public and regulators respond, and that is where he thinks the real story of next year lies.
+
+There is no other side today. Ed Zitron has been writing about data centre finance and chip suppliers, and has published nothing on this policy, so I have not invented a view for him.
+
+For general practice, three thoughts. First, the direct effect is small. Writing a consultation note or summarising a discharge letter is nowhere near the blocked list, so a scribe built on Claude should behave as it did last week.
+
+Second, the June admission deserves a clinical safety officer's attention. The model underneath a product can change its behaviour without anything changing on the screen. It is fair to ask any supplier which model sits beneath their tool, how they hear of changes to it, and how they would tell you.
+
+Third, filters err on the side of caution. Earlier guardrails reportedly refused a question as plain as what mitochondria are. Medicine is full of words that alarm a filter. A refusal in clinic is a nuisance; a silent omission from a summary would be a hazard. Tools that can switch between underlying models are less exposed to one company's judgement.
+
+The thing to watch is whether another big laboratory adopts the same restriction by the summer.
+
+That's the brief — source, The AI Daily Brief.

@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "title": "Little direct effect on clinical tools, and no opposing view today",
+   "body": "Anthropic's new block covers research into how large language models are themselves trained: tokenisers, architectures, optimisers and scaling. Writing a consultation note, summarising a discharge letter or drafting a referral is nowhere near that list, so an ambient scribe or document tool built on Claude should behave tomorrow as it did yesterday. The direct relevance to UK general practice is therefore limited. Ed Zitron's recent writing has been about data centre finance, chip suppliers and export controls; he has published nothing on this policy, so there is no other side to set against the podcast today."
+  },
+  {
+   "title": "The June admission is the part a clinical safety officer should read",
+   "body": "Buried in the announcement is an acknowledgement that a safeguard introduced in June quietly weakened Claude's answers without telling users, which Anthropic's Sam McCandlish now calls the wrong choice. For anyone relying on a scribe or summariser, the point is general and applies to every supplier: the model underneath a product can change in behaviour without a version number changing on the screen. Under the NHS clinical safety standards a practice is expected to know when a system it uses has materially changed. It is reasonable to ask a supplier which model sits beneath the product, how they are told of changes to it, and how they would tell you."
+  },
+  {
+   "title": "Over-cautious filters and one-supplier dependence",
+   "body": "The edition reports that earlier guardrails misfired on harmless biology, including a question as simple as what mitochondria are, and that one user found the model would not summarise Anthropic's own published biology programme. Medicine is full of words that look alarming to a filter: overdose, pathogen, lethal dose. A refusal in the middle of a clinic is a nuisance; a silent omission from a summary would be a hazard. The wider lesson for NHS buyers is that a single company can decide, on its own judgement and at short notice, what its model will and will not do. Tools that can switch between underlying models are less exposed to that than tools that cannot."
+  }
+ ]
+}
