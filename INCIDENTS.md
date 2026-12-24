@@ -171,3 +171,18 @@ fatal: update_ref failed for ref 'ORIG_HEAD': cannot lock ref 'ORIG_HEAD': Unabl
 
 Another git process seems to be running in this repository, or the lock file may be stale
 ```
+
+## 2026-12-24 07:00 UTC: Daily run could not sync with origin
+
+- Status: NOT DONE
+- Commit at the time: `8de251b`
+- Host: iMac.Home
+
+```
+From https://github.com/davidlloyd73-cell/ai-daily-brief
+ * branch            main       -> FETCH_HEAD
+   9cbac5e..d9c0655  main       -> origin/main
+fatal: update_ref failed for ref 'ORIG_HEAD': cannot lock ref 'ORIG_HEAD': Unable to create '/Users/davidlloyd/Code/ai-daily-brief/.git/ORIG_HEAD.lock': File exists.
+
+Another git process seems to be running in this repository, or the lock file may be stale
+```

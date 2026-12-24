@@ -2304,6 +2304,24 @@
    "resolution": "Vindicated if by 30 June 2027 either OpenAI or Google has publicly announced, or has been reported by at least one major news organisation as applying, a restriction that stops its publicly available frontier models from assisting with large language model pre-training or AI research and development. Fails if neither has done so by that date.",
    "check_by": "2027-06-30",
    "status": "open"
+  },
+  {
+   "edition": "2026-12-22",
+   "side": "NLW",
+   "claim": "That the overbroad guardrails on Claude Opus 5.6, which block work such as Voynich manuscript research and harmless fan art, will be dialled in over the coming weeks, as Anthropic's earlier safeguards were.",
+   "source_url": "https://aidailybrief.ai/e/2026-12-22",
+   "resolution": "Vindicated if by 31 March 2027 Anthropic has publicly announced, or has been credibly reported as making, a narrowing of the cryptanalysis or copyright safeguards on Opus 5.6 or its successor so that tasks of the kind reported at launch are no longer refused. Fails if no such loosening has been announced or reported by that date.",
+   "check_by": "2027-03-31",
+   "status": "open"
+  },
+  {
+   "edition": "2026-12-22",
+   "side": "Zitron",
+   "claim": "That it still cannot be shown that AI makes software engineers more productive in outcomes: tools multiply the code written, but the gain shrinks sharply by the time software is shipped, as in the MIT Sloan study he cites (up to 180 per cent more coding activity, 30 per cent more releases).",
+   "source_url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+   "resolution": "Vindicated if by 31 December 2027 no published study covering at least 1,000 developers has found that AI coding tools at least doubled shipped releases or completed projects compared with developers not using them. Fails if such a study has been published by then.",
+   "check_by": "2027-12-31",
+   "status": "open"
   }
  ]
 }

@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "title": "A new model under a scribe is a change, not simply an upgrade",
+   "body": "The edition reports that Opus 5.6 leads the published benchmarks, healthcare among them, but that it behaves differently from its predecessor: plainer and flatter prose, closer adherence to instructions, more requests for permission, slower output, and by one tester's account more hallucination. Anthropic's own advice is that instruction files written for older models can make the new one perform worse. For a practice the point is practical. If a scribe or summariser supplier moves to the new model, the note style and the error pattern may shift, and templates tuned on the old one need retesting. Under the NHS clinical safety standards that is a material change, and it is reasonable to ask the supplier whether and when it is happening."
+  },
+  {
+   "title": "Both sides arrive at the same instruction: check it",
+   "body": "Whittemore's testers describe a model that is brilliant four times in ten and needs watching the rest. Zitron, from the opposite corner, says these tools earn their keep where the output is easy to verify and become a liability where it is not. That maps neatly onto general practice. A scribe's note on a consultation you have just conducted is easy to verify, because you were there. A summary of a thick set of records for a patient you have never met is not, and deserves more suspicion. Zitron also cites an Anthropic review finding that staff could spend 35 hours a week simply reading the model's output. Time saved in writing can be spent again in reading, so a tool should be judged on the whole task."
+  },
+  {
+   "title": "Benchmarks and guardrails say little about a Tuesday surgery",
+   "body": "A lead on a healthcare benchmark that the edition itself calls close to saturation says very little about performance on real consultations in Harrow; local audit of real notes says more. The guardrail stories are of more direct interest. The new model refused work on a medieval manuscript, and a filter on cryptography reportedly cut a science benchmark score by eleven points. Medicine is full of vocabulary that can alarm a filter. A refusal in clinic is a nuisance; a quiet omission from a summary is a hazard. Tools that can switch between underlying models are less exposed to one company's settings."
+  }
+ ]
+}

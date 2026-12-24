@@ -1,0 +1,21 @@
+David's AI brief for Tuesday, the twenty-second of December.
+
+Today's one idea is that there are now two kinds of power in AI: what the models can do, and what the laboratories let you do with them.
+
+Anthropic released Claude Opus 5.6 on Monday, days after the row over its new research restrictions. On the published benchmarks it is the new leader. It tops the Artificial Analysis intelligence index with a score of sixty-five, three points clear of the next model, and it is markedly cheaper for the work done: on one setting it matched a rival at a tenth of the cost per task.
+
+The first reactions from people actually using it are much messier. It is slow; one test took an hour and twenty-six minutes against thirty-six for OpenAI's model. One tester said four attempts in ten astonished her, but that the model's taste was dreadful. Another called it the most capable model he had used, yet complained that it keeps asking permission, forgets approvals already given and hallucinates more. Nathaniel Whittemore found its writing limp and lifeless and went back to the previous version, though he rated it a sharp critic of other people's drafts.
+
+Then there are the guardrails. The model refused to help decipher a six-hundred-year-old manuscript because the work resembled code-breaking, and declined to draw a games controller on copyright grounds. Whittemore's conclusion is that launches will never again be judged on capability alone. People will judge a model by how its safeguards land on their real work, and by how the company behaves.
+
+Now, the other side. Ed Zitron has not written about this model, but a day later he published a long year-end piece arguing that such models, though better than they were, remain overrated for what they cost. The engineers he knows call them useful yet chaotic, and he cites a study in which developers using AI wrote far more code but shipped only thirty per cent more releases. The two men agree on more than either would like: the output is impressive, and it has to be checked. What separates them is whether that adds up to a return.
+
+For general practice, three thoughts. First, a new model under a scribe is a change, not simply an upgrade. If a supplier moves to this one, the style of the note and the pattern of errors may shift, and templates tuned on the old model need testing again. It is fair to ask the supplier whether and when that is happening.
+
+Second, both sides arrive at the same instruction, which is to check. A scribe's note on a consultation you have just conducted is easy to verify, because you were there. A summary of a thick record for a patient you have never met is not, and deserves more suspicion.
+
+Third, a lead on a healthcare benchmark says little about a Tuesday surgery in Harrow, and medicine is full of words that can alarm a filter. A refusal is a nuisance; a quiet omission is a hazard.
+
+The thing to watch is evidence of finished work, not benchmark scores.
+
+That's the brief — source, The AI Daily Brief.
