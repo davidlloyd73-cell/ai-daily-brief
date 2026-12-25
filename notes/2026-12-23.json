@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "title": "The NHS sits in the public tier, and that is mostly fine",
+   "body": "If the edition is right, the strongest models will go first, and perhaps only, to a few research partners in fields such as chips, drugs, materials and finance. General practice is not in that group and is unlikely to be. The scribes, summarisers and triage tools a practice uses run on publicly available models, and the limits on those tools are governance, integration and time, not the last few points of capability. The place health might feel a partner tier is upstream, in drug discovery, where the benefit would arrive years later as products the NHS has to buy. For a surgery in Harrow there is little direct relevance this week, and it is better to say so than to stretch for one."
+  },
+  {
+   "title": "Ask who is paying for your scribe",
+   "body": "The two sides give a practice the same question from opposite directions. Whittemore says the laboratories are moving away from selling cheap general access because it does not pay. Zitron says most of that access is bought by venture-funded startups that resell it at a loss; he describes a company taking a dollar from a user and spending three on tokens. Many clinical AI suppliers are companies of exactly that kind. If either man is right, today's prices are not a safe guide to next year's. Before signing, it is reasonable to ask a supplier how long the price is fixed, which model sits underneath, whether it can be changed, and how the practice gets its data and templates out if the company fails or is sold."
+  },
+  {
+   "title": "Dependence on a few suppliers is a familiar problem",
+   "body": "Whittemore's closing point is that the usual check on a private company, choosing not to buy from it, weakens once work depends on its product, which is why some want the laboratories treated like utilities. General practice already lives with this through its clinical record systems, where two suppliers hold almost the whole market and switching is painful. The lesson from that experience is plain enough: keep the record and the workflow under the practice's control, favour tools that can change the model underneath, and avoid building a process that only one company can run. The chip export bills and the Hugging Face dispute have no bearing on practice."
+  }
+ ]
+}

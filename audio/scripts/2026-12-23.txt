@@ -1,0 +1,19 @@
+David's AI brief for Wednesday, the twenty-third of December.
+
+Today's one idea is that the frontier of AI is going private. The laboratories are moving from selling intelligence to everyone towards bespoke deals with a chosen few.
+
+The occasion is a new programme from OpenAI called Voyager. It gives selected companies and research organisations access to models before the public, and the first of them is called GPT Ada. OpenAI says Ada has designed processors with five times the throughput of the reference design, and a car body for Mazda that cut drag by more than nine per cent. One of its own researchers asked a later model to build the world's best poker bot in forty-eight hours, and believes it did, solving along the way a research problem he had written off years ago.
+
+The awkward question is why, if the model passed its safety tests, everyone cannot use it. Nathaniel Whittemore points out that OpenAI has never actually said the public will get Ada later, only that many of its capabilities will arrive in other models. He reads this alongside Anthropic's restrictions and an argument from the Princeton professor Arvind Narayanan: that the laboratories are turning from ordinary business customers to research and development, where a small number of buyers will pay heavily to stay at the frontier. Tokens are becoming a commodity, investors want growth, and Washington will be ever more reluctant to see the strongest models released. All of that points the same way, and it concentrates a great deal of power in a few firms, which is why some now want them treated like public utilities.
+
+Now, the other side. Ed Zitron has not written about Voyager, but in a year-end piece published the same day he attacks the business underneath it. He says four fifths of the laboratories' revenue comes from one per cent of their users, mostly venture-funded startups reselling tokens at a loss, and that spending on tokens has been flat since July. The two men agree that selling tokens to everyone is not paying. They differ on whether the retreat to a few partners is a strategy or a symptom.
+
+For general practice, three thoughts. First, the health service sits in the public tier, and that is mostly fine. The tools a practice uses are limited by governance and time, not by the last few points of capability. There is little direct relevance this week, and it is better to say so.
+
+Second, ask who is paying for your scribe. Many clinical AI suppliers are exactly the kind of startup Zitron describes. If either man is right, today's prices are a poor guide to next year's, so ask how long the price is fixed, which model sits underneath, and how you get your data out if the company fails.
+
+Third, dependence on a few suppliers is a familiar problem. We already live with it in our record systems. Keep the record and the workflow under the practice's control, and favour tools that can change the model underneath.
+
+The thing to watch is Anthropic's first revenue breakdown as a public company.
+
+That's the brief. Source, The AI Daily Brief.

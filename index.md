@@ -1,103 +1,107 @@
 ---
-title: David's AI Daily Brief — 2026-12-22
-date: 2026-12-22
-source: https://aidailybrief.ai/e/2026-12-22
+title: David's AI Daily Brief — 2026-12-23
+date: 2026-12-23
+source: https://aidailybrief.ai/e/2026-12-23
 note: Personal, non-commercial distillation of The AI Daily Brief podcast. GP's Corner is AI commentary, not from the podcast.
 ---
 
 # David's AI Daily Brief
 
-**Tuesday 22 December 2026 · 26 min listen**
+**Wednesday 23 December 2026 · 33 min listen**
 
-## Claude Opus 5.6: Everything You Need to Know
+## The Coming Two-Tier AI Economy
 
-_Anthropic ships Opus 5.6 days after a backlash over its new usage restrictions. The benchmarks say it's the new frontier leader. The first reactions are much messier: spiky brilliance, limp writing, permission-seeking caution and overbroad refusals. That points to a new era in which models are judged on their guardrails as much as their capabilities._
+_OpenAI's new Voyager program puts a powerful model, GPT Ada, in the hands of a select group of partners and not the public. Is it iterative deployment, or the first step toward an AI economy of haves and have-nots? Meanwhile, Congress unanimously passes sweeping chip controls that Trump may veto, and Senate Democrats take aim at Nvidia's Hugging Face deal._
 
-Source: https://aidailybrief.ai/e/2026-12-22
+Source: https://aidailybrief.ai/e/2026-12-23
 
-Audio: https://davids-ai-brief.netlify.app/audio/2026-12-22.mp3
+Audio: https://davids-ai-brief.netlify.app/audio/2026-12-23.mp3
 
 ## The One Idea
 
-### Two kinds of power: what the models can do, and what the labs let you do.
+### The frontier is going private: labs are shifting from selling intelligence to everyone toward bespoke deals with a chosen few.
 
-On benchmarks, Opus 5.6 clearly pushes the frontier. It leads Artificial Analysis's intelligence index and sits on the cost-efficiency frontier. In practice it's a mixed bag: it can one-shot astonishing builds, but its taste and ambition are uneven, its writing is lifeless, it can be slow, and its guardrails trip up everything from Voynich research to Christmas fan art. The lesson of this launch is that model releases are changing. Labs will ship with more safeguards, and users will judge models not just on capability but on how those safeguards hit their real work and how the companies conduct themselves.
+OpenAI's Voyager program gives select partners a model the public can't touch, and OpenAI never promised the public would get it later. Read alongside Anthropic's lockdowns and Arvind Narayanan's argument that R&D revenue will overtake enterprise revenue, the pattern is hard to miss. Labs are moving from selling the inputs of intelligence to selling its outputs. They are pushed there by commoditizing tokens, investor timelines, and a government that will be increasingly reluctant to let the most powerful models out at all. That answers real market and political problems. But in a world where a huge portion of work requires AI, it also concentrates enormous power in a few labs, which is why calls to treat them more like public utilities are getting louder.
 
 ## The Other Side
 
-Zitron has not written about Opus 5.6. The day after this edition, though, he published a long year-end piece whose section on the models argues against the idea that a new leader on the benchmarks matters much. He concedes that large language models have improved, but says they remain overrated for what they cost: fast, sometimes good, and in the words of the software engineers he knows "useful yet chaotic", needing constant supervision and still liable to forget what they are doing. He cites an MIT Sloan study in which developers using AI raised their coding activity by up to 180 per cent but shipped only 30 per cent more releases, and argues that outside software nobody can put a figure on the return. He is also dismissive of rising benchmark scores as an argument, and rejects the credibility of Matt Shumer, one of the testers the podcast quotes.
+Zitron has not written about OpenAI's Voyager programme or GPT Ada. His year-end piece, published the same day, does take on the business underneath this edition's lead. Citing data from Ramp, he says 80 per cent of OpenAI's and Anthropic's revenue comes from 1 per cent of their users, mostly venture-backed AI startups that resell tokens at a loss, that token spend has been flat since July, and that price cuts have collapsed what customers pay in aggregate. On his account the laboratories are not choosing a better market; they hold enormous compute commitments while, in his words, "people aren't spending anywhere near the amounts to justify doing so". He also treats safety alarm as marketing, arguing that warnings about dangerous models mainly persuade people that AI is inevitable.
 
 Source: Ed Zitron, "The 2026 Hater's Guide To The AI Bubble", 23 December 2026 — https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/
 
 ## The Truth Beneath
 
-The variable both men orbit is the gap between what a model can do in a demonstration and the dependable work it delivers. Both accept as fact that the models have improved, that they are fast, and that they still need supervising: the edition reports a model that forgets approvals, hallucinates and keeps asking permission, and Zitron's engineers describe much the same. The empirical question is whether a higher benchmark score becomes more finished work; the observable is shipped output, of the kind the MIT Sloan study counted, and whether companies can put a figure on returns during 2027. The residue is worldview: whether a capability counts before it pays for itself. Whittemore is vindicated if Opus 5.6's lead shows up as measurable output. Zitron is vindicated if use keeps rising while releases and returns stay flat. Both are polemicists with incentives, Whittemore bullish and against doom, Zitron certain of a bubble and against hype; the signal is that both, from opposite priors, describe impressive output that has to be checked. Watch studies of shipped work, not benchmarks.
+The variable both men orbit is who actually pays the frontier laboratories. Both accept that token prices are falling, that selling general access is under strain, and that the laboratories have vast commitments to cover. The empirical question is whether a few bespoke research partnerships can earn on the scale of the mass market; the observable is revenue by customer type in Anthropic's public filings, and whether Voyager partners announce paid contracts. The residue is worldview: whether a restricted model signals power too great to release or a product too costly to sell widely. Whittemore is vindicated if partnership revenue becomes a large reported share during 2027; Zitron if token spend stays flat and the startups buying most of it begin to fail. Both are polemicists with incentives, Whittemore bullish and against doom, Zitron certain of a bubble and against hype; the signal is that both, from opposite priors, say selling tokens to everyone is not paying. Watch Anthropic's first revenue breakdown as a public company.
 
 ## GP's Corner
 
 _Claude's notes on what today means for UK general practice and the NHS - commentary, not from the podcast itself._
 
-### A new model under a scribe is a change, not simply an upgrade
+### The NHS sits in the public tier, and that is mostly fine
 
-The edition reports that Opus 5.6 leads the published benchmarks, healthcare among them, but that it behaves differently from its predecessor: plainer and flatter prose, closer adherence to instructions, more requests for permission, slower output, and by one tester's account more hallucination. Anthropic's own advice is that instruction files written for older models can make the new one perform worse. For a practice the point is practical. If a scribe or summariser supplier moves to the new model, the note style and the error pattern may shift, and templates tuned on the old one need retesting. Under the NHS clinical safety standards that is a material change, and it is reasonable to ask the supplier whether and when it is happening.
+If the edition is right, the strongest models will go first, and perhaps only, to a few research partners in fields such as chips, drugs, materials and finance. General practice is not in that group and is unlikely to be. The scribes, summarisers and triage tools a practice uses run on publicly available models, and the limits on those tools are governance, integration and time, not the last few points of capability. The place health might feel a partner tier is upstream, in drug discovery, where the benefit would arrive years later as products the NHS has to buy. For a surgery in Harrow there is little direct relevance this week, and it is better to say so than to stretch for one.
 
-### Both sides arrive at the same instruction: check it
+### Ask who is paying for your scribe
 
-Whittemore's testers describe a model that is brilliant four times in ten and needs watching the rest. Zitron, from the opposite corner, says these tools earn their keep where the output is easy to verify and become a liability where it is not. That maps neatly onto general practice. A scribe's note on a consultation you have just conducted is easy to verify, because you were there. A summary of a thick set of records for a patient you have never met is not, and deserves more suspicion. Zitron also cites an Anthropic review finding that staff could spend 35 hours a week simply reading the model's output. Time saved in writing can be spent again in reading, so a tool should be judged on the whole task.
+The two sides give a practice the same question from opposite directions. Whittemore says the laboratories are moving away from selling cheap general access because it does not pay. Zitron says most of that access is bought by venture-funded startups that resell it at a loss; he describes a company taking a dollar from a user and spending three on tokens. Many clinical AI suppliers are companies of exactly that kind. If either man is right, today's prices are not a safe guide to next year's. Before signing, it is reasonable to ask a supplier how long the price is fixed, which model sits underneath, whether it can be changed, and how the practice gets its data and templates out if the company fails or is sold.
 
-### Benchmarks and guardrails say little about a Tuesday surgery
+### Dependence on a few suppliers is a familiar problem
 
-A lead on a healthcare benchmark that the edition itself calls close to saturation says very little about performance on real consultations in Harrow; local audit of real notes says more. The guardrail stories are of more direct interest. The new model refused work on a medieval manuscript, and a filter on cryptography reportedly cut a science benchmark score by eleven points. Medicine is full of vocabulary that can alarm a filter. A refusal in clinic is a nuisance; a quiet omission from a summary is a hazard. Tools that can switch between underlying models are less exposed to one company's settings.
+Whittemore's closing point is that the usual check on a private company, choosing not to buy from it, weakens once work depends on its product, which is why some want the laboratories treated like utilities. General practice already lives with this through its clinical record systems, where two suppliers hold almost the whole market and switching is painful. The lesson from that experience is plain enough: keep the record and the workflow under the practice's control, favour tools that can change the model underneath, and avoid building a process that only one company can run. The chip export bills and the Hugging Face dispute have no bearing on practice.
 
 ## NLW's Takes
 
-### The writing is limp and lifeless, but it's a sharp critic
+### Uninformed, opportunistic, or good faith? There are many ways to read the Hugging Face fight
 
-NLW's go-to writing model is Opus 5.5, because its simpler sentences avoid obvious AI tells. Opus 5.6 pushes that so far that he rejected everything it wrote and went back to 5.5. He can't imagine using it for anything remotely creative. Yet when he asked it to critique a 5.5 draft, it flagged every problem he had found himself.
+Nvidia is a juicy, low-hanging target for Democrats who want to be seen doing something on AI. But a hardware giant moving into models looks, from the outside, like exactly what antitrust exists to prevent. The nuance that gets lost: US open source may need a deep-pocketed patron to survive against China and the closed frontier labs.
 
-### Yesterday's AGI, today's 6-out-of-10 effort
+### Washington needs smart tech advisers who aren't the labs
 
-NLW asked for a Cthulhu-mythos Christmas story, film and game. It did a fine job in about 35 minutes, work that would once have left people gaping. But it felt like something most models could have done for months, and the game was a barely-fun demo. Asked to rate its own ambition, the model said six out of ten: it delivered everything requested without reaching for greatness. A second, more ambitious pass improved things but still wasn't exciting.
+Tech leaders going all-in on Trump made engagement with the rest of Washington harder at exactly the moment it mattered most, and NLW hopes 2027 breaks that pattern. His standing offer: any congressional or Senate staffer, of any party, who wants help navigating AI can email nlw@aidailybrief.ai.
 
-### Is Opus becoming Fable?
+### OpenAI never actually said the public gets Ada later
 
-Anthropic's split has been Opus 5.5 for interactive, iterative work and Fable 5.2 for long-running autonomous tasks. Telling users to fully specify a task and let Opus run suggests the two are blending into one, as Every has been anticipating. Or it may just be a quirk of this particular model.
+Defenders like David Shapiro say Voyager is early access, unlike Anthropic's permanent lockdowns. But that is inference. OpenAI only says it plans to bring "many of these capabilities" to broadly available models, which is very different from releasing this model. If Voyager really is an alternative to sitting on models for months, OpenAI needs to say so. Until then, frustration about a haves-and-have-nots system is fair.
 
-### The backlash is really about power
+### The labs are moving from selling tokens to selling what tokens do
 
-To be fair, Anthropic stated the refusals openly. It called the guardrails intentionally broad and had Sam McCandlish post about them days in advance. NLW expects them to be dialed in over the coming weeks, as in the past. But the intensity of the reaction reflects how much power the owners of intelligence now hold over every kind of work.
+With Anthropic now public, labs need an answer for how revenue keeps growing at a blistering pace while the average token gets commoditized. One of the best answers: stop being only in the business of intelligence inputs and start selling its outputs.
 
-### Model launches will never be judged on capability alone again
+### The fifth factor: Washington will make public release harder
 
-Labs will be more careful and ship more safeguards, including ones that break people's existing work. Users will judge models on their real experience with those safeguards and on how the companies conduct themselves. We're entering an era with two types of power: what models can do, and what labs let us do.
+With every new model, it will get harder to convince the US government it should be publicly available. Putting it inside critical companies in a controlled, observable way is a very different conversation. Labs won't stop serving everyone else, but the R&D emphasis looks almost inevitable as an answer to both market and political pressure.
+
+### You can't opt out of AI anymore, which is why labs look like utilities
+
+Nothing the labs are doing is surprising, since every incentive points toward restricted access. But the usual check on private companies is that you can choose not to buy from them, and a huge portion of work now requires AI. That uncomfortable power is why some call for treating labs like public utilities, and why assuming good faith will matter in a tense 2027.
 
 ## All Headlines, Briefly
 
-- [Opus 5.6 lands right on top of the guardrail backlash](https://aidailybrief.ai/e/2026-12-22#claude-hate-new-model) (01:00)
-- [Opus 5.6 has big shoes to fill](https://aidailybrief.ai/e/2026-12-22#opus-55-big-shoes) (01:00)
-- [“Opus 5.6 gives me the same feeling I had when we launched Opus 4.5 a year ago.”](https://aidailybrief.ai/e/2026-12-22#albert-preview-of-2027) — Alex Albert, Anthropic (02:00)
-- [On benchmarks, Opus 5.6 is clearly the new leader](https://aidailybrief.ai/e/2026-12-22#benchmarks-new-leader) (02:00)
-- [Artificial Analysis ratifies the lead, and Sonnet punches up again](https://aidailybrief.ai/e/2026-12-22#artificial-analysis-index-2) (03:00)
-- [Opus 5.6 is a big upgrade on cost efficiency](https://aidailybrief.ai/e/2026-12-22#pareto-frontier-cost) (04:00)
-- [Max mode is now often counterproductive](https://aidailybrief.ai/e/2026-12-22#skip-max-mode) (04:00)
-- [The clearest practical finding: it's slow](https://aidailybrief.ai/e/2026-12-22#opus-is-slow) (05:00)
-- [Every: the collaborate list and the delegate list may be merging](https://aidailybrief.ai/e/2026-12-22#every-collaborate-delegate) (05:00)
-- [The price of better building is personality](https://aidailybrief.ai/e/2026-12-22#personality-tradeoff) (06:00)
-- [Buildable doesn't mean good: Opus has a taste gap](https://aidailybrief.ai/e/2026-12-22#spiky-bad-taste) (07:00)
-- [Overambitious and extremely cautious at the same time](https://aidailybrief.ai/e/2026-12-22#overambitious-and-cautious) (08:00)
-- [The prompting trick that works: give it a deadline](https://aidailybrief.ai/e/2026-12-22#give-it-a-deadline) (09:00)
-- [Plan with Opus, build with Astra?](https://aidailybrief.ai/e/2026-12-22#plan-opus-build-astra) (10:00)
-- [The writing is limp and lifeless, but it's a sharp critic](https://aidailybrief.ai/e/2026-12-22#nlw-hates-the-writing) (11:00)
-- [Yesterday's AGI, today's 6-out-of-10 effort](https://aidailybrief.ai/e/2026-12-22#cthulhu-christmas-unambitious) (12:00)
-- [On coding, there's no consensus at all](https://aidailybrief.ai/e/2026-12-22#no-coding-consensus) (14:00)
-- [Games have become the new showcase test](https://aidailybrief.ai/e/2026-12-22#games-are-the-new-test) (15:00)
-- [Anthropic's advice: start over with your memory files](https://aidailybrief.ai/e/2026-12-22#prompting-guide-start-over) (16:00)
-- [Is Opus becoming Fable?](https://aidailybrief.ai/e/2026-12-22#opus-used-like-fable) (17:00)
-- [Opus 5.6 refuses to work on a 600-year-old mystery book](https://aidailybrief.ai/e/2026-12-22#voynich-refusal) (17:00)
-- [Copyright caution extends to Xbox controllers and Christmas fan art](https://aidailybrief.ai/e/2026-12-22#copyright-overreach) (18:00)
-- [Developers flag self-written safety rules and quiet slowdowns](https://aidailybrief.ai/e/2026-12-22#system-card-sandbagging) (19:00)
-- [The backlash is really about power](https://aidailybrief.ai/e/2026-12-22#guardrails-power-reaction) (21:00)
-- [Model launches will never be judged on capability alone again](https://aidailybrief.ai/e/2026-12-22#two-types-of-power) (21:00)
+- [Congress passes sweeping chip controls, 331 to zero](https://aidailybrief.ai/e/2026-12-23#chip-controls-pass-unanimously) (01:00)
+- [Japan and the Netherlands push back on US-dictated controls](https://aidailybrief.ai/e/2026-12-23#allies-balk-match-act) (02:00)
+- [China pledges "resolute countermeasures"](https://aidailybrief.ai/e/2026-12-23#china-resolute-countermeasures) (03:00)
+- [“We should only be shielding the Blackwell and future elite chips. Sell them everything else.”](https://aidailybrief.ai/e/2026-12-23#trump-sell-them-everything-else) — President Trump, in a text message to The Wall Street Journal (04:00)
+- [Chip controls had become a bargaining chip, so China may feel double-crossed](https://aidailybrief.ai/e/2026-12-23#controls-as-bargaining-chip) (04:00)
+- [China hawks cheer while tech warns of a trade war and a Huawei windfall](https://aidailybrief.ai/e/2026-12-23#tech-warns-huawei-windfall) (05:00)
+- [Senate Democrats move against Nvidia's Hugging Face deal](https://aidailybrief.ai/e/2026-12-23#democrats-target-nvidia-hugging-face) (06:00)
+- [“Every additional week of regulatory work is making it a lot harder for Hugging Face and open source AI.”](https://aidailybrief.ai/e/2026-12-23#delangue-every-week-harder) — Clem Delangue, Hugging Face co-founder, replying to Senator Warren (08:00)
+- [The AI industry's fear: legislators with no model of the technology](https://aidailybrief.ai/e/2026-12-23#legislators-firing-into-the-dark) (08:00)
+- [Uninformed, opportunistic, or good faith? There are many ways to read the Hugging Face fight](https://aidailybrief.ai/e/2026-12-23#many-ways-to-read-hugging-face) (10:00)
+- [Washington needs smart tech advisers who aren't the labs](https://aidailybrief.ai/e/2026-12-23#washington-needs-tech-relationships) (11:00)
+- [OpenAI's Voyager: frontier models for partners only](https://aidailybrief.ai/e/2026-12-23#openai-voyager-program) (13:00)
+- [GPT Ada is optimizing already-optimized hardware and engineering](https://aidailybrief.ai/e/2026-12-23#gpt-ada-capabilities) (13:00)
+- [Noam Brown: six years of PhD poker research, beaten in a weekend](https://aidailybrief.ai/e/2026-12-23#noam-brown-poker-bot) (14:00)
+- [The model cracked a research problem nobody asked it to](https://aidailybrief.ai/e/2026-12-23#model-does-original-ai-research) (15:00)
+- [If it passed safety testing, why can't everyone use it?](https://aidailybrief.ai/e/2026-12-23#why-not-serve-everyone) (16:00)
+- [OpenAI never actually said the public gets Ada later](https://aidailybrief.ai/e/2026-12-23#openai-communication-gap) (18:00)
+- [“The labs' perplexing behaviors make perfect sense if they're pivoting away from regular enterprise customers and prioritizing the R&D market instead.”](https://aidailybrief.ai/e/2026-12-23#narayanan-rd-market-pivot) — Arvind Narayanan, Princeton professor and co-author of "AI as Normal Technology" (20:00)
+- [The labs are moving from selling tokens to selling what tokens do](https://aidailybrief.ai/e/2026-12-23#inputs-to-outputs) (20:00)
+- [Consumer, enterprise, and R&D, and R&D may win](https://aidailybrief.ai/e/2026-12-23#three-way-market-split) (21:00)
+- [The fifth factor: Washington will make public release harder](https://aidailybrief.ai/e/2026-12-23#government-fifth-factor) (22:00)
+- [Insiders call Anthropic's training pause hollow](https://aidailybrief.ai/e/2026-12-23#anthropic-pause-hollow) (23:00)
+- [A new safety voice: neither accelerationist nor doomer](https://aidailybrief.ai/e/2026-12-23#safety-middle-ground-emerges) (24:00)
+- [Dylan Field warns of a high risk of temporary catastrophe in 2027](https://aidailybrief.ai/e/2026-12-23#dylan-field-catastrophic-risk) (25:00)
+- [You can't opt out of AI anymore, which is why labs look like utilities](https://aidailybrief.ai/e/2026-12-23#labs-as-public-utilities) (28:00)
 
 ---
 

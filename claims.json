@@ -2322,6 +2322,24 @@
    "resolution": "Vindicated if by 31 December 2027 no published study covering at least 1,000 developers has found that AI coding tools at least doubled shipped releases or completed projects compared with developers not using them. Fails if such a study has been published by then.",
    "check_by": "2027-12-31",
    "status": "open"
+  },
+  {
+   "edition": "2026-12-23",
+   "side": "NLW",
+   "claim": "That the frontier is going private: OpenAI's Voyager programme is not simply early access, and the laboratories' emphasis on partner-only deals for their strongest models is close to inevitable under market and political pressure.",
+   "source_url": "https://aidailybrief.ai/e/2026-12-23",
+   "resolution": "Vindicated if by 30 June 2027 GPT Ada itself has not been made generally available to the public through ChatGPT or the API, and OpenAI or another frontier laboratory has announced at least one further model restricted to selected partners. Fails if GPT Ada has been generally released by that date, or if no further partner-only frontier model has been announced.",
+   "check_by": "2027-06-30",
+   "status": "open"
+  },
+  {
+   "edition": "2026-12-23",
+   "side": "Zitron",
+   "claim": "That OpenAI's and Anthropic's revenues rest mainly on venture-backed AI startups reselling tokens at a loss, that token spend has been flat since July 2026, and that a chill in startup funding will stop the laboratories' revenue growth.",
+   "source_url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+   "resolution": "Vindicated if by 31 December 2027 Anthropic's public filings, or credible reporting on OpenAI, show at least one quarter in which revenue was flat or lower than in the preceding quarter. Fails if both companies have reported or been credibly reported as growing revenue in every quarter to that date.",
+   "check_by": "2027-12-31",
+   "status": "open"
   }
  ]
 }
