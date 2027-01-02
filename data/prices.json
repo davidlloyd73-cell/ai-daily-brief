@@ -1,9 +1,9 @@
 {
- "generated": "2027-01-01T06:58:09Z",
+ "generated": "2027-01-02T06:54:27Z",
  "source": "Alpha Vantage TIME_SERIES_DAILY (unadjusted closes)",
  "market_date": "2026-12-31",
- "expected_asof": "2026-12-31",
- "market_stale": false,
+ "expected_asof": "2027-01-01",
+ "market_stale": true,
  "dates": [
   "2026-08-25",
   "2026-08-26",
